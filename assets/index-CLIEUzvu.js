@@ -489,7 +489,7 @@ Stand Up Rahul|2022|Stand_Up_Rahul|muralis vk|
 Akhil|2015|Akhil_(film)|nag brahmi vk rajendra jpr|
 Mugguru Monagallu|2021|Mugguru_Monagallu_(2021_film)|nassar sreddy|
 A1 Express|2021|A1_Express|raoramesh muralis posani raghubabu|
-Payanam|2011|Payanam_(2011_film)|nag brahmi prakash|
+Gaganam|2011|Payanam_(2011_film)|nag brahmi prakash|Payanam
 Damarukam|2012|Damarukam|nag anushka brahmi prakash msn ajay raghubabu pragathi|Dhamarukam
 Sambho Siva Sambho|2010|Sambho_Siva_Sambho|ravi kota tanikella sunil raoramesh mukesh samuthirakani|Shambo Shiva Shambo
 Pandavulu Pandavulu Tummeda|2014|Pandavulu_Pandavulu_Tummeda|brahmi ali msn vk raghubabu mukesh mohanbabu|Pandavulu Pandavulu Tummada;Pandavulu Pandavulu Thummeda
@@ -1251,6 +1251,21 @@ Kaki|2015|Kaki_(film)|nassar jayasudha|
 Kathanayakudu|2008|Kathanayakudu_(2008_film)|nayan brahmi tanikella ali sunil msn venumadhav jagapathi|
 Kiraak|2014|Kiraak|posani vk|
 Kondaveeti Simhasanam|2002|Kondaveeti_Simhasanam|kota mohanbabu|
+Shambhu|2003|List_of_Telugu_films_of_2003|prakash venumadhav|Sambhu
+KD No.1|2004|List_of_Telugu_films_of_2004|ramya srihari|Kedi No. 1
+Ayinda Leda|2005|List_of_Telugu_films_of_2005|brahmi ali|Ayindha Leda
+Bhairava IPS|2010|List_of_Telugu_films_of_2010|tanikella srihari|
+Sye Aata|2010|List_of_Telugu_films_of_2010|raoramesh ajay|
+Vykuntapali|2011|List_of_Telugu_films_of_2011|ajay subbaraju|Vykuntapalli
+People's War|2012|List_of_Telugu_films_of_2012|posani srihari|
+Dhee Ante Dhee|2015|List_of_Telugu_films_of_2015|brahmi srikanth|
+Vinavayya Ramayya|2015|List_of_Telugu_films_of_2015|brahmi prakash|
+Chalte Chalte|2018|List_of_Telugu_films_of_2018|raoramesh sayaji|Chalthe Chalthe
+Raghupathi Venkaiah Naidu|2019|List_of_Telugu_films_of_2019|tanikella naresh|
+Rangu Paduddi|2019|List_of_Telugu_films_of_2019|ali raghubabu|
+April 28 Em Jarigindi|2021|List_of_Telugu_films_of_2021|tanikella ajay|
+Chor Bazaar|2022|List_of_Telugu_films_of_2022|sunil subbaraju|
+Common Man Pellam|2025|List_of_Telugu_films_of_2025|jayasudha ajay|
 Maa Annayya Bangaram|2010|Maa_Annayya_Bangaram|brahmi sayaji raghubabu jpr|
 Malli Malli|2009|Malli_Malli|brahmi venumadhav|
 Malligadu Marriage Bureau|2014|Malligadu_Marriage_Bureau|brahmi posani vk srikanth|
