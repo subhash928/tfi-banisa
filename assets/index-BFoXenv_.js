@@ -1251,21 +1251,40 @@ Kaki|2015|Kaki_(film)|nassar jayasudha|
 Kathanayakudu|2008|Kathanayakudu_(2008_film)|nayan brahmi tanikella ali sunil msn venumadhav jagapathi|
 Kiraak|2014|Kiraak|posani vk|
 Kondaveeti Simhasanam|2002|Kondaveeti_Simhasanam|kota mohanbabu|
+2 Much|2002|List_of_Telugu_films_of_2002|brahmi ali msn venumadhav|
 Shambhu|2003|List_of_Telugu_films_of_2003|prakash venumadhav|Sambhu
+Utsaham|2003|List_of_Telugu_films_of_2003|brahmi ali msn venumadhav|Uthsaham
 KD No.1|2004|List_of_Telugu_films_of_2004|ramya srihari|Kedi No. 1
+Valliddaru Okkate|2004|List_of_Telugu_films_of_2004|brahmi raghubabu|Valliddaru Okate
 Ayinda Leda|2005|List_of_Telugu_films_of_2005|brahmi ali|Ayindha Leda
+Maa Iddari Madhya|2006|List_of_Telugu_films_of_2006|brahmi msn|Maa Idhari Madhya;Maa Iddari Madhyalo
+Bangaru Konda|2007|List_of_Telugu_films_of_2007|sunil msn|
+Nee Navve Chaalu|2007|List_of_Telugu_films_of_2007|brahmi ali venumadhav|Nee Navve Chalu
+Adhyakshaa|2008|List_of_Telugu_films_of_2008|brahmi venumadhav|
+Bhadradri|2008|List_of_Telugu_films_of_2008|venumadhav srihari|
+Mangathaayaru Tiffin Centre|2008|List_of_Telugu_films_of_2008|ali msn|Mangatayaru Tiffin Centre;Mangathaayaru Tiffin Center
+Aunty Uncle Nandagopal|2010|List_of_Telugu_films_of_2010|brahmi kota tanikella msn|
 Bhairava IPS|2010|List_of_Telugu_films_of_2010|tanikella srihari|
+Brahmalokam To Yamalokam Via Bhulokam|2010|List_of_Telugu_films_of_2010|venumadhav rajendra jpr|Brahmalokam to Yamalokam Via Bhoolokam;Brahmalokam to Yamalokam
 Sye Aata|2010|List_of_Telugu_films_of_2010|raoramesh ajay|
+Vankaya Fry|2011|List_of_Telugu_films_of_2011|brahmi msn|Vankai Fry
 Vykuntapali|2011|List_of_Telugu_films_of_2011|ajay subbaraju|Vykuntapalli
+Agnatham|2012|List_of_Telugu_films_of_2012|msn subbaraju|
 People's War|2012|List_of_Telugu_films_of_2012|posani srihari|
+Ishta Sakhi|2013|List_of_Telugu_films_of_2013|brahmi ajay srihari|
+Poga|2014|List_of_Telugu_films_of_2014|msn venumadhav|
+Anaganaga Oka Chitram|2015|List_of_Telugu_films_of_2015|sayaji jpr|
 Dhee Ante Dhee|2015|List_of_Telugu_films_of_2015|brahmi srikanth|
+Tippu|2015|List_of_Telugu_films_of_2015|posani nagababu|
 Vinavayya Ramayya|2015|List_of_Telugu_films_of_2015|brahmi prakash|
+Mixture Potlam|2017|List_of_Telugu_films_of_2017|ali posani|
 Chalte Chalte|2018|List_of_Telugu_films_of_2018|raoramesh sayaji|Chalthe Chalthe
 Raghupathi Venkaiah Naidu|2019|List_of_Telugu_films_of_2019|tanikella naresh|
 Rangu Paduddi|2019|List_of_Telugu_films_of_2019|ali raghubabu|
 April 28 Em Jarigindi|2021|List_of_Telugu_films_of_2021|tanikella ajay|
 Chor Bazaar|2022|List_of_Telugu_films_of_2022|sunil subbaraju|
 Common Man Pellam|2025|List_of_Telugu_films_of_2025|jayasudha ajay|
+Mister Middle Class|2026|List_of_Telugu_films_of_2026|ali vk srikanth raghubabu rajendra|
 Maa Annayya Bangaram|2010|Maa_Annayya_Bangaram|brahmi sayaji raghubabu jpr|
 Malli Malli|2009|Malli_Malli|brahmi venumadhav|
 Malligadu Marriage Bureau|2014|Malligadu_Marriage_Bureau|brahmi posani vk srikanth|
