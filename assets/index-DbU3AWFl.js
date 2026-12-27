@@ -44,7 +44,7 @@ Eega|2012|Eega|nani sam sreddy|
 Jersey|2019|Jersey_(2019_film)|nani raoramesh sathyaraj|
 Hanu-Man|2024|Hanu-Man|ravi vk samuthirakani|Jai Hanuman
 Game Changer|2025|Game_Changer_(film)|charan brahmi sunil vk srikanth raghubabu naresh samuthirakani|
-Magadheera|2009|Magadheera|charan kajal brahmi sunil raoramesh srihari|Maghadheera;Magadhira;Magdheera
+Magadheera|2009|Magadheera|chiru charan kajal brahmi sunil raoramesh srihari|Maghadheera;Magadhira;Magdheera
 Hi Nanna|2023|Hi_Nanna|nani shruti nassar|
 Kannappa|2025|Kannappa_(film)|prabhas kajal brahmi raghubabu mukesh mohanbabu|
 Saaho|2019|Saaho|prabhas tanikella muralis vk|Saho
@@ -73,6 +73,7 @@ Spyder|2017|Spyder_(film)|mahesh rakul sayaji|
 Yashoda|2022|Yashoda_(film)|sam raoramesh muralis|
 They Call Him OG|2025|They_Call_Him_OG|pk prakash|
 The RajaSaab|2026|The_RajaSaab|prabhas muralis samuthirakani|The Raja Sab;RajaSaab
+Sir|2023|Vaathi|tanikella samuthirakani|Vaathi
 HIT: The Second Case|2022|HIT:_The_Second_Case|nani tanikella raoramesh posani|The Second Case
 Nannaku Prematho|2016|Nannaku_Prematho|ntr rakul jagapathi vk rajendra|Nannaku Premato;Nanakku Prematho
 Sarkaru Vaari Paata|2022|Sarkaru_Vaari_Paata|mahesh keerthy tanikella posani vk ajay subbaraju nagababu samuthirakani|
@@ -110,6 +111,7 @@ Seethamma Vakitlo Sirimalle Chettu|2013|Seethamma_Vakitlo_Sirimalle_Chettu|venky
 Maa Inti Bangaaram|2026|Maa_Inti_Bangaaram|sam vk|
 S/O Satyamurthy|2015|S/O_Satyamurthy|bunny sam nithya brahmi prakash kota tanikella ali msn raoramesh vk rajendra|Son of Satyamurthy;Satyamurthy
 Waltair Veerayya|2023|Waltair_Veerayya|chiru ravi shruti prakash nassar vk sathyaraj subbaraju raghubabu rajendra sreddy|Valtheru Veerayya
+Bimbisara|2022|Bimbisara_(film)|prakash tanikella vk sreddy|
 Godfather|2022|Godfather_(2022_film)|chiru nayan sunil muralis sayaji pragathi samuthirakani|
 DJ: Duvvada Jagannadham|2017|DJ:_Duvvada_Jagannadham|bunny pooja tanikella raoramesh muralis posani vk subbaraju|Duvvada Jagannatham;Duvvada Jagannadham
 Gabbar Singh|2012|Gabbar_Singh_(film)|pk shruti brahmi kota tanikella ali raoramesh ajay jpr|
@@ -231,7 +233,7 @@ Prasthanam|2010|Prasthanam|vk jpr|
 Oke Oka Jeevitham|2022|Oke_Oka_Jeevitham|ali nassar vk|
 Miss India|2020|Miss_India_(2020_film)|keerthy jagapathi rajendra naresh|
 Kanche|2015|Kanche|varun posani|
-Kaadan|2021|Kaadan|rana raghubabu|
+Aranya|2021|Kaadan|rana raghubabu|
 Maya Petika|2023|Maya_Petika|sunil sreddy|
 Sreekaram|2021|Sreekaram|brahmi raoramesh muralis naresh|
 Rakthacharithram 2|2010|Rakthacharithram_2|kota tanikella pragathi|Rakht Charitra 2;Rakt Charitra 2;Rakta Charitra II;Rakta Charitra 2
@@ -253,8 +255,9 @@ Krishna Gaadi Veera Prema Gaadha|2016|Krishna_Gaadi_Veera_Prema_Gaadha|nani mura
 Badrinath|2011|Badrinath_(film)|bunny tam brahmi prakash tanikella msn venumadhav raoramesh sayaji raghubabu pragathi|Badhrinaadh
 Gentleman|2016|Gentleman_(2016_film)|nani tanikella vk pragathi|Nani Gentleman
 Single|2025|Single_(film)|vk rajendra|
-Zanjeer|2013|Zanjeer_(2013_film)|charan prakash tanikella srihari|
+Thoofan|2013|Zanjeer_(2013_film)|charan prakash tanikella srihari|Toofan;Zanjeer
 Sardaar Gabbar Singh|2016|Sardaar_Gabbar_Singh|pk kajal brahmi tanikella ali raoramesh posani raghubabu mukesh|
+Ginna|2022|Ginna_(film)|sunil vk raghubabu naresh|
 Devadas|2018|Devadas_(2018_film)|nag nani rashmika raoramesh muralis vk naresh|
 Bruce Lee: The Fighter|2015|Bruce_Lee:_The_Fighter|chiru charan rakul brahmi tanikella ali raoramesh posani vk sayaji mukesh jpr nagababu|Bruce Lee Fighter
 Katamarayudu|2017|Katamarayudu|pk shruti ali nassar raoramesh ajay|
@@ -277,7 +280,7 @@ Bhartha Mahasayulaku Wignyapthi|2026|Bhartha_Mahasayulaku_Wignyapthi|ravi sunil 
 Mr. King|2023|Mr._King|tanikella sunil muralis vk|
 Rang De|2021|Rang_De|nithiin keerthy vk naresh|
 Andhra King Taluka|2025|Andhra_King_Taluka|ram raoramesh muralis posani raghubabu|
-Thoongaavanam|2015|Thoongaavanam|trisha prakash|Thoonga Vanam
+Cheekati Rajyam|2015|Thoongaavanam|trisha prakash|
 Raja the Great|2017|Raja_the_Great|ravi prakash tanikella ali posani raghubabu rajendra jpr sreddy|
 Janaka Aithe Ganaka|2024|Janaka_Aithe_Ganaka|muralis vk rajendra|
 Baahubali: The Epic|2025|Baahubali:_The_Epic|prabhas rana anushka tam tanikella ramya nassar sathyaraj subbaraju|Baahubali: Epic
@@ -285,6 +288,7 @@ Check|2021|Check_(film)|nithiin rakul muralis posani|
 Ramayya Vasthavayya|2013|Ramayya_Vasthavayya|ntr sam shruti kota tanikella raoramesh ajay mukesh pragathi|Ramaiya Vastavaiya
 Malli Pelli|2023|Malli_Pelli_(2023_film)|jayasudha naresh|
 Dammu|2012|Dammu|ntr trisha brahmi kota tanikella ali nassar|Dhammu;Damu;Dhamu
+Baak|2024|Aranmanai_4|vk sreddy|Aranmanai 4
 Utsavam|2024|Utsavam_(2024_film)|brahmi prakash ali nassar raghubabu rajendra|
 Ishq|2012|Ishq_(2012_film)|nithiin nithya ali ajay sreddy|
 Gaddalakonda Ganesh|2019|Gaddalakonda_Ganesh|nithiin varun pooja brahmi tanikella raoramesh subbaraju raghubabu|Gaddalakonda
@@ -296,6 +300,7 @@ Student No: 1|2001|Student_No:_1|ntr brahmi kota tanikella ali msn ajay|
 Bangarraju|2022|Bangarraju|nag chay ramya raoramesh vk nagababu|
 Bhola Shankar|2023|Bhola_Shankar|chiru tam keerthy brahmi muralis vk sayaji subbaraju raghubabu|
 Double iSmart|2024|Double_iSmart|ram ali sayaji pragathi|
+Bujji Ila Raa|2022|Bujji_Ila_Raa|sunil posani|
 Mass|2004|Mass_(2004_film)|nag prakash sunil venumadhav|
 Rabhasa|2014|Rabhasa|ntr sam brahmi tanikella ali nassar raoramesh posani jayasudha sayaji ajay raghubabu jpr sreddy pragathi|
 Ala Ila Ela|2023|Ala_Ila_Ela|brahmi ali sayaji nagababu|
@@ -319,6 +324,7 @@ Premam|2016|Premam_(2016_film)|nag venky chay shruti sreddy|
 Sainikudu|2006|Sainikudu|mahesh trisha prakash kota ajay|Sanikudu
 Agent|2023|Agent_(film)|muralis posani|
 Das Ka Dhamki|2023|Das_Ka_Dhamki|raoramesh ajay|
+Honeymoon Express|2024|Honeymoon_Express_(2024_film)|tanikella ali|
 Lenin|2026|Lenin_(film)|sunil posani|
 Bunny|2005|Bunny_(2005_film)|bunny prakash msn venumadhav raghubabu mukesh|
 Mathu Vadalara 2|2024|Mathu_Vadalara_2|sam sunil vk ajay sreddy|
@@ -415,7 +421,7 @@ Dubai Seenu|2007|Dubai_Seenu|ravi nayan brahmi sunil venumadhav sayaji raghubabu
 Yeto Vellipoyindhi Manasu|2012|Yeto_Vellipoyindhi_Manasu|nani sam|Yeto Velli Poyyindhi Manasu
 Endukante Premanta|2012|Endukante_Premanta|ram tam brahmi sayaji raghubabu|Endhukante Premanta
 Touch Chesi Chudu|2018|Touch_Chesi_Chudu|ravi muralis vk sayaji ajay raghubabu|
-Devi|2016|Devi_(2016_film)|tam nassar muralis sonu|
+Abhinetri|2016|Devi_(2016_film)|tam nassar muralis sonu|
 Kantri|2008|Kantri|ntr brahmi prakash kota ali sunil msn muralis sayaji subbaraju raghubabu mukesh jpr sreddy|Kanthri
 Brahma Anandam|2025|Brahma_Anandam|brahmi tanikella vk raghubabu|
 Venky|2004|Venky|ravi brahmi tanikella venumadhav sreddy|
@@ -443,6 +449,7 @@ Alludu Adhurs|2021|Alludu_Adhurs|prakash sonu vk jpr sreddy|
 Yogi|2007|Yogi_(2007_film)|prabhas nayan kota ali sunil msn venumadhav subbaraju|
 Anji|2004|Anji_(film)|chiru msn ramya nagababu|
 Funky|2026|Funky_(film)|raghubabu naresh|
+Mr. Celebrity|2024|Mr._Celebrity_(2024_film)|nassar raghubabu|
 Shailaja Reddy Alludu|2018|Shailaja_Reddy_Alludu|chay ramya muralis vk raghubabu naresh|Sailaja Reddy Alludu
 118|2019|118_(film)|nassar subbaraju|
 Power Play|2021|Power_Play_(2021_film)|kota ajay|
@@ -480,6 +487,7 @@ Manmadhudu 2|2019|Manmadhudu_2|nag sam rakul keerthy brahmi raoramesh vk|
 Denikaina Ready|2012|Denikaina_Ready|brahmi kota msn vk subbaraju raghubabu pragathi|Dhenikaina Ready
 Stand Up Rahul|2022|Stand_Up_Rahul|muralis vk|
 Akhil|2015|Akhil_(film)|nag brahmi vk rajendra jpr|
+Mugguru Monagallu|2021|Mugguru_Monagallu_(2021_film)|nassar sreddy|
 A1 Express|2021|A1_Express|raoramesh muralis posani raghubabu|
 Payanam|2011|Payanam_(2011_film)|nag brahmi prakash|
 Damarukam|2012|Damarukam|nag anushka brahmi prakash msn ajay raghubabu pragathi|Dhamarukam
@@ -494,7 +502,9 @@ Andala Rakshasi|2012|Andala_Rakshasi|raoramesh vk pragathi|
 Samba|2004|Samba_(2004_film)|ntr genelia prakash tanikella ali venumadhav subbaraju raghubabu pragathi|
 180|2011|180_(2011_Indian_film)|nithya tanikella msn|
 Manamey|2024|Manamey|tanikella vk mukesh|
+Pushpaka Vimanam|2021|Pushpaka_Vimanam|sunil naresh|
 Super|2005|Super_(2005_film)|nag anushka brahmi kota ali sunil venumadhav sonu sayaji pragathi|
+Jamba Lakidi Pamba|2018|Jamba_Lakidi_Pamba_(2018_film)|tanikella posani vk raghubabu jpr sreddy|
 Pandurangadu|2008|Pandurangadu|balayya brahmi ali sunil mohanbabu|Pandurangan;Pandu Rangudu;Panduranga
 Peddha Kapu 1|2023|Peddha_Kapu_1|tanikella raoramesh nagababu|Peddha kapu: part 1
 Naa Autograph|2004|Naa_Autograph|ravi brahmi prakash sunil venumadhav|
@@ -565,6 +575,7 @@ Nenu Meeku Telusa?|2008|Nenu_Meeku_Telusa?|brahmi tanikella ali sunil nassar|
 Surya vs Surya|2015|Surya_vs_Surya|tanikella raoramesh sayaji|
 Dongaata|2015|Dongaata_(2015_film)|nag ravi nani rana brahmi jpr pragathi|
 Josh|2009|Josh_(2009_Telugu_film)|chay brahmi prakash sunil|
+Romantic|2021|Romantic_(film)|ram ramya|
 Swathi Muthyam|2022|Swathi_Muthyam_(2022_film)|raoramesh vk subbaraju naresh pragathi|
 Jil|2015|Jil_(film)|gopi posani|Jill
 Yagavarayinum Naa Kaakka|2015|Yagavarayinum_Naa_Kaakka|nassar pragathi|Yagavarayinum Na Kaakka
@@ -576,10 +587,11 @@ Jayam|2002|Jayam_(2002_film)|gopi nithiin|
 Style|2006|Style_(2006_film)|chiru nag jayasudha|
 Loafer|2015|Loafer_(2015_film)|varun brahmi ali posani mukesh|
 Andarivaadu|2005|Andarivaadu|chiru brahmi prakash sunil msn venumadhav nassar sayaji|Andarivadu
+Golmaal|2003|Golmaal_(2003_film)|brahmi raghubabu jpr|
 Gully Rowdy|2021|Gully_Rowdy|posani vk subbaraju rajendra|
 Pantham|2018|Pantham|gopi tanikella sayaji ajay raghubabu mukesh jpr sreddy|
 Sri Ramadasu|2006|Sri_Ramadasu|nag brahmi tanikella ali sunil venumadhav nassar raghubabu jpr nagababu|
-Un Samayal Arayil|2014|Un_Samayal_Arayil|prakash msn|Un Samaiyal Araiyil..;Un Samaiyal Arayil...
+Ulavacharu Biryani|2014|Un_Samayal_Arayil|prakash msn|Ulavacharu Biriyani
 Chinnadana Nee Kosam|2012|Chinnadana_Nee_Kosam|nithiin ali nassar naresh|
 Ruler|2019|Ruler_(film)|balayya prakash jayasudha sayaji raghubabu sreddy|
 Itlu Maredumilli Prajaneekam|2022|Itlu_Maredumilli_Prajaneekam|vk raghubabu|
@@ -597,7 +609,7 @@ Naaga|2003|Naaga|ntr tanikella sunil msn venumadhav nassar sreddy|
 Vasu|2002|Vasu_(film)|venky ali sunil msn|
 Bindaas|2010|Bindaas_(2010_film)|brahmi sunil msn vk subbaraju raghubabu jpr|
 Allari Ramudu|2002|Allari_Ramudu|ntr raghubabu naresh jpr|
-Devi 2|2019|Devi_2|tam sonu|
+Abhinetri 2|2019|Devi_2|tam sonu|Devi 2
 Lion|2015|Lion_(2015_film)|balayya trisha brahmi prakash kota ali msn posani jayasudha|
 Anjaneyulu|2009|Anjaneyulu_(film)|ravi nayan brahmi prakash kota msn nassar sonu jpr sreddy|
 Babu Bangaram|2016|Babu_Bangaram|venky nayan brahmi muralis posani vk raghubabu|
@@ -626,7 +638,7 @@ Greeku Veerudu|2013|Greeku_Veerudu|nag nayan brahmi kota ali msn venumadhav vk r
 Khatarnak|2006|Khatarnak_(2006_film)|ravi ileana brahmi prakash kota ali msn venumadhav raghubabu|
 Pelli SandaD|2021|Pelli_SandaD|sreeleela prakash tanikella raoramesh posani vk raghubabu rajendra sreddy pragathi|
 Bhuvana Vijayam|2023|Bhuvana_Vijayam_(film)|sunil vk sreddy|
-Enakku 20 Unakku 18|2003|Enakku_20_Unakku_18|trisha shriya tanikella sunil|Ennakku 20 unnakku 18;Ennaku 20 Unnaku 18;Enaku 20 Unaku 18
+Nee Manasu Naaku Telusu|2003|Enakku_20_Unakku_18|trisha shriya tanikella sunil|
 Astram|2006|Astram_(film)|anushka raghubabu|
 Gayatri|2018|Gayatri_(2018_film)|shriya brahmi kota tanikella ali posani raghubabu mohanbabu|
 Jaguar|2016|Jaguar_(2016_film)|tam brahmi jagapathi ramya raoramesh raghubabu|
@@ -665,10 +677,12 @@ Geethanjali|2014|Geethanjali_(2014_film)|brahmi ali raoramesh vk raghubabu sredd
 Sarangapani Jathakam|2025|Sarangapani_Jathakam|tanikella vk naresh|
 Mister|2017|Mister_(2017_film)|varun tanikella nassar muralis raghubabu sreddy|
 Raju Maharaju|2009|Raju_Maharaju|brahmi sunil msn ramya nassar jayasudha raghubabu mohanbabu jpr|
+Marshal|2019|Marshal_(film)|srikanth pragathi|
 Vishnu|2003|Vishnu_(2003_film)|brahmi tanikella jayasudha raghubabu|
 Speedunnodu|2016|Speedunnodu|tam prakash ali raoramesh posani sreddy pragathi|
 Shock|2006|Shock_(2006_film)|ravi brahmi kota subbaraju raghubabu nagababu|
 Bhageeratha|2005|Bhageeratha_(film)|ravi shriya brahmi prakash sunil venumadhav nassar jpr sreddy|Bhagiratha
+Sashi|2021|Sashi_(film)|vk ajay|
 Lakshyam|2007|Lakshyam_(2007_film)|gopi anushka brahmi kota ali venumadhav jagapathi raghubabu sreddy pragathi|
 Jyo Achyutananda|2016|Jyo_Achyutananda|nani tanikella|Jo Achyutananda
 Sampradayini Suppini Suddapoosani|2026|Sampradayini_Suppini_Suddapoosani|ali raghubabu|
@@ -759,7 +773,7 @@ Poola Rangadu|2012|Poola_Rangadu_(2012_film)|kota ali sunil raghubabu pragathi|
 Nuvvu Leka Nenu Lenu|2002|Nuvvu_Leka_Nenu_Lenu|brahmi sunil msn pragathi|
 Ammammagarillu|2018|Ammammagarillu|raoramesh posani|
 Mahatma|2009|Mahatma_(film)|brahmi srikanth jpr|
-Thoranai|2009|Thoranai|shriya prakash tanikella ali msn sayaji sreddy|
+Pistha|2009|Thoranai|shriya prakash tanikella ali msn sayaji sreddy|
 Nayaki|2016|Nayaki|trisha brahmi|Nayagi
 Wanted Pandugod|2022|Wanted_Pandugod|brahmi tanikella sunil vk raghubabu sreddy|
 Aatadista|2008|Aatadista|nithiin kajal venumadhav jayasudha nagababu|Atadista
@@ -830,7 +844,7 @@ Mugguru|2011|Mugguru|brahmi ali venumadhav|
 Snehituda|2009|Snehituda|nani brahmi msn nassar|
 Soggadu|2005|Soggadu_(2005_film)|shriya brahmi kota ali sunil msn srikanth subbaraju raghubabu|
 Tiger|2015|Tiger_(2015_film)|tanikella nagababu|
-Idolle Ramayana|2016|Idolle_Ramayana|prakash raghubabu|
+Mana Oori Ramayanam|2016|Idolle_Ramayana|prakash raghubabu|
 Brother of Bommali|2014|Brother_of_Bommali|brahmi ali vk jpr sreddy|
 Budget Padmanabham|2001|Budget_Padmanabham|ravi tanikella msn jagapathi ramya|
 Happy Wedding|2018|Happy_Wedding_(2018_film)|muralis naresh|
@@ -880,6 +894,7 @@ Tiragabadara Saami|2024|Tiragabadara_Saami|raghubabu pragathi|Thiragabadara Saam
 Vaana|2008|Vaana_(film)|sunil msn jayasudha ajay naresh|
 Beeruva|2015|Beeruva|ajay mukesh naresh|
 Nenu|2004|Nenu_(film)|brahmi kota|
+Malini 22 Palayamkottai|2014|Malini_22_Palayamkottai|nithya kota naresh|
 Sapthagiri LLB|2017|Sapthagiri_LLB|kota raghubabu jpr|
 Balakrishnudu|2017|Balakrishnudu|kota ramya vk ajay raghubabu sreddy|
 Bava Nachadu|2001|Bava_Nachadu|nag tanikella msn|
@@ -972,6 +987,7 @@ Money Money, More Money|2011|Money_Money,_More_Money|brahmi venumadhav subbaraju
 Sreeram|2002|Sreeram|brahmi tanikella sunil msn|
 Mr & Mrs Sailaja Krishnamurthy|2004|Mr_&_Mrs_Sailaja_Krishnamurthy|brahmi tanikella raghubabu|
 Raraju|2006|Raraju_(2006_film)|gopi brahmi msn venumadhav jpr|
+Yamagola Malli Modalayindi|2007|Yamagola_Malli_Modalayindi|srikanth naresh pragathi|
 Gunde Jhallumandi|2008|Gunde_Jhallumandi|venumadhav ajay jpr sreddy|
 Nee Jathaga Nenundali|2014|Nee_Jathaga_Nenundali|raoramesh posani|
 Oka Raju Oka Rani|2003|Oka_Raju_Oka_Rani|ravi brahmi tanikella ali sunil msn sreddy|
@@ -1002,9 +1018,9 @@ Aaduthu Paaduthu|2002|Aaduthu_Paaduthu|brahmi tanikella sunil msn srikanth|
 Bhagyalakshmi Bumper Draw|2006|Bhagyalakshmi_Bumper_Draw|brahmi tanikella ali msn venumadhav rajendra nagababu|
 Hungama|2005|Hungama_(2005_film)|brahmi kota tanikella ali sunil msn venumadhav raghubabu|
 Kalavar King|2010|Kalavar_King|ali venumadhav ajay raghubabu pragathi|
-Netru Indru Naalai|2008|Netru_Indru_Naalai_(2008_film)|tam brahmi venumadhav nassar ajay|
+Ninna Nedu Repu|2008|Netru_Indru_Naalai_(2008_film)|tam brahmi venumadhav nassar ajay|
 Sri Krishna 2006|2006|Sri_Krishna_2006|brahmi ali venumadhav ramya srikanth|
-Moone Moonu Varthai|2015|Moone_Moonu_Varthai|brahmi tanikella ali|
+Moodu Mukkallo Cheppalante|2015|Moone_Moonu_Varthai|brahmi tanikella ali|
 Veedu Theda|2011|Veedu_Theda|brahmi ali msn venumadhav sayaji raghubabu|
 Andaru Dongale Dorikite|2004|Andaru_Dongale_Dorikite|brahmi ali msn raghubabu rajendra nagababu|Andalu Dongale Dorikithe;Andaru Dongale Dorikithe
 Chammak Challo|2013|Chammak_Challo_(film)|vk sayaji|
@@ -1029,6 +1045,7 @@ Yagam|2010|Yagam_(2010_film)|brahmi ali sathyaraj ajay|
 Boni|2009|Boni_(film)|tanikella venumadhav naresh jpr|
 Nandanavanam 120km|2006|Nandanavanam_120km|kota naresh|
 Oka V Chitram|2006|Oka_V_Chitram|tanikella msn raghubabu sreddy|
+Ramachari|2013|Ramachari|brahmi ali muralis raghubabu|
 Yuddham|2014|Yuddham_(2014_film)|brahmi kota ali venumadhav raoramesh sayaji srihari|
 Deevinchandi|2001|Deevinchandi|brahmi msn srikanth|
 Dhanalakshmi I Love You|2002|Dhanalakshmi_I_Love_You|tanikella naresh|
@@ -1111,6 +1128,7 @@ Orey Pandu|2005|Orey_Pandu|brahmi kota venumadhav sayaji naresh|
 Photo|2006|Photo_(2006_film)|brahmi tanikella ali msn venumadhav jayasudha raghubabu|
 Simhachalam|2003|Simhachalam_(film)|prakash kota sunil venumadhav srihari|
 Kalavaramaye Madilo|2009|Kalavaramaye_Madilo|tanikella pragathi|
+Mayagadu|2011|Mayagadu|ali sayaji raghubabu|
 Mounamelanoyi|2002|Mounamelanoyi|tanikella ali msn|
 Veedhi|2006|Veedhi|brahmi msn|
 Aadanthe Ado Type|2003|Aadanthe_Ado_Type|brahmi ali msn|
@@ -1171,6 +1189,7 @@ Aithe Enti|2004|Aithe_Enti|brahmi ali msn raghubabu|
 Crazy Crazy Feeling|2019|Crazy_Crazy_Feeling|posani vk jpr|
 Girl Friend|2002|Girl_Friend_(2002_film)|tanikella ali msn|
 Nandeeswarudu|2012|Nandeeswarudu|jagapathi ajay|Nandeeshwarudu
+Parasuram|2002|Parasuram_(2002_film)|brahmi msn srihari jpr|
 Poramboku|2007|Poramboku|brahmi ali msn venumadhav raghubabu|
 Sangamam|2008|Sangamam_(2008_film)|brahmi subbaraju|
 Veduka|2007|Veduka|msn naresh|
@@ -1236,6 +1255,7 @@ Maa Annayya Bangaram|2010|Maa_Annayya_Bangaram|brahmi sayaji raghubabu jpr|
 Malli Malli|2009|Malli_Malli|brahmi venumadhav|
 Malligadu Marriage Bureau|2014|Malligadu_Marriage_Bureau|brahmi posani vk srikanth|
 Manalo Okkadu|2016|Manalo_Okkadu|tanikella nassar raghubabu jpr|
+Manasutho|2002|Manasutho|brahmi msn|
 Manushulatho Jagratha|2013|Manushulatho_Jagratha|msn posani rajendra naresh|
 Naayudamma|2006|Naayudamma|msn sayaji|
 Nee Sukhame Ne Koruthunna|2008|Nee_Sukhame_Ne_Koruthunna|brahmi kota ali msn raghubabu|Nee Sukhame Ne Korukunna
@@ -1263,6 +1283,7 @@ Sarada Saradaga|2006|Sarada_Saradaga|brahmi ali sunil msn venumadhav srikanth ra
 Seenugadu Chiranjeevi Fan|2005|Seenugadu_Chiranjeevi_Fan|kota msn venumadhav nagababu|
 Seshadri Naidu|2004|Seshadri_Naidu|ali posani srihari|
 Shatruvu|2013|Shatruvu_(2013_film)|srikanth raghubabu|
+Shekar|2022|Shekar_(film)|prakash posani|Shekhar
 Simharasi|2001|Simharasi|brahmi msn venumadhav|Simha Raasi
 Snehamante Idera|2001|Snehamante_Idera|nag brahmi tanikella ali venumadhav jpr|
 Somberi|2008|Somberi|tanikella ali msn jpr sreddy|
