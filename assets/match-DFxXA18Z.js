@@ -1,8 +1,8 @@
 var e=e=>(e||``).split(` `).filter(Boolean),t=`Jai Bhim|2021|Jai_Bhim_(film)|prakash raoramesh suriya|
 RRR|2022|RRR|ntr charan shriya samuthirakani rajeev|Roudram Ranam Rudhiram
 KGF: Chapter 2|2022|KGF:_Chapter_2|prakash raoramesh|KGF 2;KGF;Chapter 2
-Baahubali: The Beginning|2015|Baahubali:_The_Beginning|prabhas rana anushka tam tanikella ramya nassar sathyaraj|Baahubali;Bahubali;Baahubali 1;Bahubali 1;Bahu Bali The Beginning
-Baahubali 2: The Conclusion|2017|Baahubali_2:_The_Conclusion|prabhas rana anushka tam ramya nassar sathyaraj subbaraju|Baahubali 2;Bahubali 2;Baahubali II: The Conclusion;Bahu Bali 2 The Conclusion
+Baahubali: The Beginning|2015|Baahubali:_The_Beginning|prabhas rana anushka tam tanikella ramya nassar sathyaraj|Baahubali;Bahubali;Baahubali 1;Bahubali 1;Baahubali: The Epic;Bahu Bali The Beginning
+Baahubali 2: The Conclusion|2017|Baahubali_2:_The_Conclusion|prabhas rana anushka tam ramya nassar sathyaraj subbaraju|Baahubali 2;Bahubali 2;Baahubali: The Epic;Baahubali II: The Conclusion;Bahu Bali 2 The Conclusion
 Aakasam Nee Haddhu Ra|2020|Soorarai_Pottru|mohanbabu suriya|Soorarai Pottru;Aakaasam Nee Haddu Ra;Aakasam Nee Haddu Raa
 Jawan|2023|Jawan_(film)|nayan vjs|Jaiwan
 Pushpa: The Rise|2021|Pushpa:_The_Rise|bunny sam rashmika sunil raoramesh ajay|Pushpa;Pushpa 1
@@ -400,7 +400,6 @@ Kanchu|2002|Mounam_Pesiyadhe|trisha suriya|Mounam Pesiyadhe
 Raja the Great|2017|Raja_the_Great|ravi prakash tanikella ali posani raghubabu rajendra jpr sreddy rajeev|
 Puli Joodham|2017|Villain_(2017_film)|srikanth vishal|Villain
 Janaka Aithe Ganaka|2024|Janaka_Aithe_Ganaka|muralis vk rajendra|
-Baahubali: The Epic|2025|Baahubali:_The_Epic|prabhas rana anushka tam tanikella ramya nassar sathyaraj subbaraju|Baahubali: Epic
 Check|2021|Check_(film)|nithiin rakul muralis posani|
 Annabelle Sethupathi|2021|Annabelle_Sethupathi|jagapathi vk rajendra vjs|Annabelle Sethupathy
 Deva|2007|Vel_(film)|nassar suriya|Vel
