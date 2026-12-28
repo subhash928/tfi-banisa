@@ -29,7 +29,8 @@ export const KINDS = {
     const title = shownTitle(movie);
     const left = title.replace(/[aeiou]/gi, '_');
     const kept = left.match(/[a-z]/gi) || [];
-    return left !== title && kept.length > 1 ? `Fill in the vowels: ${left}` : null;
+    const hidden = (left.match(/_/g) || []).length;
+    return hidden > 2 && hidden * 4 >= letters(title).length && kept.length > 1 ? `Fill in the vowels: ${left}` : null;
   },
   scramble(movie, { random }) {
     const title = shownTitle(movie);
@@ -56,7 +57,8 @@ export const KINDS = {
       : `${CAST[first].name} is in the film too, and it ${starts(movie)}.`;
   },
   makers(movie) {
-    const { director, music } = CREDITS[movie.wiki] || {};
+    const { director, music: by } = CREDITS[movie.wiki] || {};
+    const music = by?.replace(/\bS\.? Thaman\b|\bThaman S\b\.?/, 'Thaman S');
     if (director && music) return director === music ? `${director} directed the film and made its music.` : `${director} directed the film, with music by ${music}.`;
     if (director) return `${director} directed the film, and it ${starts(movie)}.`;
     return music ? `${music} made the music, and the film ${starts(movie)}.` : null;
@@ -65,10 +67,12 @@ export const KINDS = {
   emoji: (movie) => (EMOJI[movie.title] ? `The film in emoji: ${EMOJI[movie.title]}` : null),
 };
 
-// Every hint there is for a film, without any that happens to say its name, such as a director called like it.
+// Every hint there is for a film, without any that happens to say its name or a long word of it, such as a
+// director called like it.
 export function cluesFor(movie, about) {
   const title = shownTitle(movie).toLowerCase();
-  const says = (clue) => title.length > 1 && ` ${clue.toLowerCase().replace(/[^a-z0-9]+/g, ' ')} `.includes(` ${title.replace(/[^a-z0-9]+/g, ' ').trim()} `);
+  const long = title.split(/[^a-z0-9]+/).filter((w) => w.length > 4);
+  const says = (clue) => clue.toLowerCase().split(/[^a-z0-9]+/).some((w) => long.includes(w)) || title.length > 1 && ` ${clue.toLowerCase().replace(/[^a-z0-9]+/g, ' ')} `.includes(` ${title.replace(/[^a-z0-9]+/g, ' ').trim()} `);
   return Object.keys(KINDS).map((kind) => ({ kind, clue: KINDS[kind](movie, about) })).filter((h) => h.clue && !says(h.clue));
 }
 

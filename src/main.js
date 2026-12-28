@@ -538,9 +538,11 @@ function table() {
   const amHost = isHost();
   const board = amHost && view.screen;
   const current = view.players[view.turn];
-  const last = view.log.at(-1);
+  // The newest move, with everything that followed from it: why a card was drawn matters more than what came next.
+  let from = view.log.length - 1;
+  while (from > 0 && view.log[from].more) from--;
+  const last = from < 0 ? null : { kind: view.log[from].kind, text: view.log.slice(from).map((entry) => entry.text).join(' ') };
   const picking = mine && selected;
-  const alone = view.players.filter((p) => !p.left).length < 2;
   tableScreen.classList.toggle('picking', Boolean(picking));
   tableScreen.classList.toggle('mine', mine);
   tableScreen.classList.toggle('board', board);
@@ -579,8 +581,8 @@ function table() {
       h('div', { class: 'middle' }, picking && createCard(CAST[selected]), picking && h('span', { class: 'plus', 'aria-hidden': 'true' }, '+'), createCard(CAST[view.middle])),
       emoteBar(view)),
     last && lastLine,
-    alone && h('p', { class: 'hint' }, `Everyone else has left.${amHost ? ' They can come back with the same link.' : ''}${view.forfeit ? ' If nobody is back within 2 minutes, the game ends and the last player here wins.' : ''}`),
-    alone && amHost && h('button', { class: 'primary', id: 'to-lobby', onclick: () => session.again() }, 'Back to the lobby'),
+    view.alone && h('p', { class: 'hint' }, `Everyone else has left, so play has stopped.${amHost ? ' They can come back with the same link.' : ''}${view.forfeit ? ' If nobody is back within 2 minutes, the game ends and the last player here wins.' : ''}`),
+    view.alone && amHost && h('button', { class: 'primary', id: 'to-lobby', onclick: () => session.again() }, 'Back to the lobby'),
     handArea,
     deadlines?.game && gameClock,
     historyBox,

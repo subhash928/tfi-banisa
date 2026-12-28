@@ -17,7 +17,9 @@ export function createGame(code) {
 }
 
 const note = (game, text, kind = 'info') => {
-  game.log.push({ text, kind });
+  // "more" marks what followed from the same move, so that the screen can show it together with its cause.
+  game.log.push(game.more ? { text, kind, more: true } : { text, kind });
+  game.more = true;
   if (game.log.length > 12) game.log.shift();
 };
 
@@ -28,6 +30,7 @@ export function addPlayer(game, id, name, now = Date.now()) {
   if (game.players.some((p) => p.id === id)) return null;
   if (game.phase !== 'lobby') return 'That game has already started.';
   if (game.players.length >= MAX_PLAYERS) return `That room is full (${MAX_PLAYERS} players).`;
+  game.more = false;
   let clean = visible([...visible(name)].slice(0, 16).join('')) || 'Player';
   const asked = clean.toLowerCase();
   for (let n = 2; game.players.some((p) => p.name === clean); n++) clean = `${clean.replace(/ \d+$/, '')} ${n}`;
@@ -73,6 +76,7 @@ const finished = (game) => game.players.filter((p) => p.place);
 export function removePlayer(game, id, random = Math.random, removed = false) {
   const player = game.players.find((p) => p.id === id);
   if (!player || player.left) return;
+  game.more = false;
   if (game.phase === 'lobby') game.players = game.players.filter((p) => p !== player);
   else {
     player.left = true;
@@ -91,6 +95,7 @@ export function removePlayer(game, id, random = Math.random, removed = false) {
 export function returnPlayer(game, id, random = Math.random) {
   const player = game.players.find((p) => p.id === id);
   if (!player?.left) return;
+  game.more = false;
   const waiting = playing(game).length < 2; // nobody was drawn for while there was no one to play against
   player.left = false;
   player.joinedAt = player.heardAt = Date.now();
@@ -131,7 +136,7 @@ export function start(game, handSize = game.handSize, random = Math.random, reus
   const first = deck.find(goodOpener);
   deck = deck.filter((id) => id !== first);
   game.players.forEach((p) => { p.hand = deck.splice(0, game.handSize); p.hint = null; p.hints = 0; p.turns = 0; p.place = null; p.notice = null; p.ready = false; });
-  Object.assign(game, { dealAt: null, phase: 'playing', deck, pile: [first], turn: Math.floor(random() * game.players.length), turnNo: 1, misses: 0, usedMovies: [], log: [], winner: null, drewTurn: null, turnStartedAt: now, aloneMs: 0, optionsBy: null,
+  Object.assign(game, { dealAt: null, phase: 'playing', deck, pile: [first], turn: Math.floor(random() * game.players.length), turnNo: 1, misses: 0, usedMovies: [], log: [], more: false, winner: null, drewTurn: null, turnStartedAt: now, aloneMs: 0, optionsBy: null,
     clockAt: now, turnEndsAt: now + game.turnSeconds * 1000, gameEndsAt: now + game.gameMinutes * 60000 });
   game.players[game.turn].turns = 1;
   note(game, `Cards dealt. ${game.players[game.turn].name} goes first.${game.tamil ? ' Tamil stars are in the deck.' : ''}${game.reuse ? ' Movies can be used again.' : ''}`);
@@ -161,14 +166,14 @@ function draw(game, player, random) {
 
 function nextTurn(game) {
   if (!playing(game).length) return;
-  const contest = playing(game).length > 1; // nothing is missed while nobody plays against anyone
+  const contest = !alone(game); // nothing is missed while nobody plays against anyone
   for (;;) {
     game.turn = (game.turn + 1) % game.players.length;
     const player = game.players[game.turn];
     if (!player.left && !player.place) break;
-    if (contest && !player.place && !player.removed) {
-      player.missed = (player.missed || 0) + 1;
-      player.turns++; // being away gives no advantage in the ranking
+    if (contest && !player.place) {
+      if (!player.removed) player.missed = (player.missed || 0) + 1;
+      player.turns++; // being away gives no advantage in the ranking, whoever's choice it was
     }
   }
   game.players[game.turn].turns++;
@@ -277,10 +282,12 @@ export function settle(game, random = Math.random) {
     player.notice = null;
     if (!game.autoDraw || alone(game) || canMatch(game, player)) return;
     const nobody = !playing(game).some((p) => canMatch(game, p));
-    if (nobody && swapMiddle(game, random)) continue;
+    // Not while the last turns are played out: a card picked to fit would be a gift to whoever plays last.
+    const settling = owed(game);
+    if (nobody && !settling && swapMiddle(game, random)) continue;
     const middle = CAST[game.pile.at(-1)].name;
     // Nobody can move, no other middle card would help, and nobody can draw: whoever holds the fewest wins.
-    const stuck = nobody && (playing(game).every((p) => isFull(game, p)) || (!game.deck.length && game.pile.length < 2));
+    const stuck = nobody && !settling && (playing(game).every((p) => isFull(game, p)) || (!game.deck.length && game.pile.length < 2));
     const drew = !stuck && draw(game, player, random);
     if (stuck || tries >= 500) {
       note(game, 'No more moves are possible. The fewest cards wins.');
@@ -310,12 +317,14 @@ export function settle(game, random = Math.random) {
 // background tab may only be woken by their pings.
 const FROZEN_MS = 12000;
 const GRACE_MS = 1500; // for a move that is still on its way
+export const OVERTIME_MS = 120000;
 export const FORFEIT_MS = 120000; // how long the last player waits for those who left before the game is theirs
 // One player is left at the table, and somebody chose to leave rather than being removed.
 const forfeiting = (game) => game.phase === 'playing' && playing(game).length === 1 && alone(game)
   && game.players.some((p) => p.left && !p.place && !p.removed);
 export function tick(game, now = Date.now(), random = Math.random) {
   if (game.phase !== 'playing' || game.clockAt == null) return false;
+  game.more = false;
   const gap = now - game.clockAt;
   game.clockAt = now;
   if (gap > FROZEN_MS || gap < 0 || alone(game)) {
@@ -331,7 +340,8 @@ export function tick(game, now = Date.now(), random = Math.random) {
     return gap > FROZEN_MS;
   }
   game.aloneMs = 0;
-  if (game.gameMinutes && now >= game.gameEndsAt) {
+  // Turns still owed when the time is up are played, but nobody can use that to hold up the end.
+  if (game.gameMinutes && now >= game.gameEndsAt + (owed(game) ? OVERTIME_MS : 0)) {
     note(game, 'Time is up. Places go to the fewest cards.');
     finish(game);
     return true;
@@ -350,6 +360,7 @@ export function tick(game, now = Date.now(), random = Math.random) {
 export function hint(game, id, turnNo, random = Math.random) {
   const error = turnError(game, id, turnNo);
   if (error) return error;
+  game.more = false;
   const player = game.players[game.turn];
   if (player.hint?.turnNo === turnNo) return 'You already have a hint for this turn.';
   const middle = game.pile.at(-1);
@@ -360,7 +371,7 @@ export function hint(game, id, turnNo, random = Math.random) {
   const written = movie && writeHint(movie, card, middle, player.hintKinds, random);
   // Kept from game to game, so that the next hint is of another kind.
   if (written) player.hintKinds = [...(player.hintKinds || []).filter((kind) => kind !== written.kind), written.kind];
-  player.hint = { turnNo, card: card || null, text: written?.text || 'None of your cards can match this one. Pass and draw.' };
+  player.hint = { turnNo, kind: written?.kind, card: card || null, text: written?.text || 'None of your cards can match this one. Pass and draw.' };
   player.hints = (player.hints || 0) + 1;
   if (player.hints % HINTS_PER_CARD === 0 && draw(game, player, random)) {
     player.hint.text += `${/[.?…]$/.test(player.hint.text) ? '' : '.'} That was your ${ordinal(player.hints)} hint, so you drew a card.`;
@@ -372,6 +383,7 @@ export function hint(game, id, turnNo, random = Math.random) {
 const turnError = (game, id, turnNo) => {
   if (game.phase !== 'playing') return 'The game is not running.';
   if (game.players[game.turn].id !== id) return 'It is not your turn.';
+  if (alone(game)) return 'Everyone else has left. Play goes on when someone is back.';
   if (turnNo !== game.turnNo) return 'That turn is over.';
   return null;
 };
@@ -380,10 +392,15 @@ const turnError = (game, id, turnNo) => {
 export function play(game, id, turnNo, card, title, random = Math.random) {
   const error = turnError(game, id, turnNo);
   if (error) return error;
+  game.more = false;
   const player = game.players[game.turn];
   if (!player.hand.includes(card)) return 'You do not hold that card.';
   const middle = game.pile.at(-1);
-  const movie = findMovie(title, [card, middle], game.reuse ? [] : game.usedMovies);
+  // A hint that shows every consonant would be solved by any vowels at all if spelling were still forgiven.
+  if (/_/.test(title)) return 'Fill in the missing letters first. No card drawn.';
+  const strict = player.hint?.turnNo === turnNo && player.hint.kind === 'blanks';
+  const movie = findMovie(title, [card, middle], game.reuse ? [] : game.usedMovies, strict);
+  if (!movie && strict) return 'No film we know is spelled like that. After a missing letters hint, the spelling has to be right. No card drawn.';
   const other = movie ? null : otherFilm(title);
   if (other) return `We know ${other}, but we do not have two cards from it. Try another film.`;
   const typed = String(title).trim().slice(0, 40);
@@ -419,6 +436,7 @@ export function play(game, id, turnNo, card, title, random = Math.random) {
 export function pass(game, id, turnNo, random = Math.random) {
   const error = turnError(game, id, turnNo);
   if (error) return error;
+  game.more = false;
   const player = game.players[game.turn];
   note(game, `${player.name} passed${drawForMiss(game, player, random) ? ' and drew a card' : ''}.`);
   miss(game, random);
@@ -428,12 +446,14 @@ export function pass(game, id, turnNo, random = Math.random) {
 
 // Someone who is here gets this long before the host may skip them. With a turn limit the clock does it instead.
 export const SKIP_AFTER_MS = 30000;
+export const SKIP_OWED_MS = 120000; // a turn that can still change the places
 export const canSkip = (game, away) => game.phase === 'playing'
-  && (away || (!game.turnSeconds && !(game.clockAt - game.turnStartedAt < SKIP_AFTER_MS)));
+  && (away || (!game.turnSeconds && !(game.clockAt - game.turnStartedAt < (owed(game) ? SKIP_OWED_MS : SKIP_AFTER_MS))));
 
 // Host only: move past someone who is not playing. It costs them what passing would.
 export function skip(game, turnNo, random = Math.random, away = true) {
   if (turnNo !== game.turnNo || !canSkip(game, away)) return;
+  game.more = false;
   const player = game.players[game.turn];
   note(game, `The host skipped ${player.name}${drawForMiss(game, player, random) ? ', who drew a card' : ''}.`);
   miss(game, random);
@@ -523,6 +543,7 @@ export function viewFor(game, id, online = () => true) {
     optionsBy: game.optionsBy || null, // who changed them last
     canSkip: running && canSkip(game, game.players[game.turn].left || !online(game.players[game.turn].id)),
     forfeit: forfeiting(game),
+    alone: running && alone(game),
     used: game.reuse ? [] : game.usedMovies,
     hint: myHint?.turnNo === game.turnNo ? { card: myHint.card, text: myHint.text } : null,
     canHint: running && myHint?.turnNo !== game.turnNo,

@@ -113,7 +113,8 @@ function closest(input) {
 // Finds a film from our list, or the title of another film that has too few of our cards.
 // Some films share a title, such as Kushi (2001) and Kushi (2023). Pass the cast being
 // matched to get the film that has them; otherwise the more popular film is returned.
-function search(input, cast, used = []) {
+// strict takes only what is spelled, or sounds, like a name we have.
+function search(input, cast, used = [], strict = false) {
   const key = squash(input);
   if (!key) return {};
   // Among films with both cards, one not yet used in this game comes first.
@@ -128,6 +129,7 @@ function search(input, cast, used = []) {
   if (meant && cast.length && cast.every((c) => meant.cast.includes(c))) return { movie: meant };
   if (exact) return { movie: pick(exact) };
   if (others.has(key)) return { other: others.get(key) };
+  if (strict) return {};
   const found = closest(input);
   const films = [...new Set(found.flatMap((n) => n.films))];
   const titles = new Set([...films.map(bare), ...found.filter((n) => n.other).map((n) => n.other)]);
@@ -135,7 +137,7 @@ function search(input, cast, used = []) {
   if (films.length) return { movie: pick(films) };
   return found.length ? { other: found[0].other } : {};
 }
-export const findMovie = (input, cast = [], used = []) => search(input, cast, used).movie || null;
+export const findMovie = (input, cast = [], used = [], strict = false) => search(input, cast, used, strict).movie || null;
 export const otherFilm = (input) => search(input, []).other?.replace(/ \(\d{4}\)$/, '') || null;
 // Two different films are equally close to what was typed.
 export const isUnclear = (input) => Boolean(search(input, []).unclear);

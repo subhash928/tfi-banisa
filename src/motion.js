@@ -214,7 +214,7 @@ export function animate(root, before, view) {
 
   if (!newMove) return;
   const last = root.querySelector('.last');
-  if (view.log.at(-1)?.kind === 'bad') { shake(last); shake(middle); } else move(last, [{ opacity: 0 }, { opacity: 1 }], { duration: 300 });
+  if (view.log.findLast((entry) => !entry.more)?.kind === 'bad') { shake(last); shake(middle); } else move(last, [{ opacity: 0 }, { opacity: 1 }], { duration: 300 });
   // The seat lights up as the pointer arrives.
   move(now.seats[view.turn], [{ transform: 'scale(.9)' }, { transform: 'scale(1.12)', offset: .55 }, { transform: 'none' }], { duration: 480, delay: 120 });
   if (view.turn === view.me) pop(root.querySelector('.your-turn'), { duration: 420 });
