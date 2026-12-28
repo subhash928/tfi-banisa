@@ -277,8 +277,8 @@ export async function hostRoom({ name, saved, screen = false, onView, onEmote, o
   return {
     id,
     code: game.code,
-    start({ handSize, reuse, tamil, turnSeconds, gameMinutes }) {
-      const error = engine.start(game, handSize, Math.random, reuse, tamil, { turnSeconds, gameMinutes });
+    start({ handSize, reuse, tamil, newer, turnSeconds, gameMinutes }) {
+      const error = engine.start(game, handSize, Math.random, reuse, tamil, { turnSeconds, gameMinutes, newer });
       if (error) onError(error); else broadcast();
     },
     ready: (on) => apply(id, { type: 'ready', on }),

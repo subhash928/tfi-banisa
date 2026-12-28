@@ -11,7 +11,7 @@ import qrcode from 'qrcode-generator';
 import { emoteBar, emotesOn, onSend, seatEmotes, setEmotes, showEmote, suggestEmotes } from './emotes.js';
 import { signalTurn, soundOn, setSound } from './signal.js';
 import { CREDITS } from './photo-credits.js';
-import { CAST, CAST_IDS, TAMIL_IDS } from './cast.js';
+import { CAST, CAST_IDS, TAMIL_IDS, NEWER_IDS } from './cast.js';
 import { markGame, castLocked, LOCK_KEY } from './lock.js';
 import { HAND_SIZES, PLACES, HINTS_PER_CARD, ordinal, TURN_SECONDS, GAME_MINUTES, MAX_TURN_SECONDS, MAX_GAME_MINUTES, maxHand, deckIds } from './limits.js';
 import { ROOM_CLOSED, warmUp, hostRoom, joinRoom, savedSeat, reloadedSeat, seatCode, forgetSeat, rememberLeft, leftId, possibleCode } from './net.js';
@@ -33,6 +33,7 @@ const gameTimer = { preset: 30, custom: '' };
 let deadlines = null; // when the turn and the game end, by this device's clock
 let reuse = false;
 let tamil = false;
+let newer = false;
 
 // Text only ever goes in through textContent, so names from other players are safe.
 function h(tag, props = {}, ...children) {
@@ -301,13 +302,13 @@ function qr() {
 // The choices are kept with the room, so that the deal can start without anyone at the host.
 function saveOptions(key) {
   const timer = { turnSeconds: turnTimer, gameMinutes: gameTimer }[key];
-  const value = timer ? timerValue(timer) : { handSize, reuse, tamil }[key];
+  const value = timer ? timerValue(timer) : { handSize, reuse, tamil, newer }[key];
   if (timer?.preset === 'custom' && !value) return; // still being typed
   session.options({ [key]: value });
 }
 
 // What the form on this device says now.
-const shownOptions = () => ({ handSize, reuse, tamil, turnSeconds: timerValue(turnTimer), gameMinutes: timerValue(gameTimer) });
+const shownOptions = () => ({ handSize, reuse, tamil, newer, turnSeconds: timerValue(turnTimer), gameMinutes: timerValue(gameTimer) });
 let seenOptions = null;
 
 // Shows the room's choices, after a reload or when someone else changes them. Only what changed is
@@ -322,6 +323,7 @@ function loadOptions(options) {
     if (key === 'handSize') handSize = options.handSize;
     else if (key === 'reuse') reuse = options.reuse;
     else if (key === 'tamil') tamil = options.tamil;
+    else if (key === 'newer') newer = options.newer === true;
     else if (key === 'turnSeconds') set(turnTimer, options.turnSeconds, TURN_SECONDS);
     else set(gameTimer, options.gameMinutes, GAME_MINUTES);
   }
@@ -349,7 +351,7 @@ function settingsLine() {
   if (canSet()) return null;
   const o = shownOptions(); // loadOptions keeps these as the host set them
   return h('p', { class: 'hint settings-line' }, [`${o.handSize} cards each`, o.turnSeconds ? `${o.turnSeconds} seconds a turn` : 'no turn limit',
-    o.gameMinutes ? `${o.gameMinutes} minute game` : 'no game limit', o.reuse && 'movies can repeat', o.tamil && 'with Tamil stars'].filter(Boolean).join(', '));
+    o.gameMinutes ? `${o.gameMinutes} minute game` : 'no game limit', o.reuse && 'movies can repeat', o.tamil && 'with Tamil stars', o.newer && 'with newer actors'].filter(Boolean).join(', '));
 }
 
 const wins = (p) => `${p.wins} ${p.wins === 1 ? 'win' : 'wins'}`;
@@ -379,7 +381,7 @@ function timerChoice(id, label, unit, options, max, timer, key) {
 const canSet = () => isHost() || Boolean(view.screen);
 
 function settingsFields() {
-  const most = maxHand(view.players.length, deckIds(tamil).length);
+  const most = maxHand(view.players.length, deckIds(tamil, newer).length);
   if (handSize > most) handSize = most;
   return [
     h('label', {}, 'Cards each ', h('select', { id: 'hand-size', onchange: (e) => { handSize = Number(e.target.value); saveOptions('handSize'); } },
@@ -388,6 +390,8 @@ function settingsFields() {
     timerChoice('game-minutes', 'Game ends after', 'minutes', GAME_MINUTES, MAX_GAME_MINUTES, gameTimer, 'gameMinutes'),
     h('label', { class: 'check' }, h('input', { type: 'checkbox', id: 'reuse', checked: reuse, onchange: (e) => { reuse = e.target.checked; saveOptions('reuse'); } }),
       h('span', {}, 'Allow the same movie more than once')),
+    h('label', { class: 'check' }, h('input', { type: 'checkbox', id: 'newer', checked: newer, onchange: (e) => { newer = e.target.checked; saveOptions('newer'); render(); } }),
+      h('span', {}, `Add the ${NEWER_IDS.length} newer actors (off: original cast only)`)),
     h('label', { class: 'check' }, h('input', { type: 'checkbox', id: 'tamil', checked: tamil, onchange: (e) => { tamil = e.target.checked; saveOptions('tamil'); render(); } }),
       h('span', {}, `Add ${TAMIL_IDS.length} Tamil stars with the most Telugu connections`)),
   ];
@@ -402,7 +406,7 @@ function settingsBox() {
 }
 
 function lobby() {
-  preloadPhotos(deckIds(tamil || view.options?.tamil));
+  preloadPhotos(deckIds(tamil || view.options?.tamil, newer || view.options?.newer));
   const amHost = isHost();
   const board = amHost && view.screen;
   return h('section', { class: `screen lobby${board ? ' board' : ''}` },
@@ -422,7 +426,7 @@ function lobby() {
     canSet()
       ? h('form', { class: 'panel', onsubmit: (e) => {
         e.preventDefault();
-        session.start({ handSize, reuse, tamil, turnSeconds: timerValue(turnTimer), gameMinutes: timerValue(gameTimer) });
+        session.start({ handSize, reuse, tamil, newer, turnSeconds: timerValue(turnTimer), gameMinutes: timerValue(gameTimer) });
       } },
         ...settingsFields(),
         amHost && h('button', { class: 'link', id: 'start', disabled: view.players.length < 2, type: 'submit' }, 'Deal now without waiting'),
@@ -533,7 +537,7 @@ function hintButton(busy) {
 }
 
 function table() {
-  preloadPhotos(deckIds(view.tamil));
+  preloadPhotos(deckIds(view.tamil, view.newer));
   const mine = view.turn === view.me;
   const amHost = isHost();
   const board = amHost && view.screen;
@@ -687,4 +691,4 @@ if (seat && (!invited || invited === seatCode(seat))) {
 } else render();
 refreshIfOld();
 // The first screen is up. Fetch what the next tap needs, and for someone invited to a game, the photos too.
-warmUp(!invited).then(() => { if (invited) preloadPhotos(deckIds(false)); });
+warmUp(!invited).then(() => { if (invited) preloadPhotos(deckIds(false, false)); });

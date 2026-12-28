@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { CAST, CAST_IDS, TAMIL_IDS } from '../src/cast.js';
+import { CAST, CAST_IDS, TAMIL_IDS, NEWER_IDS } from '../src/cast.js';
 import { MOVIES } from '../src/movies.js';
 import { findMovie, otherFilm, shownTitle } from '../src/match.js';
 import * as engine from '../src/engine.js';
@@ -167,7 +167,7 @@ test('Tamil actors are dealt only when the host turns them on', () => {
     engine.start(game, 7);
     assert.ok(!cards().some((id) => TAMIL_IDS.includes(id)));
     engine.start(game, 7, Math.random, false, true);
-    assert.equal(cards().length, CAST_IDS.length);
+    assert.equal(cards().length, engine.deckIds(true, false).length);
     assert.ok(MOVIES.filter((m) => m.cast.includes(game.pile[0])).length >= 12, game.pile[0]);
   }
 });
@@ -437,7 +437,7 @@ test('whole games with automatic draws always end and keep every card', () => {
       }
       if (!done) engine.pass(game, player.id, game.turnNo);
       const all = [...game.players.flatMap((p) => p.hand), ...game.pile, ...game.deck];
-      assert.equal(all.length, engine.deckIds(game.tamil).length);
+      assert.equal(all.length, engine.deckIds(game.tamil, game.newer).length);
       assert.equal(new Set(all).size, all.length);
     }
     const places = game.players.map((p) => p.place).sort();
@@ -727,4 +727,10 @@ test('the winner took the fewest turns, then the fewest hints, so the round is p
   wait(game, 40);
   assert.equal(game.phase, 'over');
   assert.deepEqual(game.players.map((p) => p.place), [1, 2]);
+});
+
+test('the newer actors are dealt only when turned on', () => {
+  assert.equal(NEWER_IDS.length, 87);
+  assert.ok(engine.deckIds(false, false).every((id) => !NEWER_IDS.includes(id)));
+  assert.equal(engine.deckIds(true, true).length, engine.deckIds(true, false).length + NEWER_IDS.length);
 });

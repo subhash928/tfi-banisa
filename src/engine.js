@@ -12,8 +12,8 @@ export const MAX_PLAYERS = 8;
 const validLimit = (n, max) => Number.isInteger(n) && n >= 0 && n <= max;
 
 export function createGame(code) {
-  return { code, phase: 'lobby', players: [], handSize: 5, turnSeconds: 60, gameMinutes: 30, reuse: false, autoDraw: true, tamil: false, deck: [], pile: [], turn: 0, turnNo: 0, misses: 0, usedMovies: [], log: [], winner: null, dealAt: null,
-    options: { handSize: 5, reuse: false, tamil: false, turnSeconds: 60, gameMinutes: 30 } };
+  return { code, phase: 'lobby', players: [], handSize: 5, turnSeconds: 60, gameMinutes: 30, reuse: false, autoDraw: true, tamil: false, newer: false, deck: [], pile: [], turn: 0, turnNo: 0, misses: 0, usedMovies: [], log: [], winner: null, dealAt: null,
+    options: { handSize: 5, reuse: false, tamil: false, newer: false, turnSeconds: 60, gameMinutes: 30 } };
 }
 
 const note = (game, text, kind = 'info') => {
@@ -122,16 +122,17 @@ export function shuffle(list, random = Math.random) {
 // A card with only a few films makes a hard opening.
 const goodOpener = (id) => CAST[id].group !== 'support' && MOVIES.filter((m) => m.cast.includes(id)).length >= 12;
 
-export function start(game, handSize = game.handSize, random = Math.random, reuse = false, tamil = false, { turnSeconds = 0, gameMinutes = 0, now = Date.now() } = {}) {
+export function start(game, handSize = game.handSize, random = Math.random, reuse = false, tamil = false, { turnSeconds = 0, gameMinutes = 0, newer = false, now = Date.now() } = {}) {
   if (game.players.length < 2) return 'You need at least 2 players.';
   if (!validLimit(turnSeconds, MAX_TURN_SECONDS)) return `Choose 1–${MAX_TURN_SECONDS} seconds per turn or no limit.`;
   if (!validLimit(gameMinutes, MAX_GAME_MINUTES)) return `Choose 1–${MAX_GAME_MINUTES} minutes per game or no limit.`;
   game.reuse = reuse === true;
   game.tamil = tamil === true;
+  game.newer = newer === true;
   game.turnSeconds = turnSeconds;
   game.gameMinutes = gameMinutes;
-  game.handSize = Math.min(HAND_SIZES.includes(handSize) ? handSize : 5, maxHand(game.players.length, deckIds(game.tamil).length));
-  let deck = shuffle(deckIds(game.tamil), random);
+  game.handSize = Math.min(HAND_SIZES.includes(handSize) ? handSize : 5, maxHand(game.players.length, deckIds(game.tamil, game.newer).length));
+  let deck = shuffle(deckIds(game.tamil, game.newer), random);
   // Open on a star with plenty of films, so the first turn is playable.
   const first = deck.find(goodOpener);
   deck = deck.filter((id) => id !== first);
@@ -139,7 +140,7 @@ export function start(game, handSize = game.handSize, random = Math.random, reus
   Object.assign(game, { dealAt: null, phase: 'playing', deck, pile: [first], turn: Math.floor(random() * game.players.length), turnNo: 1, misses: 0, usedMovies: [], log: [], more: false, winner: null, drewTurn: null, turnStartedAt: now, aloneMs: 0, optionsBy: null,
     clockAt: now, turnEndsAt: now + game.turnSeconds * 1000, gameEndsAt: now + game.gameMinutes * 60000 });
   game.players[game.turn].turns = 1;
-  note(game, `Cards dealt. ${game.players[game.turn].name} goes first.${game.tamil ? ' Tamil stars are in the deck.' : ''}${game.reuse ? ' Movies can be used again.' : ''}`);
+  note(game, `Cards dealt. ${game.players[game.turn].name} goes first.${game.tamil ? ' Tamil stars are in the deck.' : ''}${game.newer ? ' Newer actors are in the deck.' : ''}${game.reuse ? ' Movies can be used again.' : ''}`);
   settle(game, random);
   return null;
 }
@@ -476,6 +477,7 @@ const OPTION_CHECKS = {
   handSize: (v) => HAND_SIZES.includes(v),
   reuse: (v) => typeof v === 'boolean',
   tamil: (v) => typeof v === 'boolean',
+  newer: (v) => typeof v === 'boolean',
   turnSeconds: (v) => validLimit(v, MAX_TURN_SECONDS),
   gameMinutes: (v) => validLimit(v, MAX_GAME_MINUTES),
 };
@@ -510,8 +512,8 @@ export function readyTick(game, now = Date.now(), random = Math.random) {
   }
   if (now < game.dealAt) return false;
   if (game.phase === 'over') backToLobby(game);
-  const { handSize, reuse, tamil, turnSeconds, gameMinutes } = game.options || {};
-  const error = start(game, handSize, random, reuse, tamil, { turnSeconds, gameMinutes, now });
+  const { handSize, reuse, tamil, newer, turnSeconds, gameMinutes } = game.options || {};
+  const error = start(game, handSize, random, reuse, tamil, { turnSeconds, gameMinutes, newer, now });
   if (error) {
     game.dealAt = null;
     game.players.forEach((p) => { p.ready = false; });
@@ -532,6 +534,7 @@ export function viewFor(game, id, online = () => true) {
     reuse: game.reuse,
     screen: Boolean(game.screen), // the host only shows the table and holds no cards
     tamil: game.tamil,
+    newer: game.newer,
     me,
     turn: game.turn,
     turnNo: game.turnNo,

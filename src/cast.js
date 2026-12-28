@@ -72,7 +72,8 @@ const rows = [
   ['pragathi', 'Pragathi', 'ప్రగతి', 'Character', 'support'],
   ['samuthirakani', 'Samuthirakani', 'సముద్రఖని', 'Character', 'support'],
   ['rajeev', 'Rajeev Kanakala', 'రాజీవ్ కనకాల', 'Character', 'support'],
-  // Added 2026-12-28: newer actors, and leads from the early 2000s.
+  // Added 2026-12-28: newer actors, and leads from the early 2000s. Everything from here to the end of
+  // this list is dealt only when the newer actors are turned on.
   ['naveenp', 'Naveen Polishetty', 'నవీన్ పోలిశెట్టి', 'Lead', 'hero'],
   ['vishwak', 'Vishwak Sen', 'విశ్వక్ సేన్', 'Mass Ka Das', 'hero'],
   ['siddhu', 'Siddhu Jonnalagadda', 'సిద్ధు జొన్నలగడ్డ', 'Star Boy', 'hero'],
@@ -161,6 +162,7 @@ const rows = [
   ['brahmaji', 'Brahmaji', 'బ్రహ్మాజీ', 'Character', 'support'],
   ['prudhvi', 'Prudhvi Raj', 'పృథ్వీ రాజ్', 'Comedy', 'support'],
 ];
+export const NEWER_IDS = rows.slice(rows.findIndex((r) => r[0] === 'naveenp')).map((r) => r[0]);
 // Tamil stars, dealt only when the host turns them on. movies.js lists them only for lead roles,
 // including Tamil films released dubbed in Telugu.
 const tamilRows = [
