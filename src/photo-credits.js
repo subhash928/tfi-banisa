@@ -573,5 +573,647 @@ export const CREDITS = {
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Rajiv_Kanakala.jpg"
+ },
+ "venumadhav": {
+  "src": "https://i.ytimg.com/sb/OEIFcfUcBhA/storyboard3_L2/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCO6AkdwF&sigh=rs$AOn4CLCC2i04TpRvZY6idWDgZeWfi8dZkQ",
+  "by": "ETV Andhra Pradesh",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.youtube.com/watch?v=OEIFcfUcBhA&t=45s",
+  "localOnly": true
+ },
+ "naresh": {
+  "src": "https://i.ytimg.com/sb/wEr8vp4gxvc/storyboard3_L3/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCLbH6rQG&sigh=rs$AOn4CLALhCjcpQOEsHpn453is-OzdNinMg",
+  "by": "ANN Telugu",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.youtube.com/watch?v=wEr8vp4gxvc&t=9s",
+  "localOnly": true
+ },
+ "jpr": {
+  "src": "https://i.ytimg.com/sb/mp1z8ekjEec/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCO3EsL4G&sigh=rs$AOn4CLAI-bxMBdPOXWPhTHPXJ6caCtG09g",
+  "by": "Sakshi TV",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.youtube.com/watch?v=mp1z8ekjEec&t=60s",
+  "localOnly": true
+ },
+ "naveenp": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Naveen_Polishetty.png/250px-Naveen_Polishetty.png",
+  "by": "A1tv Telugu Film",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Naveen_Polishetty.png"
+ },
+ "vishwak": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Vishwak_Sen_%28cropped%29_%28cropped%29.jpg",
+  "by": "Arif Minhaz",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vishwak_Sen_%28cropped%29_%28cropped%29.jpg"
+ },
+ "siddhu": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Siddhu_Jonnalagadda_in_2022.jpg/500px-Siddhu_Jonnalagadda_in_2022.jpg",
+  "by": "Super Macha",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Siddhu_Jonnalagadda_in_2022.jpg"
+ },
+ "priyadarshi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Priyadarshi.jpg/500px-Priyadarshi.jpg",
+  "by": "Batthini Vinay Kumar Goud",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Priyadarshi.jpg"
+ },
+ "bellamkonda": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Bellamkonda_Sai_Srinivas_%28cropped%29.jpg/500px-Bellamkonda_Sai_Srinivas_%28cropped%29.jpg",
+  "by": "Manjur Alam Khan",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bellamkonda_Sai_Srinivas_%28cropped%29.jpg"
+ },
+ "akhil": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Akkineni_Akhil.jpg/250px-Akkineni_Akhil.jpg",
+  "by": "Telugu Mirchi",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Akkineni_Akhil.jpg"
+ },
+ "uday": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Udaykiran.jpg/500px-Udaykiran.jpg",
+  "by": "Ramakrishna Reddy y from Pune, India",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Udaykiran.jpg"
+ },
+ "tarun": {
+  "src": "https://i.ytimg.com/sb/oa0iXUuOC2c/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCK-U0KcG&sigh=rs$AOn4CLAqjAdr7T3w-KBubBBItRRHwMdzhw",
+  "by": "TIRUMALA JYOTHI",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.youtube.com/watch?v=oa0iXUuOC2c&t=2s",
+  "localOnly": true
+ },
+ "vishnu": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Vishnu_Manchu_photoshoot_2014.jpg/500px-Vishnu_Manchu_photoshoot_2014.jpg",
+  "by": "Pravbv",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vishnu_Manchu_photoshoot_2014.jpg"
+ },
+ "manoj": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Manchu_Manoj_babu.jpg/960px-Manchu_Manoj_babu.jpg",
+  "by": "Ntrtrust",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Manchu_Manoj_babu.jpg"
+ },
+ "sesh": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Adivi_Sesh.png/330px-Adivi_Sesh.png",
+  "by": "Sreeni Media",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Adivi_Sesh.png"
+ },
+ "teja": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Teja_Sajja_at_IIFA_Utsavam_%28cropped%29.jpg/500px-Teja_Sajja_at_IIFA_Utsavam_%28cropped%29.jpg",
+  "by": "Championdaku",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Teja_Sajja_at_IIFA_Utsavam_%28cropped%29.jpg"
+ },
+ "nikhil": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Nikhil_at_an_interview_for_the_movie_Keshava.png/250px-Nikhil_at_an_interview_for_the_movie_Keshava.png",
+  "by": "Sakshi TV",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nikhil_at_an_interview_for_the_movie_Keshava.png"
+ },
+ "sreevishnu": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Actor_Sree_Vishnu.png/250px-Actor_Sree_Vishnu.png",
+  "by": "Madhuram Videos",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Actor_Sree_Vishnu.png"
+ },
+ "satyadev": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Satyadev_%28cropped%29.jpg/500px-Satyadev_%28cropped%29.jpg",
+  "by": "Aytas ved",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Satyadev_%28cropped%29.jpg"
+ },
+ "sudheer": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Sudheer_Babu_at_Saina_Nehwal%27s_wedding_reception_%28cropped%29.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sudheer_Babu_at_Saina_Nehwal%27s_wedding_reception_%28cropped%29.jpg"
+ },
+ "sundeep": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sundeep_Kishan_at_%27Shor_in_the_City%27_screening_%28cropped%29.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sundeep_Kishan_at_%27Shor_in_the_City%27_screening_%28cropped%29.jpg"
+ },
+ "rajtarun": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Raj.Tarun.jpg/500px-Raj.Tarun.jpg",
+  "by": "Venkymama",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Raj.Tarun.jpg"
+ },
+ "shaurya": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Naga_Shaurya_promoting_Krishna_Vrinda_Vihari_in_September_2022.jpg",
+  "by": "Desiplaza TV USA on YouTube",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Naga_Shaurya_promoting_Krishna_Vrinda_Vihari_in_September_2022.jpg"
+ },
+ "saitej": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Sai_6.jpg",
+  "by": "Eelelectric25",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sai_6.jpg"
+ },
+ "vaisshnav": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Panja_Vaishnav_Tej.png/250px-Panja_Vaishnav_Tej.png",
+  "by": "https://www.youtube.com/channel/UCnq8_H00sbQH6NoGJ-8ftJQ",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panja_Vaishnav_Tej.png"
+ },
+ "suhas": {
+  "src": "https://i.ytimg.com/sb/hMdaNFT63mA/storyboard3_L3/M4.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCNqpyLEG&sigh=rs$AOn4CLCC80KXLOBO1uM2qiOPCnDeRRmDkg",
+  "by": "Geethu Talkies",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.youtube.com/watch?v=hMdaNFT63mA&t=360s",
+  "localOnly": true
+ },
+ "kiran": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Kiran_Abbavaram.png",
+  "by": "https://www.youtube.com/channel/UCnq8_H00sbQH6NoGJ-8ftJQ",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kiran_Abbavaram.png"
+ },
+ "karthikeya": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Actor_Karthikeya.png/500px-Actor_Karthikeya.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "by": "Film Jalsa",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Actor_Karthikeya.png"
+ },
+ "kalyanram": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kalyan_Ram.png/500px-Kalyan_Ram.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "by": "https://www.youtube.com/channel/UCnq8_H00sbQH6NoGJ-8ftJQ",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kalyan_Ram.png"
+ },
+ "allari": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Allari_Naresh_at_Ugram_pressmeet.jpg/500px-Allari_Naresh_at_Ugram_pressmeet.jpg",
+  "by": "SkyVideos Telugu",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Allari_Naresh_at_Ugram_pressmeet.jpg"
+ },
+ "aadhi": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Aadhi_Pinisetty_at_Maragatha_Naanayam_audio_launch_%28cropped%29.jpg/500px-Aadhi_Pinisetty_at_Maragatha_Naanayam_audio_launch_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "by": "Sriram Narasimhan, silverscreen.in",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aadhi_Pinisetty_at_Maragatha_Naanayam_audio_launch_(cropped).jpg"
+ },
+ "aadi": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Aadi-Sai-Kumar-2-682x1024.jpg/500px-Aadi-Sai-Kumar-2-682x1024.jpg",
+  "by": "Panjaa2013",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Aadi-Sai-Kumar-2-682x1024.jpg"
+ },
+ "navdeep": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Navdeep_Pallapollu_TeachAIDS.jpg/500px-Navdeep_Pallapollu_TeachAIDS.jpg",
+  "by": "TeachAIDS (http://TeachAIDS.org)",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Navdeep_Pallapollu_TeachAIDS.jpg"
+ },
+ "naveenc": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Actor_Naveen_Chandra.JPG/500px-Actor_Naveen_Chandra.JPG",
+  "by": "MjrPraveen",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Actor_Naveen_Chandra.JPG"
+ },
+ "rohit": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Nara_Rohith.jpg/960px-Nara_Rohith.jpg",
+  "by": "Batthini Vinay Kumar Goud",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nara_Rohith.jpg"
+ },
+ "roshan": {
+  "src": "https://i.ytimg.com/sb/Sa18JIdMX0k/storyboard3_L2/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCLGl9ooG&sigh=rs$AOn4CLDtLsJtq890VuE9RCK0rVRJpFyJDQ",
+  "by": "Top tv",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.youtube.com/watch?v=Sa18JIdMX0k&t=400s",
+  "localOnly": true
+ },
+ "anandd": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Anand_Deverakonda_in_2023.jpg/500px-Anand_Deverakonda_in_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "by": "OHRA Filminfo",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anand_Deverakonda_in_2023.jpg"
+ },
+ "santosh": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Santosh_Shoban.jpg/500px-Santosh_Shoban.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "by": "Desiplaza TV USA on YouTube",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Santosh_Shoban.jpg"
+ },
+ "sirish": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Allu-sirish-much-thrilled-malayalam-debut-1971-beyond-borders.jpg",
+  "by": "rithina",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Allu-sirish-much-thrilled-malayalam-debut-1971-beyond-borders.jpg"
+ },
+ "sumanth": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/SumanthKumar2_%28cropped%29.jpg/500px-SumanthKumar2_%28cropped%29.jpg",
+  "by": "Karthikkanch",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SumanthKumar2_(cropped).jpg"
+ },
+ "venut": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Venu_Thottempudi.jpg/500px-Venu_Thottempudi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "by": "author",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Venu_Thottempudi.jpg"
+ },
+ "sivaji": {
+  "src": "https://i.ytimg.com/sb/ovCd8xRxiKA/storyboard3_L2/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCImeuY8G&sigh=rs$AOn4CLAnbWb9WLxmH0HgWC9U1nMWCW0dLA",
+  "by": "Aditya Kumar Soma",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.youtube.com/watch?v=ovCd8xRxiKA&t=120s",
+  "localOnly": true
+ },
+ "varuns": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Varun_Sandesh_speech_in_Micheal_movie%27s_trailer_lunch_event.jpg/500px-Varun_Sandesh_speech_in_Micheal_movie%27s_trailer_lunch_event.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "by": "J Media Factory on YouTube",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Varun_Sandesh_speech_in_Micheal_movie%27s_trailer_lunch_event.jpg"
+ },
+ "sushanth": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Sushanth_%28telugu_hero%29.png/500px-Sushanth_%28telugu_hero%29.png",
+  "by": "https://www.youtube.com/etvnews",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sushanth_(telugu_hero).png"
+ },
+ "mrunal": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Mrunal_Thakur_snapped_at_the_grand_celebration_of_Maddock_Films%E2%80%99_remarkable_journey_in_cinema_%28cropped%29.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Mrunal_Thakur_snapped_at_the_grand_celebration_of_Maddock_Films%E2%80%99_remarkable_journey_in_cinema_%28cropped%29.jpg"
+ },
+ "raashii": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Raashi_Khanna_at_the_premiere_of_film_12th_Fail_%28cropped%29.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Raashi_Khanna_at_the_premiere_of_film_12th_Fail_%28cropped%29.jpg"
+ },
+ "lavanya": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Lavanya_tripati_from_the_sets_of_mister.png",
+  "by": "madhuram videos",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Lavanya_tripati_from_the_sets_of_mister.png"
+ },
+ "nivetha": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Nivetha_Thomas.png",
+  "by": "https://www.youtube.com/channel/UCnq8_H00sbQH6NoGJ-8ftJQ",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Nivetha_Thomas.png"
+ },
+ "pethuraj": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Photos-Celebrities-snapped-attending-the-press-conference-of-Das-Ka-Dhamki-5_%28cropped%29.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Photos-Celebrities-snapped-attending-the-press-conference-of-Das-Ka-Dhamki-5_%28cropped%29.jpg"
+ },
+ "regina": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Regina_Cassandra_at_the_teaser_launch_%28cropped%29.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Regina_Cassandra_at_the_teaser_launch_%28cropped%29.jpg"
+ },
+ "catherine": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Catherine_Tresa_at_the_Kalakalappu_2_Press_Meet_%28cropped%29.jpg",
+  "by": "Sriram Narasimhan Silverscreen Media Inc. (https://silverscreen.in)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Catherine_Tresa_at_the_Kalakalappu_2_Press_Meet_%28cropped%29.jpg"
+ },
+ "mehreen": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Mehreen_Pirzada_grace_the_media_meet_of_Phillauri.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Mehreen_Pirzada_grace_the_media_meet_of_Phillauri.jpg"
+ },
+ "ritu": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ritu_Varma_%28cropped%29.jpg",
+  "by": "Lakumen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Ritu_Varma_%28cropped%29.jpg"
+ },
+ "anjali": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Anjali_at_60th_South_Filmfare_Awards_2013.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Anjali_at_60th_South_Filmfare_Awards_2013.jpg"
+ },
+ "faria": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Faria_Abdullah.png",
+  "by": "https://www.youtube.com/channel/UCnq8_H00sbQH6NoGJ-8ftJQ",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Faria_Abdullah.png"
+ },
+ "meenakshi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Meenakshi_in_an_interview.png",
+  "by": "https://www.youtube.com/@CineHome",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Meenakshi_in_an_interview.png"
+ },
+ "krithi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Krithi_Shetty_in_2024_%28cropped%29.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Krithi_Shetty_in_2024_%28cropped%29.jpg"
+ },
+ "samyuktha": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Samyuktha_Menon.jpg",
+  "by": "Chennai Passangai",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Samyuktha_Menon.jpg"
+ },
+ "nabha": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Nabha_Natesh_at_Maestro_prerelease_event_in_2021.jpg",
+  "by": "Star Frames",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Nabha_Natesh_at_Maestro_prerelease_event_in_2021.jpg"
+ },
+ "nidhhi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Nidhhi_Agerwal_grace_the_GQ_Best_Dressed_Awards_2018_%2810%29_%28cropped%29.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Nidhhi_Agerwal_grace_the_GQ_Best_Dressed_Awards_2018_%2810%29_%28cropped%29.jpg"
+ },
+ "eesha": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/EeshaRebbaGold_%28cropped%29.jpg",
+  "by": "MeherKilaru",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:EeshaRebbaGold_%28cropped%29.jpg"
+ },
+ "hebah": {
+  "src": "https://i.ytimg.com/sb/Mqw_pifUWXc/storyboard3_L3/M5.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCKHJnKoG&sigh=rs$AOn4CLCXtwDFfzIQuo3nx2DtVZ3i72uajQ",
+  "by": "Sudha Official (24 Studio Official)",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.youtube.com/watch?v=Mqw_pifUWXc&t=265s",
+  "localOnly": true
+ },
+ "vaishnavi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Vaishnavi_Chaitanya_2023.jpg",
+  "by": "OHRA Filminfo",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Vaishnavi_Chaitanya_2023.jpg"
+ },
+ "varalaxmi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Varalaxmy_Sarathkumar_%28cropped%29.jpg",
+  "by": "DayanKamal",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Varalaxmy_Sarathkumar_%28cropped%29.jpg"
+ },
+ "malvika": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Malvika_Nair.jpg/500px-Malvika_Nair.jpg",
+  "by": "MeherKilaru",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Malvika_Nair.jpg"
+ },
+ "neha": {
+  "src": "https://i.ytimg.com/sb/pAn3bULN2WM/storyboard3_L3/M3.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCL2N86YG&sigh=rs$AOn4CLCQE5Q4YU09ilZEIfHgxlOCjCkVhA",
+  "by": "Political Craft",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.youtube.com/watch?v=pAn3bULN2WM&t=31s",
+  "localOnly": true
+ },
+ "anupama": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/AnupamaParameswaran_%28cropped%29.jpg",
+  "by": "Avinashrint2",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:AnupamaParameswaran_%28cropped%29.jpg"
+ },
+ "bhagyashri": {
+  "src": "https://i.ytimg.com/sb/0MIsK-Raoh4/storyboard3_L3/M6.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCK2BkNIG&sigh=rs$AOn4CLB0P8PbwhLC63YUgVCM2eC274OaPQ",
+  "by": "SANDESH TV",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.youtube.com/watch?v=0MIsK-Raoh4&t=58s",
+  "localOnly": true
+ },
+ "priyankam": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Priyanka_Arul_Mohan_in_Saree_27_February_2024_%28cropped%29.jpg",
+  "by": "The Cults Bay",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Priyanka_Arul_Mohan_in_Saree_27_February_2024_%28cropped%29.jpg"
+ },
+ "shraddha": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Shraddha_Srinath.png",
+  "by": "Abinaya TV",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Shraddha_Srinath.png"
+ },
+ "ashika": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Ashika_Ranganath.jpg",
+  "by": "Ashika Ranganath",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Ashika_Ranganath.jpg"
+ },
+ "janhvi": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Janhvi_Kapoor_in_her_brand_Jahn_Beauty_launch_celebration.jpg/500px-Janhvi_Kapoor_in_her_brand_Jahn_Beauty_launch_celebration.jpg",
+  "by": "Harman865",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Janhvi_Kapoor_in_her_brand_Jahn_Beauty_launch_celebration.jpg"
+ },
+ "bhumika": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bhumika_Chawla_at_the_red_carpet_of_69th_Filmfare_Awards_2024_%28cropped%29.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Bhumika_Chawla_at_the_red_carpet_of_69th_Filmfare_Awards_2024_%28cropped%29.jpg"
+ },
+ "charmy": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Charmi_Kaur_CCL_updates.jpg/500px-Charmi_Kaur_CCL_updates.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Charmi_Kaur_CCL_updates.jpg"
+ },
+ "aarthi": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Aarthi_Agarwal.jpg/500px-Aarthi_Agarwal.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Aarthi_Agarwal.jpg"
+ },
+ "sneha": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Sneha_at_Un_Samayal_Arayil_Press_Meet.jpg",
+  "by": "Silverscreen Media Inc. (https://silverscreen.in)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Sneha_at_Un_Samayal_Arayil_Press_Meet.jpg"
+ },
+ "simran": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Simran_in_2023_%28cropped%29.jpg/960px-Simran_in_2023_%28cropped%29.jpg",
+  "by": "Earthyan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Simran_in_2023_%28cropped%29.jpg"
+ },
+ "sadha": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Sada_at_Click_film_photo_shoot.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Sada_at_Click_film_photo_shoot.jpg"
+ },
+ "kamalinee": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kamalinee_Mukherjee_Born_4_March_1984.jpg/500px-Kamalinee_Mukherjee_Born_4_March_1984.jpg",
+  "by": "Kpm21",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Kamalinee_Mukherjee_Born_4_March_1984.jpg"
+ },
+ "meera": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Meerajasmine.jpg/500px-Meerajasmine.jpg",
+  "by": "Jasmeeranmine",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Meerajasmine.jpg"
+ },
+ "asin": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/ASIN_THOTTUMKAL_CROP.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:ASIN_THOTTUMKAL_CROP.jpg"
+ },
+ "hansika": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Hansika_Motwani_at_HELLO%21_Hall_of_Fame_Awards_2023_%281%29_%28cropped%29.jpg/960px-Hansika_Motwani_at_HELLO%21_Hall_of_Fame_Awards_2023_%281%29_%28cropped%29.jpg",
+  "by": "Verghese TK",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Hansika_Motwani_at_HELLO%21_Hall_of_Fame_Awards_2023_%281%29_%28cropped%29.jpg"
+ },
+ "priyamani": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Priyamani_at_Filmfare_Awards_South_%28cropped%29.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Priyamani_at_Filmfare_Awards_South_%28cropped%29.jpg"
+ },
+ "laya": {
+  "src": "https://i.ytimg.com/sb/kotaU3i1H0U/storyboard3_L2/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCISHuKAG&sigh=rs$AOn4CLA8fHx9TxSHnkmfiU2oA41GdBPTlg",
+  "by": "B24 Telugu News",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.youtube.com/watch?v=kotaU3i1H0U&t=11s",
+  "localOnly": true
+ },
+ "swathi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Swati_TeachAIDS_Launch_2010.jpg",
+  "by": "TeachAIDS (http://TeachAIDS.org)",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Swati_TeachAIDS_Launch_2010.jpg"
+ },
+ "taapsee": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Taapsee_Pannu_grace_the_special_screening_of_%27Pink%27_%2801%29_%28cropped%29.jpg",
+  "by": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Taapsee_Pannu_grace_the_special_screening_of_%27Pink%27_%2801%29_%28cropped%29.jpg"
+ },
+ "satya": {
+  "src": "https://thumb.wikimedia.org/wikipedia/te/thumb/0/0f/Satya_akkala.jpg/500px-Satya_akkala.jpg?utm_source=te.wikipedia.org&utm_campaign=index&utm_content=thumbnail&_=20210417131911",
+  "by": "Satya akkala",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://te.wikipedia.org/wiki/File:Satya_akkala.jpg"
+ },
+ "harsha": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Harsha_Chemudu.jpg/500px-Harsha_Chemudu.jpg",
+  "by": "People Media Factory on YouTube",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Harsha_Chemudu.jpg"
+ },
+ "rahulrk": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Rahul_Ramakrishna_receiving_felicitation_from_Mamidi_Harikrishna_in_Telangana_Avatharana_Filmotsavam_Award_ceremony_in_Ravindra_Bharathi_%2805.06.2018%29.jpg/500px-Rahul_Ramakrishna_receiving_felicitation_from_Mamidi_Harikrishna_in_Telangana_Avatharana_Filmotsavam_Award_ceremony_in_Ravindra_Bharathi_%2805.06.2018%29.jpg",
+  "by": "Department of Language and Culture, Government of Telangana",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rahul_Ramakrishna_receiving_felicitation_from_Mamidi_Harikrishna_in_Telangana_Avatharana_Filmotsavam_Award_ceremony_in_Ravindra_Bharathi_(05.06.2018).jpg"
+ },
+ "brahmaji": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Brahmaji_Indian_actor.jpg/960px-Brahmaji_Indian_actor.jpg",
+  "by": "Krishnam Bhaje",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brahmaji_Indian_actor.jpg"
+ },
+ "prudhvi": {
+  "src": "https://i.ytimg.com/sb/OC1iZTlq38o/storyboard3_L3/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCLeotr0G&sigh=rs$AOn4CLB-nUo-1p-vM6ZEA4IjPSwhf7S3Sg",
+  "by": "Sakshi TV",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.youtube.com/watch?v=OC1iZTlq38o&t=12s",
+  "localOnly": true
  }
 };

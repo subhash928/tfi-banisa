@@ -271,7 +271,7 @@ function photoCredits() {
   const link = (href, text) => h('a', { href, target: '_blank', rel: 'noopener' }, text);
   return h('details', { class: 'credits' },
     h('summary', {}, 'Photo credits'),
-    h('p', {}, 'Photos come from Wikimedia Commons and are cropped and resized. Cropped versions keep the licence of the original. The people shown are not connected with this game.'),
+    h('p', {}, 'Photos come from openly licensed sources and are cropped and resized. Cropped versions keep the licence of the original. The people shown are not connected with this game.'),
     h('ul', {}, Object.entries(CREDITS).filter(([id]) => CAST[id] && hasPhoto(id)).map(([id, c]) => h('li', {},
       link(c.page, CAST[id].name), ` by ${c.by}, `, c.licenseUrl ? link(c.licenseUrl, c.license) : c.license))));
 }

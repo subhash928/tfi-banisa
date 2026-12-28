@@ -40,8 +40,8 @@ const MOTIFS = [
 const PHOTOS = Object.fromEntries(Object.entries(
   import.meta.glob('./photos/*.webp', { eager: true, query: '?url&no-inline', import: 'default' }),
 ).map(([path, url]) => [path.match(/([^/]+)\.webp$/)[1], url]));
-// Without a local copy, the picture comes straight from Wikimedia Commons.
-const photoUrl = (id) => PHOTOS[id] || CREDITS[id]?.src;
+// Without a local copy, the picture comes straight from its credited source.
+const photoUrl = (id) => PHOTOS[id] || (CREDITS[id]?.localOnly ? undefined : CREDITS[id]?.src);
 export const hasPhoto = (id) => Boolean(photoUrl(id));
 const ready = new Set(); // photos already loaded once, so redrawn cards do not flicker
 

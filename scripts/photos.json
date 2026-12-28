@@ -264,5 +264,694 @@
  },
  "rajeev": {
   "file": "Rajiv Kanakala.jpg"
+ },
+ "venumadhav": {
+  "file": "Venu Madhav speaking to ETV press, video frame",
+  "box": [
+   0.03577235772357724,
+   0.8133333333333334,
+   0.11707317073170732
+  ],
+  "credit": {
+   "src": "https://i.ytimg.com/sb/OEIFcfUcBhA/storyboard3_L2/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCO6AkdwF&sigh=rs$AOn4CLCC2i04TpRvZY6idWDgZeWfi8dZkQ",
+   "by": "ETV Andhra Pradesh",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://www.youtube.com/watch?v=OEIFcfUcBhA&t=45s",
+   "localOnly": true
+  }
+ },
+ "naresh": {
+  "file": "Maa President Naresh About Venu Madhav (video frame 9s)",
+  "box": [
+   0.09479166666666666,
+   0.0,
+   0.140625
+  ],
+  "credit": {
+   "src": "https://i.ytimg.com/sb/wEr8vp4gxvc/storyboard3_L3/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCLbH6rQG&sigh=rs$AOn4CLALhCjcpQOEsHpn453is-OzdNinMg",
+   "by": "ANN Telugu",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://www.youtube.com/watch?v=wEr8vp4gxvc&t=9s",
+   "localOnly": true
+  }
+ },
+ "jpr": {
+  "file": "Chit-Chat With Jaya Prakash Reddy | Saradagakasepu (video frame 60s)",
+  "box": [
+   0.08645833333333333,
+   0.6796296296296296,
+   0.15416666666666667
+  ],
+  "credit": {
+   "src": "https://i.ytimg.com/sb/mp1z8ekjEec/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCO3EsL4G&sigh=rs$AOn4CLAI-bxMBdPOXWPhTHPXJ6caCtG09g",
+   "by": "Sakshi TV",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://www.youtube.com/watch?v=mp1z8ekjEec&t=60s",
+   "localOnly": true
+  }
+ },
+ "naveenp": {
+  "file": "Naveen Polishetty.png",
+  "box": [
+   0.08,
+   0.0,
+   0.86
+  ]
+ },
+ "vishwak": {
+  "file": "Vishwak Sen (cropped) (cropped).jpg",
+  "box": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "siddhu": {
+  "file": "Siddhu Jonnalagadda in 2022.jpg",
+  "box": [
+   0.1,
+   0.02,
+   0.79
+  ]
+ },
+ "priyadarshi": {
+  "file": "Priyadarshi.jpg",
+  "box": [
+   0.2,
+   0.0,
+   0.75
+  ]
+ },
+ "bellamkonda": {
+  "file": "Bellamkonda Sai Srinivas (cropped).jpg",
+  "box": [
+   0.18,
+   0.0,
+   0.67
+  ]
+ },
+ "akhil": {
+  "file": "Akkineni Akhil.jpg",
+  "box": [
+   0.03,
+   0.0,
+   0.97
+  ]
+ },
+ "uday": {
+  "file": "Udaykiran.jpg",
+  "box": [
+   0.02,
+   0.0,
+   0.9
+  ]
+ },
+ "tarun": {
+  "file": "Tarun at Tirumala, video frame",
+  "box": [
+   0.7763888888888889,
+   0.0,
+   0.19722222222222222
+  ],
+  "credit": {
+   "src": "https://i.ytimg.com/sb/oa0iXUuOC2c/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCK-U0KcG&sigh=rs$AOn4CLAqjAdr7T3w-KBubBBItRRHwMdzhw",
+   "by": "TIRUMALA JYOTHI",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://www.youtube.com/watch?v=oa0iXUuOC2c&t=2s",
+   "localOnly": true
+  }
+ },
+ "vishnu": {
+  "file": "Vishnu Manchu photoshoot 2014.jpg",
+  "box": [
+   0.0,
+   0.03,
+   1.0
+  ]
+ },
+ "manoj": {
+  "file": "Manchu Manoj babu.jpg",
+  "box": [
+   0.04,
+   0.0,
+   0.6
+  ]
+ },
+ "sesh": {
+  "file": "Adivi Sesh.png",
+  "box": [
+   0.18,
+   0.0,
+   0.7
+  ]
+ },
+ "teja": {
+  "file": "Teja Sajja at IIFA Utsavam (cropped).jpg",
+  "box": [
+   0.0,
+   0.01,
+   1.0
+  ]
+ },
+ "nikhil": {
+  "file": "Nikhil at an interview for the movie Keshava.png",
+  "box": [
+   0.04,
+   0.0,
+   0.9
+  ]
+ },
+ "sreevishnu": {
+  "file": "Actor Sree Vishnu.png",
+  "box": [
+   0.02,
+   0.0,
+   0.89
+  ]
+ },
+ "satyadev": {
+  "file": "Satyadev (cropped).jpg",
+  "box": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "sudheer": {
+  "file": "Sudheer Babu at Saina Nehwal's wedding reception (cropped).jpg",
+  "box": [
+   0.12,
+   0.0,
+   0.7
+  ]
+ },
+ "sundeep": {
+  "file": "Sundeep Kishan at 'Shor in the City' screening (cropped).jpg",
+  "box": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "rajtarun": {
+  "file": "Raj.Tarun.jpg",
+  "box": [
+   0.02,
+   0.0,
+   0.96
+  ]
+ },
+ "shaurya": {
+  "file": "Naga Shaurya promoting Krishna Vrinda Vihari in September 2022.jpg",
+  "box": [
+   0.12,
+   0.0,
+   0.77
+  ]
+ },
+ "saitej": {
+  "file": "Sai 6.jpg",
+  "box": [
+   0.22,
+   0.0,
+   0.76
+  ]
+ },
+ "vaisshnav": {
+  "file": "Panja Vaishnav Tej.png",
+  "box": [
+   0.0,
+   0.0,
+   0.98954
+  ]
+ },
+ "suhas": {
+  "file": "Prasanna Vadanam movie Q&A press meet – Suhas, Geethu Talkies (video frame 06:00)",
+  "box": [
+   0.08958333333333333,
+   0,
+   0.17291666666666666
+  ],
+  "credit": {
+   "src": "https://i.ytimg.com/sb/hMdaNFT63mA/storyboard3_L3/M4.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCNqpyLEG&sigh=rs$AOn4CLCC80KXLOBO1uM2qiOPCnDeRRmDkg",
+   "by": "Geethu Talkies",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://www.youtube.com/watch?v=hMdaNFT63mA&t=360s",
+   "localOnly": true
+  }
+ },
+ "kiran": {
+  "file": "Kiran Abbavaram.png"
+ },
+ "karthikeya": {
+  "file": "Actor Karthikeya.png"
+ },
+ "kalyanram": {
+  "file": "Kalyan Ram.png"
+ },
+ "allari": {
+  "file": "Allari Naresh at Ugram pressmeet.jpg"
+ },
+ "aadhi": {
+  "file": "Aadhi Pinisetty at Maragatha Naanayam audio launch (cropped).jpg"
+ },
+ "aadi": {
+  "file": "Aadi-Sai-Kumar-2-682x1024.jpg",
+  "box": [
+   0.16,
+   0.04,
+   0.68
+  ]
+ },
+ "navdeep": {
+  "file": "Navdeep Pallapollu TeachAIDS.jpg"
+ },
+ "naveenc": {
+  "file": "Actor Naveen Chandra.JPG",
+  "box": [
+   0.19,
+   0.2,
+   0.6
+  ]
+ },
+ "rohit": {
+  "file": "Nara Rohith.jpg",
+  "box": [
+   0.14,
+   0.0,
+   0.72
+  ]
+ },
+ "roshan": {
+  "file": "Roshan Meka in Pelli SandaD interview, video frame",
+  "box": [
+   0.0375,
+   0.6244444444444445,
+   0.0775
+  ],
+  "credit": {
+   "src": "https://i.ytimg.com/sb/Sa18JIdMX0k/storyboard3_L2/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCLGl9ooG&sigh=rs$AOn4CLDtLsJtq890VuE9RCK0rVRJpFyJDQ",
+   "by": "Top tv",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://www.youtube.com/watch?v=Sa18JIdMX0k&t=400s",
+   "localOnly": true
+  }
+ },
+ "anandd": {
+  "file": "Anand Deverakonda in 2023.jpg"
+ },
+ "santosh": {
+  "file": "Santosh Shoban.jpg"
+ },
+ "sirish": {
+  "file": "Allu-sirish-much-thrilled-malayalam-debut-1971-beyond-borders.jpg"
+ },
+ "sumanth": {
+  "file": "SumanthKumar2 (cropped).jpg"
+ },
+ "venut": {
+  "file": "Venu Thottempudi.jpg",
+  "box": [
+   0.14,
+   0.02,
+   0.72
+  ]
+ },
+ "sivaji": {
+  "file": "EXCLUSIVE Interview with Telugu Actor SIVAJI Sontineni (video frame 120s)",
+  "box": [
+   0.9,
+   0.8044444444444444,
+   0.09875
+  ],
+  "credit": {
+   "src": "https://i.ytimg.com/sb/ovCd8xRxiKA/storyboard3_L2/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCImeuY8G&sigh=rs$AOn4CLAnbWb9WLxmH0HgWC9U1nMWCW0dLA",
+   "by": "Aditya Kumar Soma",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://www.youtube.com/watch?v=ovCd8xRxiKA&t=120s",
+   "localOnly": true
+  }
+ },
+ "varuns": {
+  "file": "Varun Sandesh speech in Micheal movie's trailer lunch event.jpg",
+  "box": [
+   0.24,
+   0.02,
+   0.6
+  ]
+ },
+ "sushanth": {
+  "file": "Sushanth (telugu hero).png"
+ },
+ "mrunal": {
+  "file": "Mrunal Thakur snapped at the grand celebration of Maddock Films’ remarkable journey in cinema (cropped).jpg",
+  "box": [
+   0.0,
+   0.04262,
+   1.0
+  ]
+ },
+ "raashii": {
+  "file": "Raashi Khanna at the premiere of film 12th Fail (cropped).jpg",
+  "box": [
+   0.0,
+   0.04066,
+   1.0
+  ]
+ },
+ "lavanya": {
+  "file": "Lavanya tripati from the sets of mister.png",
+  "box": [
+   0.0,
+   0.05058,
+   1.0
+  ]
+ },
+ "nivetha": {
+  "file": "Nivetha Thomas.png",
+  "box": [
+   0.0,
+   0.00104,
+   1.0
+  ]
+ },
+ "pethuraj": {
+  "file": "Photos-Celebrities-snapped-attending-the-press-conference-of-Das-Ka-Dhamki-5 (cropped).jpg",
+  "box": [
+   0.0,
+   0.02176,
+   1.0
+  ]
+ },
+ "regina": {
+  "file": "Regina Cassandra at the teaser launch (cropped).jpg",
+  "box": [
+   0.0,
+   0.00018,
+   1.0
+  ]
+ },
+ "catherine": {
+  "file": "Catherine Tresa at the Kalakalappu 2 Press Meet (cropped).jpg",
+  "box": [
+   0.0,
+   0.02397,
+   1.0
+  ]
+ },
+ "mehreen": {
+  "file": "Mehreen Pirzada grace the media meet of Phillauri.jpg",
+  "box": [
+   0.0,
+   0.05209,
+   1.0
+  ]
+ },
+ "ritu": {
+  "file": "Ritu Varma (cropped).jpg",
+  "box": [
+   0.0,
+   0.0259,
+   1.0
+  ]
+ },
+ "anjali": {
+  "file": "Anjali at 60th South Filmfare Awards 2013.jpg",
+  "box": [
+   0.29,
+   0.035,
+   0.51
+  ]
+ },
+ "faria": {
+  "file": "Faria Abdullah.png",
+  "box": [
+   0.0,
+   0.05614,
+   1.0
+  ]
+ },
+ "meenakshi": {
+  "file": "Meenakshi in an interview.png",
+  "box": [
+   0.0,
+   0.01705,
+   1.0
+  ]
+ },
+ "krithi": {
+  "file": "Krithi Shetty in 2024 (cropped).jpg",
+  "box": [
+   0.0,
+   0.01491,
+   1.0
+  ]
+ },
+ "samyuktha": {
+  "file": "Samyuktha Menon.jpg",
+  "box": [
+   0.22,
+   0.035,
+   0.52
+  ]
+ },
+ "nabha": {
+  "file": "Nabha Natesh at Maestro prerelease event in 2021.jpg",
+  "box": [
+   0.0,
+   0.03376,
+   1.0
+  ]
+ },
+ "nidhhi": {
+  "file": "Nidhhi Agerwal grace the GQ Best Dressed Awards 2018 (10) (cropped).jpg",
+  "box": [
+   0.0,
+   0.06411,
+   1.0
+  ]
+ },
+ "eesha": {
+  "file": "EeshaRebbaGold (cropped).jpg",
+  "box": [
+   0.0,
+   0.01369,
+   1.0
+  ]
+ },
+ "hebah": {
+  "file": "Hebah Patel at AUTUMN Salon launch, video frame",
+  "box": [
+   0.7520833333333333,
+   0.6759259259259259,
+   0.15416666666666667
+  ],
+  "credit": {
+   "src": "https://i.ytimg.com/sb/Mqw_pifUWXc/storyboard3_L3/M5.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCKHJnKoG&sigh=rs$AOn4CLCXtwDFfzIQuo3nx2DtVZ3i72uajQ",
+   "by": "Sudha Official (24 Studio Official)",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://www.youtube.com/watch?v=Mqw_pifUWXc&t=265s",
+   "localOnly": true
+  }
+ },
+ "vaishnavi": {
+  "file": "Vaishnavi Chaitanya 2023.jpg",
+  "box": [
+   0.0,
+   0.00916,
+   1.0
+  ]
+ },
+ "varalaxmi": {
+  "file": "Varalaxmy Sarathkumar (cropped).jpg",
+  "box": [
+   0.0,
+   0.04157,
+   1.0
+  ]
+ },
+ "malvika": {
+  "file": "Malvika Nair.jpg",
+  "box": [
+   0.0,
+   0.04322,
+   1.0
+  ]
+ },
+ "neha": {
+  "file": "Neha Shetty at Suttamla Soosi song launch, video frame",
+  "box": [
+   0.4010416666666667,
+   0.36666666666666664,
+   0.10625
+  ],
+  "credit": {
+   "src": "https://i.ytimg.com/sb/pAn3bULN2WM/storyboard3_L3/M3.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCL2N86YG&sigh=rs$AOn4CLCQE5Q4YU09ilZEIfHgxlOCjCkVhA",
+   "by": "Political Craft",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://www.youtube.com/watch?v=pAn3bULN2WM&t=31s",
+   "localOnly": true
+  }
+ },
+ "anupama": {
+  "file": "AnupamaParameswaran (cropped).jpg"
+ },
+ "bhagyashri": {
+  "file": "Bhagyashri Borse at Lenin trailer launch, video frame",
+  "box": [
+   0.41770833333333335,
+   0.34074074074074073,
+   0.15625
+  ],
+  "credit": {
+   "src": "https://i.ytimg.com/sb/0MIsK-Raoh4/storyboard3_L3/M6.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCK2BkNIG&sigh=rs$AOn4CLB0P8PbwhLC63YUgVCM2eC274OaPQ",
+   "by": "SANDESH TV",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://www.youtube.com/watch?v=0MIsK-Raoh4&t=58s",
+   "localOnly": true
+  }
+ },
+ "priyankam": {
+  "file": "Priyanka Arul Mohan in Saree 27 February 2024 (cropped).jpg"
+ },
+ "shraddha": {
+  "file": "Shraddha Srinath.png"
+ },
+ "ashika": {
+  "file": "Ashika Ranganath.jpg"
+ },
+ "janhvi": {
+  "file": "Janhvi Kapoor in her brand Jahn Beauty launch celebration.jpg"
+ },
+ "bhumika": {
+  "file": "Bhumika Chawla at the red carpet of 69th Filmfare Awards 2024 (cropped).jpg"
+ },
+ "charmy": {
+  "file": "Charmi Kaur CCL updates.jpg"
+ },
+ "aarthi": {
+  "file": "Aarthi Agarwal.jpg"
+ },
+ "sneha": {
+  "file": "Sneha at Un Samayal Arayil Press Meet.jpg"
+ },
+ "simran": {
+  "file": "Simran in 2023 (cropped).jpg"
+ },
+ "sadha": {
+  "file": "Sada at Click film photo shoot.jpg"
+ },
+ "kamalinee": {
+  "file": "Kamalinee Mukherjee Born 4 March 1984.jpg"
+ },
+ "meera": {
+  "file": "Meerajasmine.jpg",
+  "box": [
+   0.2,
+   0.0,
+   0.6
+  ]
+ },
+ "asin": {
+  "file": "ASIN THOTTUMKAL CROP.jpg"
+ },
+ "hansika": {
+  "file": "Hansika Motwani at HELLO! Hall of Fame Awards 2023 (1) (cropped).jpg"
+ },
+ "priyamani": {
+  "file": "Priyamani at Filmfare Awards South (cropped).jpg",
+  "box": [
+   0.19,
+   0.0,
+   0.62
+  ]
+ },
+ "laya": {
+  "file": "Laya at Tirumala Srivari Darshan, video frame",
+  "box": [
+   0.255,
+   0.41333333333333333,
+   0.0925
+  ],
+  "credit": {
+   "src": "https://i.ytimg.com/sb/kotaU3i1H0U/storyboard3_L2/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCISHuKAG&sigh=rs$AOn4CLA8fHx9TxSHnkmfiU2oA41GdBPTlg",
+   "by": "B24 Telugu News",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://www.youtube.com/watch?v=kotaU3i1H0U&t=11s",
+   "localOnly": true
+  }
+ },
+ "swathi": {
+  "file": "Swati TeachAIDS Launch 2010.jpg"
+ },
+ "taapsee": {
+  "file": "Taapsee Pannu grace the special screening of 'Pink' (01) (cropped).jpg",
+  "box": [
+   0.25,
+   0.12,
+   0.5
+  ]
+ },
+ "satya": {
+  "file": "Satya akkala.jpg",
+  "wiki": "te.wikipedia.org",
+  "credit": {
+   "src": "https://thumb.wikimedia.org/wikipedia/te/thumb/0/0f/Satya_akkala.jpg/500px-Satya_akkala.jpg?utm_source=te.wikipedia.org&utm_campaign=index&utm_content=thumbnail&_=20210417131911",
+   "by": "Satya akkala",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://te.wikipedia.org/wiki/File:Satya_akkala.jpg"
+  }
+ },
+ "harsha": {
+  "file": "Harsha Chemudu.jpg",
+  "box": [
+   0.15,
+   0.01,
+   0.75
+  ]
+ },
+ "rahulrk": {
+  "file": "Rahul Ramakrishna receiving felicitation from Mamidi Harikrishna in Telangana Avatharana Filmotsavam Award ceremony in Ravindra Bharathi (05.06.2018).jpg",
+  "box": [
+   0.16,
+   0.26,
+   0.43
+  ]
+ },
+ "brahmaji": {
+  "file": "Brahmaji Indian actor.jpg",
+  "box": [
+   0.36,
+   0.08,
+   0.42
+  ]
+ },
+ "prudhvi": {
+  "file": "30 Years Industry Prudhvi Raj Speaks about YS Jagan's Praja Sankalpa Yatra (video frame 12s)",
+  "box": [
+   0.11458333333333333,
+   0.3351851851851852,
+   0.14583333333333334
+  ],
+  "credit": {
+   "src": "https://i.ytimg.com/sb/OC1iZTlq38o/storyboard3_L3/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCLeotr0G&sigh=rs$AOn4CLB-nUo-1p-vM6ZEA4IjPSwhf7S3Sg",
+   "by": "Sakshi TV",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://www.youtube.com/watch?v=OC1iZTlq38o&t=12s",
+   "localOnly": true
+  }
  }
 }
