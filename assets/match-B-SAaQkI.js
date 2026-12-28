@@ -91,7 +91,7 @@ Kanguva|2024|Kanguva|karthi suriya|
 Kabali|2016|Kabali|nassar rajini|
 Kabzaa|2023|Kabzaa_(2023_film)|shriya kota muralis posani|Kabza
 Petta|2019|Petta_(film)|trisha simran rajini vjs|
-Jilla|2014|Jilla|kajal nivetha vijay|
+Jilla|2014|Jilla|kajal brahmi nivetha vijay|
 Viswasam|2019|Viswasam|nayan jagapathi ajith|Viswaasam
 7th Sense|2011|7_Aum_Arivu|shruti suriya|7 Aum Arivu;Seventh Sense
 Dookudu|2011|Dookudu|mahesh sam brahmi prakash kota tanikella msn nassar sonu vk sayaji ajay subbaraju sreddy nagababu pragathi rajeev brahmaji prudhvi|Athiradi Vettai;The Real Tiger
@@ -135,14 +135,14 @@ Peddanna|2021|Annaatthe|keerthy nayan prakash jagapathi rajini|Annaatthe
 Puli (2015)|2015|Puli_(2015_film)|shruti ali hansika vijay|Puli
 Maharshi|2019|Maharshi_(2019_film)|mahesh pooja prakash kota tanikella jagapathi nassar raoramesh posani jayasudha vk mukesh sreddy rajeev allari brahmaji prudhvi|Maharishi
 Vishwanath & Sons|2026|Vishwanath_&_Sons|nassar raghubabu harsha suriya|Viswanath & Sons
-Khaleja|2010|Khaleja|mahesh anushka brahmi prakash kota tanikella ali sunil raoramesh subbaraju raghubabu|Mahesh Khaleja;Kaleja
+Khaleja|2010|Khaleja|mahesh anushka brahmi prakash kota tanikella ali sunil msn raoramesh subbaraju raghubabu|Mahesh Khaleja;Kaleja
 Entha Vaadu Gani|2015|Yennai_Arindhaal|anushka trisha nassar ajith|Yennai Arindhaal
 Bommarillu|2006|Bommarillu|genelia brahmi prakash kota tanikella sunil jayasudha siddharth|Bomarilu;Bommarilu;Bomarillu
 HIT: The First Case|2020|HIT:_The_First_Case|muralis vishwak brahmaji|The First Case
 Bro|2023|Bro_(2023_film)|pk brahmi tanikella vk subbaraju sreddy samuthirakani saitej prudhvi|
 Aata Arambham|2013|Arrambam|rana nayan muralis taapsee ajith|Arrambam;Aarambam;Aata Arambam;Aarambham;Aarambha
 Mirai|2025|Mirai_(2025_film)|rana shriya jagapathi manoj teja|
-Amrutha|2002|Kannathil_Muthamittal|prakash simran|Kannathil Muthamittal;Amritha
+Amrutha|2002|Kannathil_Muthamittal|prakash simran siddharth|Kannathil Muthamittal;Amritha
 Aravinda Sametha Veera Raghava|2018|Aravinda_Sametha_Veera_Raghava|ntr pooja sunil jagapathi raoramesh naresh sreddy nagababu naveenc eesha brahmaji|Aravinda Sametha;Aravindan Samantha Veera Raghava;Aravindan Sametha Veera Raghava
 Bheemla Nayak|2022|Bheemla_Nayak|pk rana nithya brahmi tanikella sunil raoramesh muralis raghubabu samuthirakani samyuktha satya|Bhimla Nayak
 Attarintiki Daredi|2013|Attarintiki_Daredi|pk sam brahmi kota ali msn raoramesh posani raghubabu mukesh sreddy pragathi satyadev brahmaji prudhvi|Atharintiki Daredi;Attharintiki Daaretu;Attharintiki Daaredhi;Atharintiki Daaredi;Attarintiki Daredi awards;Attarintiki Daredhi
@@ -220,7 +220,7 @@ S5 No Exit|2022|S5_No_Exit|ali sunil|
 Lingaa|2014|Lingaa|anushka brahmi jagapathi rajini|Linga
 Jalsa|2008|Jalsa_(2008_film)|pk ileana brahmi prakash tanikella ali sunil mukesh sivaji kamalinee|
 Bandobast|2019|Kaappaan|samuthirakani suriya|Kaappaan
-Rangam|2011|Ko_(film)|tam prakash kota anjali suriya|Ko
+Rangam|2011|Ko_(film)|tam prakash kota anjali karthi suriya|Ko
 Thug Life|2025|Thug_Life_(2025_film)|trisha tanikella nassar kamal|
 Anjali CBI|2018|Imaikkaa_Nodigal|nayan raashii vjs|Imaikkaa Nodigal
 Sikandar|2014|Anjaan_(2014_film)|sam brahmi muralis suriya|Anjaan
@@ -272,7 +272,7 @@ Vikramasimha|2014|Kochadaiiyaan|nassar aadhi rajini|Kochadaiiyaan;Kochadaiyaan
 Yuva|2004|Aayutha_Ezhuthu|trisha meera siddharth karthi suriya|Aayutha Ezhuthu
 Spark Life|2023|Spark_Life|nassar vk mehreen satya brahmaji|
 Dopidi|2008|Kuruvi|trisha nassar nivetha vijay|Kuruvi
-Yamadonga|2007|Yamadonga|ntr brahmi ali msn raghubabu mohanbabu naresh jpr rajeev priyamani|
+Yamadonga|2007|Yamadonga|ntr brahmi ali msn raghubabu mohanbabu naresh jpr sreddy rajeev priyamani|
 Custody|2023|Custody_(2023_film)|chay jayasudha vk krithi priyamani|
 Mr. Bachchan|2024|Mr._Bachchan|ravi tanikella jagapathi siddhu bhagyashri satya|Mister Bachchan
 Baadshah|2013|Baadshah_(2013_film)|ntr kajal brahmi tanikella msn nassar vk sayaji ajay mukesh jpr nagababu pragathi rajeev navdeep ritu brahmaji prudhvi siddharth|Badshah
@@ -318,7 +318,7 @@ A Aa|2016|A_Aa|nithiin sam raoramesh posani ajay raghubabu naresh sreddy anupama
 Uppena|2021|Uppena|rajeev vaisshnav krithi vjs|
 Nuvvu Nenu Prema|2006|Sillunu_Oru_Kaadhal|bhumika suriya|Sillunu Oru Kaadhal;Nuvvu Nennu Prema
 Orange|2010|Orange_(2010_film)|charan genelia brahmi prakash vk mukesh nagababu siddhu|
-Malligadu|2007|Paruthiveeran|priyamani karthi|Paruthiveeran
+Malligadu|2007|Paruthiveeran|samuthirakani priyamani karthi|Paruthiveeran
 Project Z|2017|Maayavan|sundeep lavanya|Maayavan
 Ayalaan|2024|Ayalaan|rakul sivak|Ayalan
 Chalo|2018|Chalo|rashmika posani vk raghubabu naresh pragathi shaurya satya harsha|
@@ -385,7 +385,7 @@ Tillu Square|2024|Tillu_Square|muralis siddhu neha anupama brahmaji|
 Zebra|2024|Zebra_(film)|sunil sathyaraj satyadev satya prudhvi|
 RX 100|2018|RX_100_(film)|raoramesh karthikeya|
 Yevade Subramanyam|2015|Yevade_Subramanyam|nani vd nassar ritu malvika|Evade Subramanyam
-Ye Maaya Chesave|2010|Ye_Maaya_Chesave|chay sam trisha|Ye Maaya Chesaave;Yem Maya Chesavo
+Ye Maaya Chesave|2010|Ye_Maaya_Chesave|chay sam trisha sudheer|Ye Maaya Chesaave;Yem Maya Chesavo
 Billa|2009|Billa_(2009_film)|prabhas anushka ali jayasudha subbaraju hansika|
 Oh! Baby|2019|Oh!_Baby_(2019_film)|chay sam jagapathi raoramesh rajendra pragathi sesh teja shaurya|
 Nenu Local|2017|Nenu_Local|nani keerthy raoramesh posani vk raghubabu naveenc|
@@ -605,7 +605,7 @@ Disco Raja|2020|Disco_Raja|ravi sunil vk raghubabu naresh nabha satya|
 Ooru Peru Bhairavakona|2024|Ooru_Peru_Bhairavakona|vk sundeep harsha brahmaji|
 Stalin|2006|Stalin_(2006_film)|chiru anushka trisha brahmi prakash sunil subbaraju mukesh brahmaji|
 Ardha Shathabdam|2021|Ardha_Shathabdam|ajay suhas naveenc|Ardha Shathabdham;Ardha Sathabdam
-Nene Raju Nene Mantri|2017|Nene_Raju_Nene_Mantri|rana kajal tanikella posani ajay jpr navdeep|
+Nene Raju Nene Mantri|2017|Nene_Raju_Nene_Mantri|rana kajal tanikella posani ajay jpr navdeep catherine|
 Soggade Chinni Nayana|2016|Soggade_Chinni_Nayana|nag anushka brahmi ramya nassar posani vk nagababu lavanya brahmaji|
 Takkari Donga|2002|Takkari_Donga|mahesh tanikella|
 Thimmarusu|2021|Thimmarusu|ajay satyadev harsha brahmaji|
@@ -643,6 +643,7 @@ Aadarsha Kutumbam House No: 47|2026|Aadarsha_Kutumbam_House_No:_47|venky nassar 
 Bootcut Balaraju|2024|Bootcut_Balaraju|sunil vk brahmaji|
 Ninnila Ninnila|2021|Ninnila_Ninnila|nithya nassar ritu satya brahmaji|Theeni
 Satyabhama (2024)|2024|Satyabhama_(2024_film)|kajal prakash naveenc|Satyabhama
+Love Failure|2012|Kadhalil_Sodhappuvadhu_Yeppadi|sreevishnu siddharth|Kadhalil Sodhappuvadhu Yeppadi
 Saroja|2008|Saroja_(2008_film)|kajal brahmi prakash srihari|
 Macherla Niyojakavargam|2022|Macherla_Niyojakavargam|nithiin muralis vk rajendra samuthirakani catherine anjali krithi brahmaji|
 Robinhood|2025|Robinhood_(2025_film)|nithiin sreeleela brahmi vk rajendra brahmaji|
@@ -708,7 +709,7 @@ Oy!|2009|Oy!_(film)|tanikella ali sunil msn siddharth|
 Naa Saami Ranga|2024|Naa_Saami_Ranga|nag nassar raoramesh rajtarun allari ashika|Na Saami Ranga
 Goutham Nanda|2017|Goutham_Nanda|gopi tanikella vk ajay mukesh jpr catherine hansika|Gautham Nanda
 Ragada|2010|Ragada|nag anushka brahmi kota tanikella raghubabu charmy priyamani prudhvi|
-Dubai Seenu|2007|Dubai_Seenu|ravi nayan brahmi sunil venumadhav sayaji raghubabu sreddy|Dubai Sheenu;Dubai Sreenu;Dubai Srinu
+Dubai Seenu|2007|Dubai_Seenu|ravi nayan brahmi sunil msn venumadhav sayaji raghubabu sreddy|Dubai Sheenu;Dubai Sreenu;Dubai Srinu
 Yeto Vellipoyindhi Manasu|2012|Yeto_Vellipoyindhi_Manasu|nani sam|Nithya;Yeto Velli Poyyindhi Manasu
 Endukante Premanta|2012|Endukante_Premanta|ram tam brahmi sayaji raghubabu|Yen Endral Kadhal Enben;Endhukante Premanta
 Touch Chesi Chudu|2018|Touch_Chesi_Chudu|ravi muralis vk sayaji ajay raghubabu raashii vaishnavi satya|
@@ -878,7 +879,7 @@ Santosham|2002|Santosham_(2002_film)|nag shriya brahmi kota tanikella sunil prab
 Prayanam|2009|Prayanam_(2009_film)|brahmi manoj|
 Andhrawala|2004|Andhrawala|ntr brahmi msn venumadhav nassar sayaji raghubabu rajeev|
 Dhoni|2012|Dhoni_(film)|brahmi prakash tanikella nassar muralis prabhudeva|
-Jhummandi Naadam|2010|Jhummandi_Naadam|brahmi tanikella ali msn mohanbabu pragathi manoj taapsee|
+Jhummandi Naadam|2010|Jhummandi_Naadam|brahmi tanikella ali msn raghubabu mohanbabu pragathi manoj taapsee|
 Urvasivo Rakshasivo|2022|Urvasivo_Rakshasivo|sunil posani vk sirish|
 Shivam|2015|Shivam_(2015_Telugu_film)|ram brahmi posani naresh jpr sreddy raashii|
 Rangabali|2023|Rangabali_(film)|muralis shaurya satya brahmaji|
@@ -976,7 +977,7 @@ Potugadu|2013|Potugadu|brahmi posani sayaji raghubabu sreddy manoj|
 Naaga|2003|Naaga|ntr tanikella sunil msn venumadhav nassar sreddy rajeev sadha|
 Vasu|2002|Vasu_(film)|venky ali sunil msn bhumika brahmaji|
 Bindaas|2010|Bindaas_(2010_film)|brahmi sunil msn vk subbaraju raghubabu jpr manoj|
-Allari Ramudu|2002|Allari_Ramudu|ntr raghubabu naresh jpr aarthi|
+Allari Ramudu|2002|Allari_Ramudu|ntr brahmi msn raghubabu naresh jpr aarthi|
 Abhinetri 2|2019|Devi_2|tam sonu prabhudeva|Devi 2
 Lion|2015|Lion_(2015_film)|balayya trisha brahmi prakash kota ali msn posani jayasudha|
 Anjaneyulu|2009|Anjaneyulu_(film)|ravi nayan brahmi prakash kota msn nassar sonu jpr sreddy brahmaji|
@@ -1000,7 +1001,7 @@ Om Namo Venkatesaya|2017|Om_Namo_Venkatesaya|nag anushka brahmi tanikella jagapa
 Sri Manjunatha|2001|Sri_Manjunatha_(film)|chiru brahmi tanikella arjun|
 Aata|2007|Aata_(2007_film)|ileana brahmi sunil sayaji jpr siddharth|
 Shadow|2013|Shadow_(2013_film)|venky msn nassar raoramesh vk srikanth sayaji subbaraju jpr sreddy nagababu taapsee|
-Masala|2013|Masala_(2013_film)|venky ram brahmi ali msn venumadhav posani jpr harsha|
+Masala|2013|Masala_(2013_film)|venky ram brahmi ali msn venumadhav posani jpr anjali harsha|
 Gurthunda Seethakalam|2022|Gurthunda_Seethakalam|tam priyadarshi satyadev|
 Ninu Veedani Needanu Nene|2019|Ninu_Veedani_Needanu_Nene|muralis posani vk pragathi sundeep malvika|
 Oxygen|2017|Oxygen_(2017_film)|gopi ali jagapathi vk sayaji raghubabu raashii brahmaji|
@@ -1077,7 +1078,7 @@ Jyo Achyutananda|2016|Jyo_Achyutananda|nani tanikella shaurya rohit regina|Jo Ac
 Sampradayini Suppini Suddapoosani|2026|Sampradayini_Suppini_Suddapoosani|ali raghubabu sivaji laya prudhvi|
 Satyam (2008)|2008|Satyam_(2008_film)|nayan brahmi kota tanikella ali vishal|Satyam;Salute;Sathyam
 Buddy|2024|Buddy_(2024_film)|ali mukesh sirish|
-Mrugaraju|2001|Mrugaraju|chiru brahmi prakash msn nagababu simran|Mrigaraju
+Mrugaraju|2001|Mrugaraju|chiru brahmi prakash tanikella msn nagababu simran|Mrigaraju
 ABCD: American Born Confused Desi|2019|ABCD:_American_Born_Confused_Desi_(2019_film)|kota vk nagababu sirish harsha|
 Radha|2017|Radha_(2017_film)|sharwanand kota tanikella ali jpr pragathi lavanya brahmaji|
 Mosagallaku Mosagadu|2015|Mosagallaku_Mosagadu_(2015_film)|jpr sudheer|
@@ -1120,7 +1121,7 @@ Software Sudheer|2019|Software_Sudheer|nassar posani sayaji prudhvi|
 Subash Chandra Bose|2005|Subash_Chandra_Bose_(film)|venky genelia shriya brahmi prakash kota tanikella ali sunil venumadhav subbaraju|Subhash Chandra Bose;Subhas Chandra Bose
 Chukkallo Chandrudu|2006|Chukkallo_Chandrudu|tanikella sunil charmy sadha siddharth prabhudeva|
 Kousalya Krishnamurthy|2019|Kousalya_Krishnamurthy|vk rajendra sivak|
-Paravasam|2001|Paarthale_Paravasam|ramya sneha simran kamal|Paarthale Paravasam
+Paravasam|2001|Paarthale_Paravasam|ramya samuthirakani sneha simran kamal|Paarthale Paravasam
 Blade Babji|2008|Blade_Babji|brahmi venumadhav jpr sreddy allari|
 Chaari 111|2024|Chaari_111|muralis vk satya brahmaji|
 Nuvvu Nenu|2001|Nuvvu_Nenu|tanikella sunil msn uday|Nuvu Nenu
@@ -1201,7 +1202,7 @@ Show Time|2025|Show_Time_(film)|naresh naveenc|
 Amma Rajyam Lo Kadapa Biddalu|2019|Amma_Rajyam_Lo_Kadapa_Biddalu|brahmi ali prudhvi|Kamma Rajyam Lo Kadapa Reddlu
 Okka Ammayi Thappa|2016|Okka_Ammayi_Thappa|nithya tanikella ali ajay sundeep brahmaji prudhvi|
 Amma Cheppindi|2006|Amma_Cheppindi|sharwanand tanikella nagababu|
-Pellam Oorelithe|2003|Pellam_Oorelithe|brahmi ali sunil msn srikanth venut|Pellam Oorelite
+Pellam Oorelithe|2003|Pellam_Oorelithe|brahmi kota ali sunil msn srikanth venut|Pellam Oorelite
 Ami Thumi|2017|Ami_Thumi|tanikella vk sesh eesha|
 Chor Bazaar|2022|Chor_Bazaar_(film)|sunil subbaraju|
 Rechipo|2009|Rechipo|nithiin ileana tanikella sunil msn venumadhav raghubabu prudhvi|
@@ -1221,13 +1222,13 @@ Kevvu Keka|2013|Kevvu_Keka|ali msn allari prudhvi|
 Ontari|2008|Ontari_(film)|gopi brahmi ali sunil sayaji ajay raghubabu naresh rajeev brahmaji|
 Guntur Talkies|2016|Guntur_Talkies|raghubabu naresh siddhu|
 Lovely|2012|Lovely_(2012_film)|tanikella vk rajendra aadi|
-Panchakshari|2010|Panchakshari|anushka brahmi nassar raghubabu|
+Panchakshari|2010|Panchakshari|anushka brahmi msn nassar raghubabu|
 Kittu Unnadu Jagratha|2017|Kittu_Unnadu_Jagratha|vk raghubabu nagababu rajtarun prudhvi|
 Nuvva Nena|2012|Nuvva_Nena|sharwanand shriya brahmi ali sreddy allari prudhvi|
 Goutham SSC|2005|Goutham_SSC|nassar navdeep prudhvi|Gautam SSC;Gowtam SSC
 Sridevi Shoban Babu|2023|Sridevi_Shoban_Babu|nagababu santosh|
 1st Rank Raju|2019|1st_Rank_Raju_(2019_film)|brahmi prakash tanikella raoramesh posani vk naresh priyadarshi|1st Rank Raju Telugu
-Mitrudu|2009|Mitrudu|balayya brahmi raghubabu sreddy pragathi priyamani|Mithrudu
+Mitrudu|2009|Mitrudu|balayya brahmi tanikella raghubabu sreddy pragathi priyamani|Mithrudu
 Srinivasa Mangapuram|2026|Srinivasa_Mangapuram_(film)|ajay mohanbabu naresh brahmaji|
 Akkada Ammayi Ikkada Abbayi|2025|Akkada_Ammayi_Ikkada_Abbayi_(2025_film)|brahmi vk satya brahmaji|
 24 Kisses|2018|24_Kisses|raoramesh naresh hebah|
@@ -1240,7 +1241,7 @@ Allari Bullodu|2005|Allari_Bullodu|nithiin trisha brahmi kota tanikella ali suni
 Yagnam|2004|Yagnam_(2004_film)|gopi prakash raghubabu|
 Aatagallu|2018|Aatagallu|brahmi jagapathi subbaraju rohit|
 Missamma|2003|Missamma_(2003_film)|tanikella msn raghubabu sivaji bhumika laya|
-Bommana Brothers Chandana Sisters|2008|Bommana_Brothers_Chandana_Sisters|kota tanikella raghubabu allari|
+Bommana Brothers Chandana Sisters|2008|Bommana_Brothers_Chandana_Sisters|kota tanikella venumadhav raghubabu allari|
 Veede|2003|Veede|ravi brahmi ali msn venumadhav sayaji aarthi|
 Guvva Gorinka|2020|Guvva_Gorinka|priyadarshi satyadev rahulrk|
 Hare Ram|2008|Hare_Ram|brahmi kota ali venumadhav raghubabu rajeev kalyanram priyamani|
@@ -1293,7 +1294,7 @@ Happy Wedding|2018|Happy_Wedding_(2018_film)|muralis naresh|
 Jadoogadu|2015|Jadoogadu|kota ajay sreddy shaurya prudhvi|
 Kabaddi Kabaddi|2003|Kabaddi_Kabaddi_(2003_film)|brahmi tanikella msn jagapathi raghubabu jpr|Kabadi Kabadi
 Kathi Kantha Rao|2010|Kathi_Kantha_Rao|kota ali venumadhav raghubabu sreddy allari|
-Mee Sreyobhilashi|2007|Mee_Sreyobhilashi|brahmi tanikella ali raghubabu rajendra naresh|
+Mee Sreyobhilashi|2007|Mee_Sreyobhilashi|brahmi tanikella ali nassar raghubabu rajendra naresh|
 Allari|2002|Allari_(film)|kota tanikella allari|
 Mr. Pellikoduku|2013|Mr._Pellikoduku|ali sunil msn|Mister Pellikoduku
 Top Gear|2022|Top_Gear_(film)|aadi brahmaji|
@@ -1303,7 +1304,7 @@ Om Shanti|2010|Om_Shanti_(film)|kajal tanikella raghubabu pragathi sesh nikhil n
 Bumper Offer|2009|Bumper_Offer|brahmi ali msn venumadhav sayaji jpr|
 12A Railway Colony|2025|12A_Railway_Colony|allari harsha|
 Jyothi Lakshmi|2015|Jyothi_Lakshmi_(film)|brahmi satyadev charmy|Jyothy Lakshmi
-Rough|2014|Rough_(film)|rakul tanikella msn ajay raghubabu srihari jpr aadi|
+Rough|2014|Rough_(film)|rakul brahmi tanikella msn ajay raghubabu srihari jpr aadi|
 Tripura|2015|Tripura_(film)|raoramesh jpr naveenc swathi|
 Fitting Master|2009|Fitting_Master|ali raoramesh sayaji jpr sreddy allari prudhvi|
 Selfie Raja|2016|Selfie_Raja|allari satya prudhvi|
@@ -1314,7 +1315,7 @@ Andala Ramudu|2006|Andala_Ramudu_(2006_film)|brahmi kota sunil venumadhav aarthi
 Raana|2008|Bommalattam_(2008_film)|kajal arjun|Bommalattam;Rana
 Family Circus|2001|Family_Circus_(2001_film)|brahmi kota tanikella sunil msn jagapathi rajendra|
 Sukumarudu|2013|Sukumarudu|tanikella msn raoramesh vk raghubabu jpr aadi satya prudhvi|Sukumaarudu
-Chuttalabbai|2016|Chuttalabbai|ali muralis posani raghubabu aadi prudhvi|
+Chuttalabbai|2016|Chuttalabbai|brahmi ali muralis posani raghubabu aadi prudhvi|
 Nanna Nenu Naa Boyfriends|2016|Nanna_Nenu_Naa_Boyfriends|raoramesh rajtarun hebah|Naanna Nenu Naa Boyfriends
 Seema Simham|2002|Seema_Simham|balayya brahmi tanikella msn raoramesh jpr simran|
 Sivudu (2022)|2022|Veerapandiyapuram|sunil aadhi|Sivudu;Veerapandiyapuram;Shivudu
@@ -1369,7 +1370,7 @@ Radha Gopalam|2005|Radha_Gopalam|brahmi sunil msn venumadhav srikanth sneha|
 Takkari|2007|Takkari|nithiin brahmi ali venumadhav sayaji raghubabu sadha|
 Garam|2016|Garam_(film)|brahmi tanikella nassar posani naresh aadi|
 Aatadukundam Raa|2016|Aatadukundam_Raa|chay brahmi muralis posani vk raghubabu akhil sushanth prudhvi|
-Betting Bangaraju|2010|Betting_Bangaraju|kota allari|
+Betting Bangaraju|2010|Betting_Bangaraju|kota raghubabu allari|
 Madhumasam|2007|Madhumasam|venumadhav naresh sumanth sneha|
 Prema Ishq Kaadhal|2013|Prema_Ishq_Kaadhal|sreevishnu ritu satya|
 Jump Jilani|2014|Jump_Jilani|kota msn venumadhav raoramesh posani raghubabu jpr allari|
@@ -1392,7 +1393,7 @@ Samanyudu|2006|Samanyudu|msn jagapathi rajeev|
 Jakkanna|2016|Jakkanna|sunil satya harsha prudhvi|
 Nava Vasantham|2007|Nava_Vasantham|brahmi kota tanikella sunil tarun priyamani|
 Run (2016)|2016|Run_(2016_film)|posani sundeep brahmaji|Run
-Sambaram|2003|Sambaram|nithiin msn venumadhav|
+Sambaram|2003|Sambaram|nithiin msn venumadhav nikhil|
 Kalusukovalani|2002|Kalusukovalani|sunil uday prudhvi|
 Neeku Nenu Naaku Nuvvu|2003|Neeku_Nenu_Naaku_Nuvvu|shriya brahmi uday|
 Satti|2001|Alli_Thandha_Vaanam|prakash prabhudeva|Alli Thandha Vaanam
@@ -1408,7 +1409,7 @@ FCUK: Father Chitti Umaa Kaarthik|2021|FCUK:_Father_Chitti_Umaa_Kaarthik|ali jag
 Katha|2009|Katha_(2009_film)|genelia prakash raghubabu|
 Kurradu|2009|Kurradu|tanikella ali msn pragathi varuns|
 Cara Majaka|2010|Kutti_Pisasu|ali ramya nassar rajeev|Kutti Pisasu;Car Majaka;Kara Majaka
-Ammo Bomma|2001|Ammo_Bomma|tanikella msn rajendra|
+Ammo Bomma|2001|Ammo_Bomma|brahmi tanikella msn rajendra|
 Broker|2010|Broker_(2010_film)|kota srihari|
 Love Today|2004|Love_Today_(2004_film)|tanikella sunil sreddy uday|
 Maaro|2011|Maaro_(film)|nithiin kota ali venumadhav raghubabu|
@@ -1441,7 +1442,7 @@ Thakita Thakita|2010|Thakita_Thakita|nag anushka msn bhumika|
 Gowri|2004|Gowri_(2004_film)|sharwanand brahmi tanikella venumadhav raghubabu naresh sreddy sumanth charmy|
 Ottesi Cheputunna|2003|Ottesi_Cheputunna|brahmi ali sunil msn srikanth jpr rajeev teja sivaji|
 Ammayi Kosam|2001|Ammayi_Kosam|ravi prakash ali msn jpr|
-Tata Birla Madhyalo Laila|2006|Tata_Birla_Madhyalo_Laila|brahmi tanikella ali raghubabu sivaji laya|Birla Tata Madhyalo Laila
+Tata Birla Madhyalo Laila|2006|Tata_Birla_Madhyalo_Laila|brahmi tanikella ali msn raghubabu sivaji laya|Birla Tata Madhyalo Laila
 Chinnodu|2006|Chinnodu|brahmi ali venumadhav raghubabu rajeev sumanth charmy|
 Siva Rama Raju|2002|Siva_Rama_Raju|brahmi jagapathi sivaji laya|
 Abbayitho Ammayi|2016|Abbayitho_Ammayi|brahmi raoramesh pragathi shaurya prudhvi|
@@ -1465,13 +1466,13 @@ Money Money, More Money|2011|Money_Money,_More_Money|brahmi venumadhav subbaraju
 Sreeram|2002|Sreeram|brahmi tanikella sunil msn uday|
 Mr & Mrs Sailaja Krishnamurthy|2004|Mr_&_Mrs_Sailaja_Krishnamurthy|brahmi tanikella raghubabu sivaji|
 Raraju|2006|Raraju_(2006_film)|gopi brahmi msn venumadhav jpr sivaji meera|
-Yamagola Malli Modalayindi|2007|Yamagola_Malli_Modalayindi|srikanth naresh pragathi rajeev venut meera|
+Yamagola Malli Modalayindi|2007|Yamagola_Malli_Modalayindi|brahmi srikanth naresh pragathi rajeev venut meera|
 Gunde Jhallumandi|2008|Gunde_Jhallumandi|venumadhav ajay jpr sreddy uday|
 Nee Jathaga Nenundali|2014|Nee_Jathaga_Nenundali|raoramesh posani|
 Oka Raju Oka Rani|2003|Oka_Raju_Oka_Rani|ravi brahmi tanikella ali sunil msn sreddy|
 Raaj|2011|Raaj_(film)|brahmi ali ajay sreddy sumanth priyamani|
 Sada Mee Sevalo|2005|Sada_Mee_Sevalo|shriya tanikella sunil subbaraju venut|Sadaa Mee Sevalo
-Swarabhishekam|2004|Swarabhishekam|prakash msn venumadhav srikanth naresh rajeev sivaji laya|
+Swarabhishekam|2004|Swarabhishekam|brahmi prakash msn venumadhav srikanth naresh rajeev sivaji laya|
 Tuntari|2016|Tuntari|ali vk rohit|
 Asadhyudu|2006|Asadhyudu|raghubabu kalyanram prudhvi|
 College Kumar|2020|College_Kumar_(2020_film)|nassar rajendra|
@@ -1487,7 +1488,7 @@ Jai|2004|Jai_(2004_Telugu_film)|tanikella venumadhav navdeep|Jaii
 Kaasi (2004)|2004|Kaasi_(2004_film)|brahmi venumadhav|Kaasi
 2 Countries|2017|2_Countries_(2017_film)|sunil naresh sreddy prudhvi|Two Countries
 Chitrangada|2017|Chitrangada_(film)|sreeleela anjali|
-Ishtam|2001|Ishtam_(2001_Telugu_film)|shriya sreddy|
+Ishtam|2001|Ishtam_(2001_Telugu_film)|shriya ali sreddy|
 Maa Nanna Chiranjeevi|2010|Maa_Nanna_Chiranjeevi|brahmi ali msn jagapathi jpr|
 Tommy|2015|Tommy_(2015_film)|venumadhav raghubabu rajendra|
 Bham Bolenath|2015|Bham_Bolenath|posani navdeep naveenc prudhvi|
@@ -1514,7 +1515,7 @@ Maa Aavida Meeda Ottu Mee Aavida Chala Manchidi|2001|Maa_Aavida_Meeda_Ottu_Mee_A
 Pedababu|2004|Pedababu|kota sunil jagapathi ajay|
 Sontha Vooru|2009|Sontha_Vooru_(2009_film)|tanikella msn jpr|Sontha Ooru
 Aalasyam Amrutam|2010|Aalasyam_Amrutam|ali msn raghubabu nikhil|Alasyam Amrutham
-Pellaindi Kaani|2007|Pellaindi_Kaani|kota sunil pragathi allari kamalinee|
+Pellaindi Kaani|2007|Pellaindi_Kaani|kota sunil msn pragathi allari kamalinee|
 Abaddam|2006|Poi_(film)|prakash samuthirakani uday|Poi
 Romeo|2014|Romeo_(2014_film)|ravi ali subbaraju pragathi|
 Swetha Naagu|2004|Swetha_Naagu|brahmi jpr|Shwetha Naagara
@@ -1560,7 +1561,7 @@ Chiranjeevulu|2001|Chiranjeevulu_(2001_film)|ravi brahmi tanikella jpr nagababu 
 Vijayadasami|2007|Vijayadasami_(film)|brahmi jayasudha sreddy kalyanram simran|
 Virodhi|2011|Virodhi_(2011_film)|srikanth ajay kamalinee|
 Bharatasimha Reddy|2002|Bharatasimha_Reddy|brahmi raghubabu|
-Donga Ramudu and Party|2003|Donga_Ramudu_and_Party|kota tanikella srikanth jpr laya|
+Donga Ramudu and Party|2003|Donga_Ramudu_and_Party|kota tanikella msn srikanth jpr laya|
 Holi|2002|Holi_(2002_film)|brahmi sunil jpr uday|
 Meelo Evaru Koteeswarudu|2016|Meelo_Evaru_Koteeswarudu_(film)|muralis posani raghubabu jpr naveenc prudhvi|Meelo Evaru Koteswarudu
 Nuvvante Naakishtam|2005|Nuvvante_Naakishtam|ali msn allari|
@@ -1574,7 +1575,7 @@ Oka Radha Iddaru Krishnula Pelli|2003|Oka_Radha_Iddaru_Krishnula_Pelli|brahmi ta
 Premaku Swagatam|2002|Premaku_Swagatam|brahmi prakash sunil msn|Premaku Swagatham
 Ungarala Rambabu|2017|Ungarala_Rambabu|prakash ali sunil posani vk rajeev|
 Bhagyanagara Veedhullo Gammattu|2019|Bhagyanagara_Veedhullo_Gammattu|vk raghubabu sreddy satya harsha|Bhagyanagara Veedullo Gamattu
-Kudirithe Kappu Coffee|2011|Kudirithe_Kappu_Coffee|tanikella varuns prudhvi|Kudirite Cup Coffee;Kudirithe Cup Coffee
+Kudirithe Kappu Coffee|2011|Kudirithe_Kappu_Coffee|tanikella msn varuns prudhvi|Kudirite Cup Coffee;Kudirithe Cup Coffee
 Rojulu Marayi|2016|Rojulu_Marayi_(2016_film)|ali posani|
 Bahumati|2007|Bahumati|brahmi kota ali sunil msn venut|
 Bhavani|2011|Bhavani_(2011_film)|kota sneha|Bhavani IPS
@@ -1582,7 +1583,7 @@ Chandrahas|2007|Chandrahas_(film)|brahmi venumadhav|
 Dhana 51|2005|Dhana_51|tanikella ali sumanth|
 Edaina Jaragocchu|2019|Edaina_Jaragocchu|vk nagababu harsha|
 Konchem Touchlo Vunte Cheputanu|2004|Konchem_Touchlo_Vunte_Cheputanu|brahmi prakash ali msn venumadhav sivaji|
-Oka Oorilo|2005|Oka_Oorilo|sunil msn naresh tarun|
+Oka Oorilo|2005|Oka_Oorilo|brahmi sunil msn naresh tarun|
 Chirujallu|2001|Chirujallu|brahmi ali msn tarun|
 Evandoi Srivaru|2006|Evandoi_Srivaru|sunil msn venumadhav srikanth sneha prudhvi|
 Intlo Srimathi Veedhilo Kumari|2004|Intlo_Srimathi_Veedhilo_Kumari|brahmi prakash tanikella ali msn venumadhav srikanth prabhudeva|
@@ -1653,7 +1654,7 @@ Aadi Lakshmi|2006|Aadi_Lakshmi|ali srikanth raghubabu|
 Aayudham|2003|Aayudham_(2003_film)|brahmi ali venumadhav jpr sivaji|
 Coffee with a Killer|2025|Coffee_with_a_Killer|raghubabu sreddy|
 Lucky|2012|Lucky_(2012_Telugu_film)|brahmi ali jayasudha srikanth raghubabu|
-Maisamma IPS|2007|Maisamma_IPS|msn sayaji raghubabu|
+Maisamma IPS|2007|Maisamma_IPS|brahmi msn sayaji raghubabu|
 Naa Rakumarudu|2014|Naa_Rakumarudu|msn naveenc ritu|
 Nenorakam|2017|Nenorakam|msn harsha prudhvi|
 Vijayam|2003|Vijayam|brahmi sunil sreddy rajeev|
@@ -1672,14 +1673,14 @@ Santhi Sandesam|2004|Santhi_Sandesam|kota jpr|Shanti Sandesham
 Collector Gari Bharya|2010|Collector_Gari_Bharya|brahmi prakash tanikella msn venumadhav bhumika|
 Kalisi Naduddam|2001|Kalisi_Naduddam|brahmi msn srikanth|
 Naa Style Veru|2009|Naa_Style_Veru|brahmi ali venumadhav raghubabu bhumika prudhvi|
-Nee Premakai|2002|Nee_Premakai|brahmi laya|
+Nee Premakai|2002|Nee_Premakai|brahmi ali laya|
 Oka Pellam Muddu Rendo Pellam Vaddu|2004|Oka_Pellam_Muddu_Rendo_Pellam_Vaddu|brahmi tanikella sunil venumadhav rajendra|
 Punnami Naagu|2009|Punnami_Naagu_(2009_film)|msn sreddy rajeev|
-Relax|2005|Relax_(film)|brahmi ali msn subbaraju jpr prudhvi|
+Relax|2005|Relax_(film)|brahmi tanikella ali msn subbaraju jpr prudhvi|
 Roommates|2006|Roommates_(2006_Indian_film)|ali nassar raghubabu naresh sreddy nagababu allari prudhvi|
 Aaptudu|2004|Aaptudu|brahmi sunil raghubabu mukesh|
 Abhimanyu|2003|Abhimanyu_(2003_film)|ali venumadhav kalyanram|
-Chinna|2001|Chinna_(2001_film)|brahmi kota ali venumadhav|
+Chinna|2001|Chinna_(2001_film)|brahmi kota ali venumadhav jayasudha|
 Hello Premistara|2007|Hello_Premistara|brahmi ali sunil msn sreddy|
 Premabhishekam|2008|Premabhishekam_(2008_film)|brahmi ali sunil msn venumadhav srihari jpr sreddy nagababu|
 Thank You Subba Rao|2001|Thank_You_Subba_Rao|brahmi prakash kota msn srihari|
@@ -1709,8 +1710,8 @@ Poramboku|2007|Poramboku|brahmi ali msn venumadhav raghubabu navdeep|
 Premante Inthe|2006|Premante_Inthe|naresh navdeep|Premanthe Inthe;Premante Inte
 Sangamam|2008|Sangamam_(2008_film)|brahmi subbaraju|
 Veduka|2007|Veduka|msn naresh|
-Youth|2005|Youth_(2005_film)|tanikella msn|
-Maa Ayana Chanti Pilladu|2008|Maa_Ayana_Chanti_Pilladu|venumadhav subbaraju sivaji meera|
+Youth|2005|Youth_(2005_film)|tanikella msn vikram|
+Maa Ayana Chanti Pilladu|2008|Maa_Ayana_Chanti_Pilladu|brahmi venumadhav subbaraju sivaji meera|
 Operation 2019|2018|Operation_2019|sunil posani srikanth manoj|
 Operation Duryodhana 2|2013|Operation_Duryodhana_2|kota jagapathi raoramesh posani|
 Chattam|2011|Chattam|brahmi msn venumadhav jagapathi raoramesh muralis sayaji raghubabu|
@@ -1732,7 +1733,7 @@ Okkade|2005|Okkade|mukesh srihari jpr nagababu prudhvi|
 Ori Nee Prema Bangaram Kaanu|2003|Ori_Nee_Prema_Bangaram_Kaanu|brahmi tanikella ali sunil msn venumadhav raghubabu jpr|
 Prema Oka Maikam|2013|Prema_Oka_Maikam|raoramesh charmy prudhvi|
 Premikulu|2005|Premikulu|brahmi venumadhav rajeev|
-Saradaga Ammayitho|2013|Saradaga_Ammayitho|ali msn sreddy varuns charmy|Saradaga Ammayilatho
+Saradaga Ammayitho|2013|Saradaga_Ammayitho|brahmi ali msn sreddy varuns charmy|Saradaga Ammayilatho
 Action No. 1|2002|Action_No._1|raghubabu prudhvi|
 Friends|2002|Friends_(2002_film)|brahmi tanikella ali msn naresh rajeev sivaji|
 Naa Girlfriend Baga Rich|2009|Naa_Girlfriend_Baga_Rich|brahmi sivaji|
@@ -1769,7 +1770,7 @@ Cricket Girls & Beer|2011|Cricket_Girls_&_Beer|msn shaurya|
 Dada|2026|Dada_(2026_film)|balayya kajal samuthirakani manoj|
 Darling Darling|2001|Darling_Darling_(2001_film)|kota msn srikanth|
 Dushasana|2011|Dushasana_(film)|brahmi kota tanikella srikanth|
-Evaraina Epudaina|2009|Evaraina_Epudaina|brahmi ali venumadhav varuns|
+Evaraina Epudaina|2009|Evaraina_Epudaina|brahmi kota ali venumadhav varuns|
 Evare Athagadu|2003|Evare_Athagadu|brahmi tanikella sunil priyamani|Evara atagadu;Evare Atagaadu
 Gajibiji|2008|Gajibiji|brahmi kota ali msn venumadhav raghubabu|
 Galata|2014|Galata_(film)|ali nagababu prudhvi|
@@ -1897,7 +1898,7 @@ Red Alert|2015|Red_Alert_(2015_film)|ali posani harsha|
 Sankharavam|2004|Sankharavam_(2004_film)|jpr rajeev|
 Sarada Saradaga|2006|Sarada_Saradaga|brahmi ali sunil msn venumadhav srikanth rajendra|
 Mister 420|2016|Sayaji_Shinde|sayaji varuns|Mr 420
-Seenugadu Chiranjeevi Fan|2005|Seenugadu_Chiranjeevi_Fan|kota msn venumadhav nagababu|
+Seenugadu Chiranjeevi Fan|2005|Seenugadu_Chiranjeevi_Fan|brahmi kota msn venumadhav nagababu|
 Seshadri Naidu|2004|Seshadri_Naidu|ali posani srihari|
 Shatruvu|2013|Shatruvu_(2013_film)|srikanth raghubabu|
 Shekar|2022|Shekar_(film)|prakash posani|Shekhar
@@ -2380,6 +2381,7 @@ K-Ramp|కె-_ర్యాంప్
 Kaadan|అరణ్య
 Kaasi_(2004_film)|కాశి
 Kabaddi_Kabaddi_(2003_film)|కబడ్డీ కబడ్డీ
+Kadhalil_Sodhappuvadhu_Yeppadi|లవ్ ఫెయిల్యూర్
 Kalavar_King|కళావర్ కింగ్
 Kalavaramaye_Madilo|కలవరమాయే మదిలో
 Kalidasu|కాళిదాసు
@@ -3158,7 +3160,6 @@ Jayamma Panchayathi
 Kaadhali
 Kaalamega Karigindhi
 Kaalicharan
-Kadhalil Sodhappuvadhu Yeppadi
 Kalisundam Raa
 Kalyana Vaibhogam
 Kamalatho Naa Prayanam
@@ -3347,4 +3348,4 @@ Ye Mantram Vesave
 Yevado Okadu
 Yuvakudu
 Yuvaraju`.split(`
-`),i=e=>String(e).toLowerCase().replace(/&/g,`and`).replace(/[^a-z0-9\u0c00-\u0c7f]/g,``),a={one:`1`,two:`2`,three:`3`,ii:`2`,iii:`3`,number:`no`},o=e=>a[e]||e.replace(/^ye(?=.)/,`e`).replace(/^vu(?=.)/,`u`).replace(/(?<=..)y$/,`i`),s=e=>i(String(e).toLowerCase().replace(/[a-z]+/g,o)).replace(/x/g,`ks`).replace(/aa/g,`a`).replace(/ee|ii/g,`i`).replace(/oo|uu/g,`u`).replace(/([bdgkptj])h/g,`$1`).replace(/chh/g,`ch`).replace(/sh/g,`s`).replace(/w/g,`v`).replace(/z/g,`j`).replace(/([a-z])\1/g,`$1`),c={OG:`They Call Him OG`,Ega:`Eega`,"Em Maya Chesave":`Ye Maaya Chesave`,Sahoo:`Saaho`,Dussehra:`Dasara`,Oopri:`Oopiri`,SVP:`Sarkaru Vaari Paata`,SLN:`Sarileru Neekevvaru`},l=(e,t,n)=>{if(!t)return;let r=e.get(t)||[];r.includes(n)||e.set(t,[...r,n])},u=e=>e.title.replace(/ \(\d{4}\)$/,``),d=new Map;t.forEach(e=>[e.title,n[e.wiki]||``].forEach(t=>l(d,i(t),e))),t.forEach(e=>l(d,i(u(e)),e)),t.forEach(e=>e.aliases.forEach(t=>l(d,i(t),e))),Object.entries(c).forEach(([e,t])=>{let n=d.get(i(t))?.[0];n&&!d.has(i(e))&&d.set(i(e),[n])});var f=new Map;t.forEach(e=>[e.title,n[e.wiki]||``].forEach(t=>l(f,i(t.includes(`:`)?t.split(`:`)[0]:``),e))),f.forEach((e,t)=>{!d.has(t)&&/\D/.test(t)&&d.set(t,e)}),t.forEach(e=>{let t=i(e.title.replace(/^The /,``));d.has(t)||d.set(t,[e])});var p=new Map(t.map(e=>[e,[e.title,...e.aliases,n[e.wiki]||``].filter(Boolean)])),m=new Map(r.map(e=>[i(e),e]));function h(e,t,n){if(Math.abs(e.length-t.length)>n)return n+1;let r=[],i=Array.from({length:t.length+1},(e,t)=>t);for(let a=1;a<=e.length;a++){let o=[a];for(let n=1;n<=t.length;n++)o[n]=Math.min(i[n]+1,o[n-1]+1,i[n-1]+(e[a-1]===t[n-1]?0:1)),a>1&&n>1&&e[a-1]===t[n-2]&&e[a-2]===t[n-1]&&(o[n]=Math.min(o[n],r[n-2]+1));if(Math.min(...o)>n)return n+1;r=i,i=o}return i[t.length]}var g=e=>e<6?0:e<10?1:e<14?2:e<19?3:4,_=e=>e.replace(/\D/g,``),v=[...[...d].map(([e,t])=>({plain:e,films:t})),...[...p].flatMap(([e,t])=>t.map(t=>({plain:i(t),heard:s(t),films:[e]}))),...r.map(e=>({plain:i(e),heard:s(e),films:[],other:e}))].map(e=>({...e,heard:e.heard??s(e.plain)})),y=new Map;v.forEach(({heard:e,films:t})=>t.forEach(t=>l(y,e,t)));function b(e,t,n=[]){let r=i(e);if(!r)return{};let a=e=>{let r=e.filter(e=>t.length&&t.every(t=>e.cast.includes(t)));return r.find(e=>!n.includes(e.title))||r[0]||e[0]},o=d.get(r),c=y.get(s(e))||[],l=a([...o||[],...c]);if(l&&t.length&&t.every(e=>l.cast.includes(e)))return{movie:l};if(o)return{movie:a(o)};if(m.has(r))return{other:m.get(r)};let f=function(e){let t=i(e),n=s(e);if(n.length<3)return[];let r=[1/0,1/0],a=[];for(let e of v){if(_(e.heard)!==_(n))continue;let i=g(e.heard.length);if(e.heard.length<10&&n[0]!==e.heard[0])continue;let o=h(n,e.heard,i);if(o>i||o>r[0])continue;let s=[o,h(t,e.plain,12)];s[0]===r[0]&&s[1]>r[1]||((s[0]<r[0]||s[1]<r[1])&&(a=[]),r=s,a.push(e))}return a}(e),p=[...new Set(f.flatMap(e=>e.films))];return new Set([...p.map(u),...f.filter(e=>e.other).map(e=>e.other)]).size>1?{unclear:!0}:p.length?{movie:a(p)}:f.length?{other:f[0].other}:{}}var x=(e,t=[],n=[])=>b(e,t,n).movie||null,S=e=>b(e,[]).other?.replace(/ \(\d{4}\)$/,``)||null,C=e=>!!b(e,[]).unclear,w=(e,t)=>i(e)!==i(t.title)&&i(e)!==i(u(t)),T=u;export{w as a,T as i,C as n,n as o,S as r,t as s,x as t};
+`),i=e=>String(e).toLowerCase().replace(/&/g,`and`).replace(/[^a-z0-9\u0c00-\u0c7f]/g,``),a={one:`1`,two:`2`,three:`3`,ii:`2`,iii:`3`,number:`no`},o=e=>a[e]||e.replace(/^ye(?=.)/,`e`).replace(/^vu(?=.)/,`u`).replace(/(?<=..)y$/,`i`),s=e=>i(String(e).toLowerCase().replace(/[a-z]+/g,o)).replace(/x/g,`ks`).replace(/aa/g,`a`).replace(/ee|ii/g,`i`).replace(/oo|uu/g,`u`).replace(/([bdgkptj])h/g,`$1`).replace(/chh/g,`ch`).replace(/sh/g,`s`).replace(/w/g,`v`).replace(/z/g,`j`).replace(/([a-z])\1/g,`$1`),c={OG:`They Call Him OG`,Ega:`Eega`,"Em Maya Chesave":`Ye Maaya Chesave`,Sahoo:`Saaho`,Dussehra:`Dasara`,Oopri:`Oopiri`,SVP:`Sarkaru Vaari Paata`,SLN:`Sarileru Neekevvaru`},l=(e,t,n)=>{if(!t)return;let r=e.get(t)||[];r.includes(n)||e.set(t,[...r,n])},u=e=>e.title.replace(/ \(\d{4}\)$/,``),d=new Map;t.forEach(e=>[e.title,n[e.wiki]||``].forEach(t=>l(d,i(t),e))),t.forEach(e=>l(d,i(u(e)),e)),t.forEach(e=>e.aliases.forEach(t=>l(d,i(t),e))),Object.entries(c).forEach(([e,t])=>{let n=d.get(i(t))?.[0];n&&!d.has(i(e))&&d.set(i(e),[n])});var f=new Map;t.forEach(e=>[e.title,n[e.wiki]||``].forEach(t=>l(f,i(t.includes(`:`)?t.split(`:`)[0]:``),e))),f.forEach((e,t)=>{!d.has(t)&&/\D/.test(t)&&d.set(t,e)}),t.forEach(e=>{let t=i(e.title.replace(/^The /,``));d.has(t)||d.set(t,[e])});var p=new Map(t.map(e=>[e,[e.title,...e.aliases,n[e.wiki]||``].filter(Boolean)])),m=new Map(r.map(e=>[i(e),e]));function h(e,t,n){if(Math.abs(e.length-t.length)>n)return n+1;let r=[],i=Array.from({length:t.length+1},(e,t)=>t);for(let a=1;a<=e.length;a++){let o=[a];for(let n=1;n<=t.length;n++)o[n]=Math.min(i[n]+1,o[n-1]+1,i[n-1]+(e[a-1]===t[n-1]?0:1)),a>1&&n>1&&e[a-1]===t[n-2]&&e[a-2]===t[n-1]&&(o[n]=Math.min(o[n],r[n-2]+1));if(Math.min(...o)>n)return n+1;r=i,i=o}return i[t.length]}var g=e=>e<6?0:e<10?1:e<14?2:e<19?3:4,_=e=>e.replace(/\D/g,``),v=[...[...d].map(([e,t])=>({plain:e,films:t})),...[...p].flatMap(([e,t])=>t.map(t=>({plain:i(t),heard:s(t),films:[e]}))),...r.map(e=>({plain:i(e),heard:s(e),films:[],other:e}))].map(e=>({...e,heard:e.heard??s(e.plain)})),y=new Map;v.forEach(({heard:e,films:t})=>t.forEach(t=>l(y,e,t)));function b(e,t,n=[],r=!1){let a=i(e);if(!a)return{};let o=e=>{let r=e.filter(e=>t.length&&t.every(t=>e.cast.includes(t)));return r.find(e=>!n.includes(e.title))||r[0]||e[0]},c=d.get(a),l=y.get(s(e))||[],f=o([...c||[],...l]);if(f&&t.length&&t.every(e=>f.cast.includes(e)))return{movie:f};if(c)return{movie:o(c)};if(m.has(a))return{other:m.get(a)};if(r)return{};let p=function(e){let t=i(e),n=s(e);if(n.length<3)return[];let r=[1/0,1/0],a=[];for(let e of v){if(_(e.heard)!==_(n))continue;let i=g(e.heard.length);if(e.heard.length<10&&n[0]!==e.heard[0])continue;let o=h(n,e.heard,i);if(o>i||o>r[0])continue;let s=[o,h(t,e.plain,12)];s[0]===r[0]&&s[1]>r[1]||((s[0]<r[0]||s[1]<r[1])&&(a=[]),r=s,a.push(e))}return a}(e),b=[...new Set(p.flatMap(e=>e.films))];return new Set([...b.map(u),...p.filter(e=>e.other).map(e=>e.other)]).size>1?{unclear:!0}:b.length?{movie:o(b)}:p.length?{other:p[0].other}:{}}var x=(e,t=[],n=[],r=!1)=>b(e,t,n,r).movie||null,S=e=>b(e,[]).other?.replace(/ \(\d{4}\)$/,``)||null,C=e=>!!b(e,[]).unclear,w=(e,t)=>i(e)!==i(t.title)&&i(e)!==i(u(t)),T=u;export{w as a,T as i,C as n,n as o,S as r,t as s,x as t};
