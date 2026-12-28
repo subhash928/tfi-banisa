@@ -748,6 +748,7 @@ Kabali|Pa. Ranjith|Santhosh Narayanan
 Kabzaa_(2023_film)|R. Chandru|Ravi Basrur
 Kadaikutty_Singam|Pandiraj|D. Imman
 Kadhal_Sadugudu|V. Z. Durai|Deva
+Kadhalil_Sodhappuvadhu_Yeppadi|Balaji Mohan|Thaman S
 Kaki_(film)|Manon M|Amruth
 Kalavar_King|L. Suresh|Anil R
 Kalavaramaye_Madilo|Satish Kasetty|Sharath

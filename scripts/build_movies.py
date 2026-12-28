@@ -10,7 +10,7 @@ scripts/curated-titles.json sets titles and spellings by hand.
 Cast: only the Cast section counts. A name is accepted when it links to the person's page. An
 unlinked name is accepted when it is distinctive, or when the page links the person elsewhere, or
 when IMDb or Wikidata lists the person for that film. Narrators, photos, archive footage and deleted
-scenes are left out.
+scenes are left out. scripts/extra-cast.json adds the few people that Cast sections miss.
 Downloads are cached (about 1.1 GB, mostly IMDb), so delete the cache folder to refresh them.
 """
 import collections, csv, difflib, gzip, io, json, os, re, sys, time
@@ -55,14 +55,17 @@ COMMON = set('ali sunil ajay srikanth naresh ravi nani ram rajendra pragathi ven
 ALWAYS = {
     ('Hanu-Man', 'ravi'), ('Kalki 2898 AD', 'keerthy'),  # credited voice of a character
     ('Vedam (film)', 'anushka'),  # her voice was dubbed; the page words it unusually
+    ('Nene Raju Nene Mantri', 'catherine'),  # "voice over" there means that her voice was dubbed
+    ('Masala (2013 film)', 'anjali'),  # a lead; only one of her three characters is a portrait
+    ('Jilla', 'brahmi'),  # deleted from the Tamil version only
     ('Magadheera', 'chiru'),  # appears in person; archive footage was used as well
 }
 NEVER = {
     ('Mahanati', 'charan'),  # a child actor with the same name
     ('Baadshah (2013 film)', 'mahesh'),  # narrator
     ('Ayalaan', 'siddharth'),  # voice only
-    ('Youth (2005 film)', 'vikram'), ('Grahanam', 'suriya'),  # other actors with the same name
-    ('Kabzaa (2023 film)', 'chiru'), ('Ko (film)', 'karthi'),  # other actors with a similar name
+    ('Grahanam', 'suriya'),  # other actors with the same name
+    ('Kabzaa (2023 film)', 'chiru'),  # other actors with a similar name
     ('Jodhaa Akbar', 'sesh'),  # singer
     ('My Name Is Shruthi', 'saitej'), ('Genius (2012 film)', 'bhumika'),  # other actors with a similar name
     ('Indian 2', 'kajal'),  # seen only in a preview of the next film
@@ -224,6 +227,9 @@ CURATED = json.load(open(os.path.join(ROOT, 'scripts/curated-titles.json')))
 OTHER_NAMES = json.load(open(os.path.join(ROOT, 'scripts/other-names.json')))
 FILMS = cached('films.json', get_films)
 TEXT = cached('pages.json', lambda: wiki_text(list(FILMS)))
+# People missing from a film's Cast section whom both IMDb or Wikidata and their own Wikipedia
+# filmography name, checked by hand to be on screen. By Wikipedia page.
+EXTRA_CAST = json.load(open(os.path.join(ROOT, 'scripts/extra-cast.json')))
 # Re-cuts of films already in the list. Their names point to the originals in other-names.json.
 RECUTS = {'Baahubali: The Epic'}
 CHOSEN = LEAD_PAGES | set(CURATED)  # these may mention Telugu only further down
@@ -286,7 +292,7 @@ for tt, nm in IMDB['cast']:
 DUBBED = re.compile(r'\(?[^()]*(?:voice[ds]?\s*(?:-?over)?\s*(?:dubbed)?\s*by|dubbed by|\[\[dubbing\|voiced\]\] by)'
                     r'[^()]*(?:\([^()]*\)[^()]*)*\)?', re.I)
 ABSENT = re.compile(r'archiv|narrat|voice\s*-?\s*over|\(voice(?: only)?\)|photo(?:graph(?:ic)?)?\s+(?:appearance|presence)|in a photo|'
-                    r'portrait|deleted|uncredited|footage', re.I)
+                    r'photo shown|portrait|deleted|footage', re.I)
 
 
 def linked(text):
@@ -321,7 +327,7 @@ def read_cast(page, text):
 rows = []
 for page, f in FILM.items():
     cast, known = read_cast(page, f['text']), CURATED.get(page)
-    cast |= {i for i, pages in LEADS.items() if page in pages}
+    cast |= {i for i, pages in LEADS.items() if page in pages} | set(EXTRA_CAST.get(page, []))
     year = int(known['year']) if known else lead_year(f['text'], f['year'])
     if len(cast) < 2 or not FIRST_YEAR <= year <= LAST_YEAR:
         continue

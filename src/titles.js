@@ -466,6 +466,7 @@ K-Ramp|కె-_ర్యాంప్
 Kaadan|అరణ్య
 Kaasi_(2004_film)|కాశి
 Kabaddi_Kabaddi_(2003_film)|కబడ్డీ కబడ్డీ
+Kadhalil_Sodhappuvadhu_Yeppadi|లవ్ ఫెయిల్యూర్
 Kalavar_King|కళావర్ కింగ్
 Kalavaramaye_Madilo|కలవరమాయే మదిలో
 Kalidasu|కాళిదాసు
@@ -1247,7 +1248,6 @@ Jayamma Panchayathi
 Kaadhali
 Kaalamega Karigindhi
 Kaalicharan
-Kadhalil Sodhappuvadhu Yeppadi
 Kalisundam Raa
 Kalyana Vaibhogam
 Kamalatho Naa Prayanam
