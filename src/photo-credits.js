@@ -575,27 +575,27 @@ export const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:Rajiv_Kanakala.jpg"
  },
  "venumadhav": {
-  "src": "https://i.ytimg.com/sb/OEIFcfUcBhA/storyboard3_L2/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCO6AkdwF&sigh=rs$AOn4CLCC2i04TpRvZY6idWDgZeWfi8dZkQ",
+  "src": "https://i.ytimg.com/vi/OEIFcfUcBhA/sd3.jpg",
   "by": "ETV Andhra Pradesh",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.youtube.com/watch?v=OEIFcfUcBhA&t=45s",
+  "page": "https://www.youtube.com/watch?v=OEIFcfUcBhA",
   "localOnly": true
  },
  "naresh": {
-  "src": "https://i.ytimg.com/sb/wEr8vp4gxvc/storyboard3_L3/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCLbH6rQG&sigh=rs$AOn4CLALhCjcpQOEsHpn453is-OzdNinMg",
+  "src": "https://i.ytimg.com/vi/wEr8vp4gxvc/maxres2.jpg",
   "by": "ANN Telugu",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.youtube.com/watch?v=wEr8vp4gxvc&t=9s",
+  "page": "https://www.youtube.com/watch?v=wEr8vp4gxvc",
   "localOnly": true
  },
  "jpr": {
-  "src": "https://i.ytimg.com/sb/mp1z8ekjEec/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCO3EsL4G&sigh=rs$AOn4CLAI-bxMBdPOXWPhTHPXJ6caCtG09g",
+  "src": "https://i.ytimg.com/vi/mp1z8ekjEec/maxres1.jpg",
   "by": "Sakshi TV",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.youtube.com/watch?v=mp1z8ekjEec&t=60s",
+  "page": "https://www.youtube.com/watch?v=mp1z8ekjEec",
   "localOnly": true
  },
  "naveenp": {
@@ -648,11 +648,11 @@ export const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:Udaykiran.jpg"
  },
  "tarun": {
-  "src": "https://i.ytimg.com/sb/oa0iXUuOC2c/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCK-U0KcG&sigh=rs$AOn4CLAqjAdr7T3w-KBubBBItRRHwMdzhw",
+  "src": "https://i.ytimg.com/vi/oa0iXUuOC2c/sd2.jpg",
   "by": "TIRUMALA JYOTHI",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.youtube.com/watch?v=oa0iXUuOC2c&t=2s",
+  "page": "https://www.youtube.com/watch?v=oa0iXUuOC2c",
   "localOnly": true
  },
  "vishnu": {
@@ -747,11 +747,11 @@ export const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:Panja_Vaishnav_Tej.png"
  },
  "suhas": {
-  "src": "https://i.ytimg.com/sb/hMdaNFT63mA/storyboard3_L3/M4.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCNqpyLEG&sigh=rs$AOn4CLCC80KXLOBO1uM2qiOPCnDeRRmDkg",
+  "src": "https://i.ytimg.com/vi/hMdaNFT63mA/maxres2.jpg",
   "by": "Geethu Talkies",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.youtube.com/watch?v=hMdaNFT63mA&t=360s",
+  "page": "https://www.youtube.com/watch?v=hMdaNFT63mA",
   "localOnly": true
  },
  "kiran": {
@@ -818,11 +818,11 @@ export const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:Nara_Rohith.jpg"
  },
  "roshan": {
-  "src": "https://i.ytimg.com/sb/Sa18JIdMX0k/storyboard3_L2/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCLGl9ooG&sigh=rs$AOn4CLDtLsJtq890VuE9RCK0rVRJpFyJDQ",
+  "src": "https://i.ytimg.com/vi/Sa18JIdMX0k/maxresdefault.jpg",
   "by": "Top tv",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.youtube.com/watch?v=Sa18JIdMX0k&t=400s",
+  "page": "https://www.youtube.com/watch?v=Sa18JIdMX0k",
   "localOnly": true
  },
  "anandd": {
@@ -861,11 +861,11 @@ export const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:Venu_Thottempudi.jpg"
  },
  "sivaji": {
-  "src": "https://i.ytimg.com/sb/ovCd8xRxiKA/storyboard3_L2/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCImeuY8G&sigh=rs$AOn4CLAnbWb9WLxmH0HgWC9U1nMWCW0dLA",
+  "src": "https://i.ytimg.com/vi/ovCd8xRxiKA/maxres3.jpg",
   "by": "Aditya Kumar Soma",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.youtube.com/watch?v=ovCd8xRxiKA&t=120s",
+  "page": "https://www.youtube.com/watch?v=ovCd8xRxiKA",
   "localOnly": true
  },
  "varuns": {
@@ -1002,11 +1002,11 @@ export const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:EeshaRebbaGold_%28cropped%29.jpg"
  },
  "hebah": {
-  "src": "https://i.ytimg.com/sb/Mqw_pifUWXc/storyboard3_L3/M5.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCKHJnKoG&sigh=rs$AOn4CLCXtwDFfzIQuo3nx2DtVZ3i72uajQ",
+  "src": "https://i.ytimg.com/vi/Mqw_pifUWXc/maxresdefault.jpg",
   "by": "Sudha Official (24 Studio Official)",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.youtube.com/watch?v=Mqw_pifUWXc&t=265s",
+  "page": "https://www.youtube.com/watch?v=Mqw_pifUWXc",
   "localOnly": true
  },
  "vaishnavi": {
@@ -1031,11 +1031,11 @@ export const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:Malvika_Nair.jpg"
  },
  "neha": {
-  "src": "https://i.ytimg.com/sb/pAn3bULN2WM/storyboard3_L3/M3.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCL2N86YG&sigh=rs$AOn4CLCQE5Q4YU09ilZEIfHgxlOCjCkVhA",
+  "src": "https://i.ytimg.com/vi/pAn3bULN2WM/maxres1.jpg",
   "by": "Political Craft",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.youtube.com/watch?v=pAn3bULN2WM&t=31s",
+  "page": "https://www.youtube.com/watch?v=pAn3bULN2WM",
   "localOnly": true
  },
  "anupama": {
@@ -1046,11 +1046,11 @@ export const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:AnupamaParameswaran_%28cropped%29.jpg"
  },
  "bhagyashri": {
-  "src": "https://i.ytimg.com/sb/0MIsK-Raoh4/storyboard3_L3/M6.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCK2BkNIG&sigh=rs$AOn4CLB0P8PbwhLC63YUgVCM2eC274OaPQ",
+  "src": "https://i.ytimg.com/vi/0MIsK-Raoh4/maxres1.jpg",
   "by": "SANDESH TV",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.youtube.com/watch?v=0MIsK-Raoh4&t=58s",
+  "page": "https://www.youtube.com/watch?v=0MIsK-Raoh4",
   "localOnly": true
  },
  "priyankam": {
@@ -1159,11 +1159,11 @@ export const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:Priyamani_at_Filmfare_Awards_South_%28cropped%29.jpg"
  },
  "laya": {
-  "src": "https://i.ytimg.com/sb/kotaU3i1H0U/storyboard3_L2/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCISHuKAG&sigh=rs$AOn4CLA8fHx9TxSHnkmfiU2oA41GdBPTlg",
+  "src": "https://i.ytimg.com/vi/kotaU3i1H0U/sd3.jpg",
   "by": "B24 Telugu News",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.youtube.com/watch?v=kotaU3i1H0U&t=11s",
+  "page": "https://www.youtube.com/watch?v=kotaU3i1H0U",
   "localOnly": true
  },
  "swathi": {
@@ -1209,11 +1209,11 @@ export const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:Brahmaji_Indian_actor.jpg"
  },
  "prudhvi": {
-  "src": "https://i.ytimg.com/sb/OC1iZTlq38o/storyboard3_L3/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCLeotr0G&sigh=rs$AOn4CLB-nUo-1p-vM6ZEA4IjPSwhf7S3Sg",
+  "src": "https://i.ytimg.com/vi/OC1iZTlq38o/maxres1.jpg",
   "by": "Sakshi TV",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.youtube.com/watch?v=OC1iZTlq38o&t=12s",
+  "page": "https://www.youtube.com/watch?v=OC1iZTlq38o",
   "localOnly": true
  }
 };
