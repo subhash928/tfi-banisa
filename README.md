@@ -22,6 +22,15 @@ Play: https://subhash928.github.io/tfi-banisa/
   - Time per turn (1–600 seconds). Run out of time and you draw a card, unless you were just given one.
   - Game ends after (1–180 minutes). Places go to the fewest cards.
 
+## Imposter mode
+
+Choose "Imposter" in the room (3 to 8 players). Everyone but one player sees the same movie or actor.
+
+- In turn, everyone says one word about it, for 1 to 4 rounds (3 unless changed). The secret's own name is not allowed.
+- Then everyone votes. A tie is voted on once more; a second tie lets the imposter get away.
+- If the imposter is voted out, they get one guess at the secret, and win if it is right.
+- Rules are in `src/imposter.js`, screens in `src/imposter-screen.js`. `FAMOUS` lists the movies used.
+
 ## How it works
 
 The site is static. The host's browser runs the game, and players exchange messages

@@ -196,12 +196,13 @@ export async function hostRoom({ name, saved, screen = false, onView, onEmote, o
 
   function apply(from, message) {
     // A move that was sent twice, or arrived after its turn ended, just gets the current state back.
-    if (from !== id && ['play', 'pass', 'hint'].includes(message.type)
+    if (from !== id && ['play', 'pass', 'hint', 'clue', 'vote', 'guess'].includes(message.type)
       && (game.phase !== 'playing' || message.turnNo !== game.turnNo)) return sendTo(from);
     let error = null;
     if (message.type === 'play') error = engine.play(game, from, message.turnNo, message.card, message.title);
     else if (message.type === 'pass') error = engine.pass(game, from, message.turnNo);
     else if (message.type === 'hint') error = engine.hint(game, from, message.turnNo);
+    else if (['clue', 'vote', 'guess'].includes(message.type)) { if (game.imp) error = engine[message.type](game, from, message.turnNo, message.value); }
     else if (message.type === 'ready') { engine.setReady(game, from, message.on); engine.readyTick(game); }
     // With a screen as host nobody sits at it, so any player sets up the game.
     else if (message.type === 'options') { if (from === id || game.screen) engine.setOptions(game, message.options, from); }
@@ -277,8 +278,8 @@ export async function hostRoom({ name, saved, screen = false, onView, onEmote, o
   return {
     id,
     code: game.code,
-    start({ handSize, reuse, tamil, newer, turnSeconds, gameMinutes }) {
-      const error = engine.start(game, handSize, Math.random, reuse, tamil, { turnSeconds, gameMinutes, newer });
+    start({ handSize, reuse, tamil, ...rest }) {
+      const error = engine.start(game, handSize, Math.random, reuse, tamil, rest);
       if (error) onError(error); else broadcast();
     },
     ready: (on) => apply(id, { type: 'ready', on }),
@@ -286,11 +287,11 @@ export async function hostRoom({ name, saved, screen = false, onView, onEmote, o
     play: (turnNo, card, title) => apply(id, { type: 'play', turnNo, card, title }),
     pass: (turnNo) => apply(id, { type: 'pass', turnNo }),
     hint: (turnNo) => apply(id, { type: 'hint', turnNo }),
+    say: (type, turnNo, value) => apply(id, { type, turnNo, value }),
     emote: (face) => emote(id, face),
     skip(turnNo) {
       if (!client.connected) return onError('You are offline, so you cannot skip anyone.');
-      const player = game.players[game.turn];
-      if (player) engine.skip(game, turnNo, Math.random, player.left || !online(player.id));
+      if (game.phase === 'playing') engine.skip(game, turnNo, Math.random, engine.waitingFor(game).every((p) => p.left || !online(p.id)));
       broadcast();
     },
     again() { engine.backToLobby(game); broadcast(); },
@@ -329,7 +330,8 @@ export async function joinRoom({ code, name, id = newPlayerId(), onView, onEmote
     if (message.type === 'view') {
       if (pending?.type === 'ready') {
         if (message.view.phase === 'playing' || message.view.players[message.view.me]?.ready === pending.on) pending = null;
-      } else if (pending && (message.view.turnNo !== pending.turnNo || message.view.phase !== 'playing' || (pending.type === 'hint' && !message.view.canHint))) pending = null;
+      } else if (pending && (message.view.turnNo !== pending.turnNo || message.view.phase !== 'playing' || (pending.type === 'hint' && !message.view.canHint)
+        || (pending.type === 'vote' && message.view.imp?.myVote === pending.value))) pending = null;
       save({ host: false, id, code, name }); if (!offline) onStatus(''); onView(message.view);
     }
     else if (message.type === 'emote') { if (isEmote(message.emote)) onEmote(message.from, message.emote); }
@@ -357,6 +359,8 @@ export async function joinRoom({ code, name, id = newPlayerId(), onView, onEmote
     play: (turnNo, card, title) => { pending = { type: 'play', turnNo, card, title }; tell(pending); },
     pass: (turnNo) => { pending = { type: 'pass', turnNo }; tell(pending); },
     hint: (turnNo) => { pending = { type: 'hint', turnNo }; tell(pending); },
+    // Imposter game: a word, a vote or the last guess.
+    say: (type, turnNo, value) => { pending = { type, turnNo, value }; tell(pending); },
     emote: (face) => sendEmote(client, `${base}/host`, { id, emote: face }),
     close() {
       closed = true;

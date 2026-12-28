@@ -10,6 +10,12 @@ export const MAX_GAME_MINUTES = 180;
 export const HINTS_PER_CARD = 2; // every second hint a player takes adds a card to their hand
 export const PLACES = 3; // the game goes on until this many players have finished
 
+// The imposter game
+export const CLUE_ROUNDS = [1, 2, 3, 4];
+export const SECRET_KINDS = ['mix', 'movie', 'actor'];
+export const MIN_IMPOSTER = 3;
+export const minPlayers = (mode) => (mode === 'imposter' ? MIN_IMPOSTER : 2);
+
 // The cards in play: the original cast. The Tamil actors and the newer actors join only when asked for.
 export const deckIds = (tamil, newer) => CAST_IDS.filter((id) => (tamil || !TAMIL_IDS.includes(id)) && (newer || !NEWER_IDS.includes(id)));
 

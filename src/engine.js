@@ -3,9 +3,12 @@ import { CAST } from './cast.js';
 import { MOVIES } from './movies.js';
 import { findMovie, otherFilm, isUnclear, wasCorrected, shownTitle } from './match.js';
 import { writeHint } from './hints.js';
-import { HAND_SIZES, MAX_TURN_SECONDS, MAX_GAME_MINUTES, HINTS_PER_CARD, PLACES, maxHand, deckIds, ordinal } from './limits.js';
+import { HAND_SIZES, MAX_TURN_SECONDS, MAX_GAME_MINUTES, HINTS_PER_CARD, PLACES, CLUE_ROUNDS, SECRET_KINDS, minPlayers, maxHand, deckIds, ordinal } from './limits.js';
+
+import { startImposter, tickImposter, leftImposter, viewImposter, skipImposter, waitingFor as waitingImposter } from './imposter.js';
 
 export * from './limits.js';
+export { clue, vote, guess } from './imposter.js';
 
 export const MAX_PLAYERS = 8;
 
@@ -13,7 +16,7 @@ const validLimit = (n, max) => Number.isInteger(n) && n >= 0 && n <= max;
 
 export function createGame(code) {
   return { code, phase: 'lobby', players: [], handSize: 5, turnSeconds: 60, gameMinutes: 30, reuse: false, autoDraw: true, tamil: false, newer: false, deck: [], pile: [], turn: 0, turnNo: 0, misses: 0, usedMovies: [], log: [], winner: null, dealAt: null,
-    options: { handSize: 5, reuse: false, tamil: false, newer: false, turnSeconds: 60, gameMinutes: 30 } };
+    options: { handSize: 5, reuse: false, tamil: false, newer: false, turnSeconds: 60, gameMinutes: 30, mode: 'cards', clueRounds: 3, secretKind: 'mix' } };
 }
 
 const note = (game, text, kind = 'info') => {
@@ -84,6 +87,7 @@ export function removePlayer(game, id, random = Math.random, removed = false) {
     player.missed = 0;
   }
   note(game, `${player.name} left.`);
+  if (game.imp) return leftImposter(game, player);
   if (game.phase !== 'playing' || endIfDecided(game, game.players[game.turn] === player)) return;
   if (game.players[game.turn] === player) {
     if (!removed && drawForMiss(game, player, random)) note(game, `${player.name} left during their turn and drew a card.`);
@@ -96,9 +100,10 @@ export function returnPlayer(game, id, random = Math.random) {
   const player = game.players.find((p) => p.id === id);
   if (!player?.left) return;
   game.more = false;
-  const waiting = playing(game).length < 2; // nobody was drawn for while there was no one to play against
+  const waiting = !game.imp && playing(game).length < 2; // nobody was drawn for while there was no one to play against
   player.left = false;
   player.joinedAt = player.heardAt = Date.now();
+  if (game.imp) return note(game, `${player.name} is back.`);
   let drawn = 0;
   if (game.phase === 'playing' && !player.place) while (drawn < (player.missed || 0) && draw(game, player, random)) drawn++;
   player.missed = 0;
@@ -122,14 +127,16 @@ export function shuffle(list, random = Math.random) {
 // A card with only a few films makes a hard opening.
 const goodOpener = (id) => CAST[id].group !== 'support' && MOVIES.filter((m) => m.cast.includes(id)).length >= 12;
 
-export function start(game, handSize = game.handSize, random = Math.random, reuse = false, tamil = false, { turnSeconds = 0, gameMinutes = 0, newer = false, now = Date.now() } = {}) {
+export function start(game, handSize = game.handSize, random = Math.random, reuse = false, tamil = false, { turnSeconds = 0, gameMinutes = 0, newer = false, mode = 'cards', clueRounds, secretKind, now = Date.now() } = {}) {
   if (game.players.length < 2) return 'You need at least 2 players.';
   if (!validLimit(turnSeconds, MAX_TURN_SECONDS)) return `Choose 1–${MAX_TURN_SECONDS} seconds per turn or no limit.`;
   if (!validLimit(gameMinutes, MAX_GAME_MINUTES)) return `Choose 1–${MAX_GAME_MINUTES} minutes per game or no limit.`;
-  game.reuse = reuse === true;
   game.tamil = tamil === true;
   game.newer = newer === true;
   game.turnSeconds = turnSeconds;
+  if (mode === 'imposter') return startImposter(game, { clueRounds, secretKind, now }, random);
+  game.imp = null;
+  game.reuse = reuse === true;
   game.gameMinutes = gameMinutes;
   game.handSize = Math.min(HAND_SIZES.includes(handSize) ? handSize : 5, maxHand(game.players.length, deckIds(game.tamil, game.newer).length));
   let deck = shuffle(deckIds(game.tamil, game.newer), random);
@@ -325,6 +332,7 @@ const forfeiting = (game) => game.phase === 'playing' && playing(game).length ==
   && game.players.some((p) => p.left && !p.place && !p.removed);
 export function tick(game, now = Date.now(), random = Math.random) {
   if (game.phase !== 'playing' || game.clockAt == null) return false;
+  if (game.imp) return tickImposter(game, now);
   game.more = false;
   const gap = now - game.clockAt;
   game.clockAt = now;
@@ -448,11 +456,14 @@ export function pass(game, id, turnNo, random = Math.random) {
 // Someone who is here gets this long before the host may skip them. With a turn limit the clock does it instead.
 export const SKIP_AFTER_MS = 30000;
 export const SKIP_OWED_MS = 120000; // a turn that can still change the places
+// Whom the table is waiting for.
+export const waitingFor = (game) => (game.imp ? waitingImposter(game) : [game.players[game.turn]]);
 export const canSkip = (game, away) => game.phase === 'playing'
   && (away || (!game.turnSeconds && !(game.clockAt - game.turnStartedAt < (owed(game) ? SKIP_OWED_MS : SKIP_AFTER_MS))));
 
 // Host only: move past someone who is not playing. It costs them what passing would.
 export function skip(game, turnNo, random = Math.random, away = true) {
+  if (game.imp) return skipImposter(game, turnNo, away);
   if (turnNo !== game.turnNo || !canSkip(game, away)) return;
   game.more = false;
   const player = game.players[game.turn];
@@ -462,7 +473,7 @@ export function skip(game, turnNo, random = Math.random, away = true) {
 }
 
 export function backToLobby(game) {
-  Object.assign(game, { phase: 'lobby', deck: [], pile: [], usedMovies: [], log: [], winner: null, misses: 0 });
+  Object.assign(game, { phase: 'lobby', imp: null, deck: [], pile: [], usedMovies: [], log: [], winner: null, misses: 0 });
   game.players = active(game);
   game.players.forEach((p) => { p.hand = []; p.hint = null; p.hints = 0; p.turns = 0; p.place = null; p.notice = null; p.ready = false; });
   game.dealAt = null;
@@ -480,6 +491,9 @@ const OPTION_CHECKS = {
   newer: (v) => typeof v === 'boolean',
   turnSeconds: (v) => validLimit(v, MAX_TURN_SECONDS),
   gameMinutes: (v) => validLimit(v, MAX_GAME_MINUTES),
+  mode: (v) => v === 'cards' || v === 'imposter',
+  clueRounds: (v) => CLUE_ROUNDS.includes(v),
+  secretKind: (v) => SECRET_KINDS.includes(v),
 };
 export function setOptions(game, patch, id) {
   if (game.phase === 'playing') return;
@@ -500,7 +514,7 @@ export function setReady(game, id, ready) {
 export function readyTick(game, now = Date.now(), random = Math.random) {
   if (game.phase === 'playing') return false;
   const seated = active(game);
-  const all = seated.length >= 2 && seated.every((p) => p.ready);
+  const all = seated.length >= minPlayers(game.options?.mode) && seated.every((p) => p.ready);
   if (!all) {
     const counting = Boolean(game.dealAt);
     game.dealAt = null;
@@ -512,8 +526,8 @@ export function readyTick(game, now = Date.now(), random = Math.random) {
   }
   if (now < game.dealAt) return false;
   if (game.phase === 'over') backToLobby(game);
-  const { handSize, reuse, tamil, newer, turnSeconds, gameMinutes } = game.options || {};
-  const error = start(game, handSize, random, reuse, tamil, { turnSeconds, gameMinutes, newer, now });
+  const { handSize, reuse, tamil, newer, turnSeconds, gameMinutes, mode, clueRounds, secretKind } = game.options || {};
+  const error = start(game, handSize, random, reuse, tamil, { turnSeconds, gameMinutes, newer, mode, clueRounds, secretKind, now });
   if (error) {
     game.dealAt = null;
     game.players.forEach((p) => { p.ready = false; });
@@ -526,7 +540,7 @@ export function readyTick(game, now = Date.now(), random = Math.random) {
 export function viewFor(game, id, online = () => true) {
   const me = game.players.findIndex((p) => p.id === id);
   const myHint = game.players[me]?.hint;
-  const running = game.phase === 'playing';
+  const running = game.phase === 'playing' && !game.imp;
   return {
     code: game.code,
     phase: game.phase,
@@ -541,7 +555,7 @@ export function viewFor(game, id, online = () => true) {
     middle: game.pile.at(-1) ?? null,
     hand: me < 0 ? [] : game.players[me].hand,
     players: game.players.map((p, i) => ({ name: p.name, cards: p.hand.length, online: !p.left && online(p.id), left: Boolean(p.left), host: !game.screen && i === 0, wins: p.wins || 0, place: p.place || null, ready: Boolean(p.ready), turns: p.turns || 0, hints: p.hints || 0 })),
-    dealing: !running && Boolean(game.dealAt),
+    dealing: game.phase !== 'playing' && Boolean(game.dealAt),
     options: game.options || null,
     optionsBy: game.optionsBy || null, // who changed them last
     canSkip: running && canSkip(game, game.players[game.turn].left || !online(game.players[game.turn].id)),
@@ -559,5 +573,7 @@ export function viewFor(game, id, online = () => true) {
     clock: running ? { turn: game.turnSeconds ? game.turnEndsAt - game.clockAt : null, game: game.gameMinutes ? game.gameEndsAt - game.clockAt : null } : null,
     log: game.log,
     winner: game.winner,
+    imp: null,
+    ...(game.imp && viewImposter(game, id, online)),
   };
 }

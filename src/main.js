@@ -9,11 +9,12 @@ import { animate, snapshot } from './motion.js';
 import { aim, pointer, seatStyle } from './tabletop.js';
 import qrcode from 'qrcode-generator';
 import { emoteBar, emotesOn, onSend, seatEmotes, setEmotes, showEmote, suggestEmotes } from './emotes.js';
+import { imposterScreens } from './imposter-screen.js';
 import { signalTurn, soundOn, setSound } from './signal.js';
 import { CREDITS } from './photo-credits.js';
 import { CAST, CAST_IDS, TAMIL_IDS, NEWER_IDS } from './cast.js';
 import { markGame, castLocked, LOCK_KEY } from './lock.js';
-import { HAND_SIZES, PLACES, HINTS_PER_CARD, ordinal, TURN_SECONDS, GAME_MINUTES, MAX_TURN_SECONDS, MAX_GAME_MINUTES, maxHand, deckIds } from './limits.js';
+import { HAND_SIZES, PLACES, HINTS_PER_CARD, ordinal, TURN_SECONDS, GAME_MINUTES, MAX_TURN_SECONDS, MAX_GAME_MINUTES, CLUE_ROUNDS, minPlayers, maxHand, deckIds } from './limits.js';
 import { ROOM_CLOSED, warmUp, hostRoom, joinRoom, savedSeat, reloadedSeat, seatCode, forgetSeat, rememberLeft, leftId, possibleCode } from './net.js';
 
 const app = document.getElementById('app');
@@ -34,6 +35,9 @@ let deadlines = null; // when the turn and the game end, by this device's clock
 let reuse = false;
 let tamil = false;
 let newer = false;
+let mode = 'cards'; // or 'imposter'
+let clueRounds = 3;
+let secretKind = 'mix';
 
 // Text only ever goes in through textContent, so names from other players are safe.
 function h(tag, props = {}, ...children) {
@@ -123,10 +127,14 @@ const onView = afterTap(({ clock, options, ...next }) => {
     busy = false;
     if (next.hint.card) selected = next.hint.card;
   }
-  signalTurn(next.phase === 'playing' && next.turn === next.me, view?.phase === 'playing' && view.turn === view.me && view.turnNo === next.turnNo);
-  suggestEmotes(view, next);
+  if (next.imp && next.imp.myVote !== view?.imp?.myVote) busy = false; // a vote does not end the turn
+  const due = (v) => v?.phase === 'playing' && (v.imp ? v.imp.due : v.turn === v.me);
+  signalTurn(due(next), due(view) && view.turnNo === next.turnNo);
+  if (!next.imp) suggestEmotes(view, next);
+  const turned = next.imp && next.phase !== view?.phase;
   view = next;
   render();
+  if (turned) window.scrollTo(0, 0);
 });
 function onEmote(from, emote) {
   const player = view?.players[from];
@@ -250,6 +258,8 @@ function home() {
       invited && h('button', { class: 'link', onclick: () => { setUrl(''); render(); } }, 'Start my own room instead')),
     h('details', { class: 'rules' },
       h('summary', {}, 'How to play'),
+      h('p', {}, h('b', {}, 'Imposter game: '), 'choose it in the room. Everyone but one player sees the same movie or actor. In turn, everyone says one word about it. After a few rounds you all vote. Vote out the imposter and the others win, unless the imposter can then name the secret. A tie is voted on once more, and after a second tie the imposter gets away. 3 to 8 players.'),
+      h('p', {}, h('b', {}, 'Card game:')),
       h('ul', {},
         h('li', {}, 'Everyone gets a hand of TFI cast cards. One card sits in the middle.'),
         h('li', {}, 'On your turn, pick a card and name a movie that has both that person and the middle one.'),
@@ -302,19 +312,20 @@ function qr() {
 // The choices are kept with the room, so that the deal can start without anyone at the host.
 function saveOptions(key) {
   const timer = { turnSeconds: turnTimer, gameMinutes: gameTimer }[key];
-  const value = timer ? timerValue(timer) : { handSize, reuse, tamil, newer }[key];
+  const value = timer ? timerValue(timer) : { handSize, reuse, tamil, newer, mode, clueRounds, secretKind }[key];
   if (timer?.preset === 'custom' && !value) return; // still being typed
   session.options({ [key]: value });
 }
 
 // What the form on this device says now.
-const shownOptions = () => ({ handSize, reuse, tamil, newer, turnSeconds: timerValue(turnTimer), gameMinutes: timerValue(gameTimer) });
+const shownOptions = () => ({ handSize, reuse, tamil, newer, mode, clueRounds, secretKind, turnSeconds: timerValue(turnTimer), gameMinutes: timerValue(gameTimer) });
 let seenOptions = null;
 
 // Shows the room's choices, after a reload or when someone else changes them. Only what changed is
 // touched, so that a custom time still being typed here is left alone. Says whether anything moved.
 function loadOptions(options) {
   if (!options) return false;
+  options = { mode: 'cards', clueRounds: 3, secretKind: 'mix', ...options }; // a room from before these existed
   const here = shownOptions();
   const moved = Object.keys(here).filter((key) => (!seenOptions || options[key] !== seenOptions[key]) && options[key] !== here[key]);
   seenOptions = options;
@@ -324,6 +335,9 @@ function loadOptions(options) {
     else if (key === 'reuse') reuse = options.reuse;
     else if (key === 'tamil') tamil = options.tamil;
     else if (key === 'newer') newer = options.newer === true;
+    else if (key === 'mode') mode = options.mode;
+    else if (key === 'clueRounds') clueRounds = options.clueRounds;
+    else if (key === 'secretKind') secretKind = options.secretKind;
     else if (key === 'turnSeconds') set(turnTimer, options.turnSeconds, TURN_SECONDS);
     else set(gameTimer, options.gameMinutes, GAME_MINUTES);
   }
@@ -339,9 +353,9 @@ function readyButton(label) {
 function readyLine() {
   const seated = view.players.filter((p) => !p.left);
   const count = seated.filter((p) => p.ready).length;
-  const text = view.dealing ? 'Everyone is ready. Dealing…'
-    : seated.length < 2 ? 'Waiting for at least 2 players…'
-      : `${count} of ${seated.length} ready. The cards are dealt when everyone is.`;
+  const text = view.dealing ? `Everyone is ready. ${mode === 'imposter' ? 'Starting' : 'Dealing'}…`
+    : seated.length < minPlayers(mode) ? `Waiting for at least ${minPlayers(mode)} players…`
+      : `${count} of ${seated.length} ready. ${mode === 'imposter' ? 'The game starts' : 'The cards are dealt'} when everyone is.`;
   const changed = view.optionsBy && !count && `${view.optionsBy} changed the settings.`;
   return h('p', { class: 'hint ready-line', role: 'status' }, [changed, text].filter(Boolean).join(' '));
 }
@@ -350,6 +364,7 @@ function readyLine() {
 function settingsLine() {
   if (canSet()) return null;
   const o = shownOptions(); // loadOptions keeps these as the host set them
+  if (o.mode === 'imposter') return h('p', { class: 'hint settings-line' }, ['Imposter game', `${o.clueRounds} ${o.clueRounds === 1 ? 'round' : 'rounds'}`, SECRETS[o.secretKind].toLowerCase(), o.turnSeconds ? `${o.turnSeconds} seconds a turn` : 'no turn limit'].join(', '));
   return h('p', { class: 'hint settings-line' }, [`${o.handSize} cards each`, o.turnSeconds ? `${o.turnSeconds} seconds a turn` : 'no turn limit',
     o.gameMinutes ? `${o.gameMinutes} minute game` : 'no game limit', o.reuse && 'movies can repeat', o.tamil && 'with Tamil stars', o.newer && 'with newer actors'].filter(Boolean).join(', '));
 }
@@ -380,10 +395,30 @@ function timerChoice(id, label, unit, options, max, timer, key) {
 // Who may change the settings: the host, and every player when the host is only a screen.
 const canSet = () => isHost() || Boolean(view.screen);
 
+const SECRETS = { mix: 'Movies and actors', movie: 'Movies only', actor: 'Actors only' };
+
+function modeChoice() {
+  return h('div', { class: 'mode', role: 'group', 'aria-label': 'Game' }, [['cards', 'Card game'], ['imposter', 'Imposter']].map(([value, label]) =>
+    h('button', { type: 'button', id: `mode-${value}`, 'aria-pressed': String(mode === value), onclick: () => { mode = value; saveOptions('mode'); render(); } }, label)));
+}
+
+function imposterFields() {
+  return [
+    h('p', { class: 'hint' }, 'Everyone but one player sees the same movie or actor. Say one word each, then vote out the imposter. 3 or more players.'),
+    h('label', {}, 'Rounds of words', h('select', { id: 'clue-rounds', onchange: (e) => { clueRounds = Number(e.target.value); saveOptions('clueRounds'); } },
+      CLUE_ROUNDS.map((n) => h('option', { value: n, selected: n === clueRounds }, String(n))))),
+    h('label', {}, 'Secret', h('select', { id: 'secret-kind', onchange: (e) => { secretKind = e.target.value; saveOptions('secretKind'); } },
+      Object.entries(SECRETS).map(([value, label]) => h('option', { value, selected: value === secretKind }, label)))),
+    timerChoice('turn-seconds', 'Time per turn', 'seconds', TURN_SECONDS, MAX_TURN_SECONDS, turnTimer, 'turnSeconds'),
+  ];
+}
+
 function settingsFields() {
+  if (mode === 'imposter') return [modeChoice(), ...imposterFields()];
   const most = maxHand(view.players.length, deckIds(tamil, newer).length);
   if (handSize > most) handSize = most;
   return [
+    modeChoice(),
     h('label', {}, 'Cards each ', h('select', { id: 'hand-size', onchange: (e) => { handSize = Number(e.target.value); saveOptions('handSize'); } },
       HAND_SIZES.map((n) => h('option', { value: n, selected: n === handSize, disabled: n > most }, String(n))))),
     timerChoice('turn-seconds', 'Time per turn', 'seconds', TURN_SECONDS, MAX_TURN_SECONDS, turnTimer, 'turnSeconds'),
@@ -426,10 +461,10 @@ function lobby() {
     canSet()
       ? h('form', { class: 'panel', onsubmit: (e) => {
         e.preventDefault();
-        session.start({ handSize, reuse, tamil, newer, turnSeconds: timerValue(turnTimer), gameMinutes: timerValue(gameTimer) });
+        session.start({ handSize, reuse, tamil, newer, mode, clueRounds, secretKind, turnSeconds: timerValue(turnTimer), gameMinutes: timerValue(gameTimer) });
       } },
         ...settingsFields(),
-        amHost && h('button', { class: 'link', id: 'start', disabled: view.players.length < 2, type: 'submit' }, 'Deal now without waiting'),
+        amHost && h('button', { class: 'link', id: 'start', disabled: view.players.length < minPlayers(mode), type: 'submit' }, mode === 'imposter' ? 'Start now without waiting' : 'Deal now without waiting'),
         amHost && h('p', { class: 'hint' }, board ? 'Keep this window open: this screen runs the game.' : 'Keep this tab open: your phone runs the game.'))
       : null,
     h('button', { class: 'link', onclick: () => leave() }, 'Leave room'));
@@ -623,14 +658,20 @@ function podium(ranked) {
   return stand.nodes;
 }
 
+const imposter = imposterScreens({ h, place: (parent, ...nodes) => place(parent, ...nodes.flat()), act, emoteBar, turnClock,
+  state: { render: () => render(), get busy() { return busy; }, get session() { return session; } } });
+const imposterTable = () => imposter.playing(view, { amHost: isHost(), leave, footer: () => h('div', { class: 'host-row' },
+  h('button', { class: 'link', id: 'sound', onclick: () => { setSound(!soundOn()); render(); } }, soundOn() ? 'Turn sound: on' : 'Turn sound: off'),
+  h('button', { class: 'link', id: 'emotes', onclick: () => { setEmotes(!emotesOn()); render(); } }, emotesOn() ? 'Reactions: on' : 'Reactions: off')) });
+
 const overScreen = h('section', { class: 'screen over' });
 
 function over() {
   const ranked = view.players.map((p, i) => ({ p, i })).sort((a, b) => (a.p.place || 99) - (b.p.place || 99));
   overScreen.classList.toggle('board', isHost() && Boolean(view.screen));
   return place(overScreen,
-    ...podium(ranked),
-    h('ol', { class: 'players', 'aria-label': 'Full ranking' }, ranked.map(({ p, i }) => h('li', { class: i === view.me ? 'me' : '', 'data-seat': i },
+    ...(view.imp ? imposter.result(view) : podium(ranked)),
+    !view.imp && h('ol', { class: 'players', 'aria-label': 'Full ranking' }, ranked.map(({ p, i }) => h('li', { class: i === view.me ? 'me' : '', 'data-seat': i },
       h('strong', {}, p.place ? ordinal(p.place) : '–'), h('span', {}, i === view.me ? `${p.name} (you)` : p.name),
       p.ready && h('small', { class: 'is-ready' }, 'Ready ✓'),
       h('small', {}, p.left ? 'left' : p.cards ? `${p.cards} ${p.cards === 1 ? 'card' : 'cards'} left` : `${p.turns} ${p.turns === 1 ? 'turn' : 'turns'}, ${p.hints} ${p.hints === 1 ? 'hint' : 'hints'}`), h('b', {}, wins(p))))),
@@ -666,12 +707,12 @@ function render() {
   if (!view) screen = session
     ? h('section', { class: 'screen' }, h('p', { class: 'hint' }, `Looking for room ${session.code}…`), h('button', { class: 'link', onclick: () => leave() }, 'Cancel'))
     : location.hash === '#cast' ? cast() : home();
-  else screen = view.phase === 'lobby' ? lobby() : view.phase === 'over' ? over() : table();
+  else screen = view.phase === 'lobby' ? lobby() : view.phase === 'over' ? over() : view.imp ? imposterTable() : table();
   place(app,
     status && h('p', { class: 'banner', role: 'status' }, STATUS[status]), screen);
   if (focused && document.activeElement?.id !== focused) document.getElementById(focused)?.focus({ preventScroll: true });
   aim();
-  animate(app, before, view);
+  animate(app, before, view?.imp ? null : view); // the imposter game has no cards to move
   seatEmotes();
 }
 

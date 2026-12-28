@@ -9,7 +9,7 @@ const squash = (s) => String(s).toLowerCase().replace(/&/g, 'and').replace(/[^a-
 const NUMBERS = { one: '1', two: '2', three: '3', ii: '2', iii: '3', number: 'no' };
 // Within a word: Evadu for Yevadu, Vuppena for Uppena, Venki for Venky.
 const say = (word) => NUMBERS[word] || word.replace(/^ye(?=.)/, 'e').replace(/^vu(?=.)/, 'u').replace(/(?<=..)y$/, 'i');
-const sound = (s) => squash(String(s).toLowerCase().replace(/[a-z]+/g, say))
+export const sound = (s) => squash(String(s).toLowerCase().replace(/[a-z]+/g, say))
   .replace(/x/g, 'ks')
   .replace(/aa/g, 'a').replace(/ee|ii/g, 'i').replace(/oo|uu/g, 'u')
   .replace(/([bdgkptj])h/g, '$1').replace(/chh/g, 'ch').replace(/sh/g, 's').replace(/w/g, 'v').replace(/z/g, 'j')
@@ -53,7 +53,7 @@ const names = new Map(MOVIES.map((movie) => [movie, [movie.title, ...movie.alias
 const others = new Map(OTHER_FILMS.map((title) => [squash(title), title]));
 
 // How many letters are wrong, missing, extra or swapped. Stops counting above max.
-function typos(a, b, max) {
+export function typos(a, b, max) {
   if (Math.abs(a.length - b.length) > max) return max + 1;
   let before = [];
   let last = Array.from({ length: b.length + 1 }, (_, j) => j);
@@ -71,7 +71,7 @@ function typos(a, b, max) {
 }
 
 // Short titles sit a letter or two from random words, so they get almost no slack. Long ones get more.
-const slack = (length) => (length < 6 ? 0 : length < 10 ? 1 : length < 14 ? 2 : length < 19 ? 3 : 4);
+export const slack = (length) => (length < 6 ? 0 : length < 10 ? 1 : length < 14 ? 2 : length < 19 ? 3 : 4);
 
 const digits = (s) => s.replace(/\D/g, '');
 

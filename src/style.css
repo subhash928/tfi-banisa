@@ -270,3 +270,48 @@ button,summary{-webkit-tap-highlight-color:transparent}
 .next-settings{width:100%;max-width:560px}
 .next-settings .panel label:not(.check){display:flex;align-items:center;justify-content:space-between}
 .next-settings .panel input[type=number]{width:150px;margin-left:8px}
+
+/* The imposter game */
+.mode{display:flex;gap:4px;width:100%;padding:4px;border-radius:14px;background:var(--maroon)}
+.mode button{flex:1;padding-inline:8px;background:none;box-shadow:none;color:var(--stock)}
+.mode button[aria-pressed=true]{background:var(--turmeric);color:var(--ink)}
+.imp{--page:560px;background:#073b3e;padding-top:14px}
+.imp-top{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:36px;font-weight:700}
+.secret{display:flex;align-items:center;justify-content:center;gap:16px;width:100%;padding:12px 14px;border-radius:14px;background:var(--stock);color:var(--ink);text-align:left}
+.secret .card{flex:none;width:84px}
+.secret>div{flex:1}
+.secret>.secret-name{flex:1}
+.secret-name{font:800 28px/1.05 var(--display);padding-top:.2em;color:var(--kumkum);overflow-wrap:anywhere}
+.secret .link{flex:none;align-self:flex-start}
+.prompt{display:grid;justify-items:center;gap:8px;width:100%}
+.prompt h2{font-size:26px;padding-top:.2em;overflow-wrap:anywhere}
+.prompt>.primary{width:100%}
+.players.clues{display:grid;gap:8px}
+.clues li{display:block;border-radius:12px;background:#052c2f;text-align:left}
+.clues li:not(:has(>.pick)),.clues .pick{padding:10px 14px 8px}
+.clues .pick{display:block;width:100%;min-height:52px;background:none;box-shadow:inset 0 0 0 2px #fff6e066;color:inherit;text-align:left;font:inherit}
+.clues .pick[aria-pressed=true]{background:var(--turmeric);color:var(--ink);box-shadow:none}
+.clues .pick[aria-pressed=true] .is-ready{color:inherit}
+.clues li.turn{box-shadow:0 0 0 3px var(--turmeric)}
+.clues li.out{opacity:.55}
+.clues .who{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.clues .said{display:flex;flex-wrap:wrap;gap:4px 6px}
+.clues .said b{padding:calc(2px + var(--mid-body)) 10px 2px;border-radius:8px;background:var(--stock);color:var(--ink);overflow-wrap:anywhere}
+.clues .said .none{background:none;color:inherit;opacity:.7;font-weight:500;padding-inline:0}
+.over .players.clues{gap:8px;width:100%}
+.over .players.clues li{display:block;padding:10px 14px 8px;border:0;background:#fff6e0a6}
+.over .players.clues li.imposter{background:var(--kumkum);color:var(--stock)}
+.over .clues li.imposter .is-ready{color:var(--turmeric)}
+.over .clues .tally{float:right;padding-top:5px}
+.over .clues .said b{background:var(--ink);color:var(--stock)}
+.imp-who{font:800 24px/1.1 var(--display)}
+@media(prefers-reduced-motion:no-preference){
+  .imp.due .prompt h2{animation:due .4s cubic-bezier(.3,1.5,.5,1)}
+  @keyframes due{from{transform:scale(.8);opacity:0}}
+}
+@media(min-width:900px){
+  .imp.board{--page:1000px;font-size:24px}
+  .imp.board .prompt h2{font-size:48px}
+  .imp.board .players.clues{grid-template-columns:1fr 1fr}
+  .imp.board .turn-clock{font-size:34px}
+}
