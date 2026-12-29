@@ -27,7 +27,8 @@ ISmart Shankar|Ala Modalaindi`.split(/[|\n]/);
 
 const active = (game) => game.players.filter((p) => !p.left);
 const byId = (game, id) => game.players.find((p) => p.id === id);
-const limit = (game, seconds, now) => (game.turnSeconds ? now + seconds * 1000 : null);
+// Said out loud, the game only deals the secret. The players set the pace themselves.
+const limit = (game, seconds, now) => (game.turnSeconds && !game.imp.spoken ? now + seconds * 1000 : null);
 
 // Every change of whose move it is gets a new number, so that a move sent twice is not taken twice.
 function stage(game, name, seconds) {
@@ -48,7 +49,7 @@ function pickSecret(game, wanted, random) {
   return { kind, secret };
 }
 
-export function startImposter(game, { clueRounds = 3, secretKind = 'mix', now = Date.now() }, random = Math.random) {
+export function startImposter(game, { clueRounds = 3, secretKind = 'mix', spoken = false, now = Date.now() }, random = Math.random) {
   if (active(game).length < MIN_IMPOSTER) return `The imposter game needs at least ${MIN_IMPOSTER} players.`;
   const count = game.players.length;
   const imposter = Math.floor(random() * count);
@@ -60,9 +61,9 @@ export function startImposter(game, { clueRounds = 3, secretKind = 'mix', now = 
   game.imp = {
     ...pickSecret(game, SECRET_KINDS.includes(secretKind) ? secretKind : 'mix', random),
     imposter: game.players[imposter].id, first, round: 1, rounds: CLUE_ROUNDS.includes(clueRounds) ? clueRounds : 3,
-    clues: [], votes: {}, candidates: null, guess: null, result: null,
+    spoken: spoken === true, clues: [], votes: {}, candidates: null, guess: null, result: null,
   };
-  stage(game, 'clue', game.turnSeconds);
+  stage(game, game.imp.spoken ? 'talk' : 'clue', game.turnSeconds);
   return null;
 }
 
@@ -70,6 +71,7 @@ export function startImposter(game, { clueRounds = 3, secretKind = 'mix', now = 
 export function waitingFor(game) {
   const { imp } = game;
   if (imp.stage === 'clue') return [game.players[game.turn]];
+  if (imp.stage === 'talk') return []; // words and votes happen in the room, not on the phones
   if (imp.stage === 'guess') return [byId(game, imp.imposter)];
   // Of two tied players, one may have left. The other then has nobody to vote for.
   const open = active(game).filter((p) => !imp.candidates || imp.candidates.includes(p.id));
@@ -94,7 +96,7 @@ function finish(game, result) {
   const crew = ['wrong', 'unanswered', 'left'].includes(result);
   imp.result = result;
   imp.crewWon = crew;
-  const winners = result === 'short' ? [] : game.players.filter((p) => !p.left && (p.id === imp.imposter) !== crew);
+  const winners = result === 'short' || imp.spoken ? [] : game.players.filter((p) => !p.left && (p.id === imp.imposter) !== crew);
   winners.forEach((p) => { p.wins = (p.wins || 0) + 1; });
   stage(game, 'over', 0);
   game.phase = 'over';
@@ -217,7 +219,7 @@ export function tickImposter(game, now) {
   return true;
 }
 
-export const canSkipImposter = (game, away) => away || (!game.turnSeconds && game.clockAt - game.imp.startedAt >= SKIP_AFTER_MS);
+export const canSkipImposter = (game, away) => game.imp.stage !== 'talk' && (away || (!game.imp.endsAt && game.clockAt - game.imp.startedAt >= SKIP_AFTER_MS));
 export function skipImposter(game, turnNo, away) {
   if (game.phase === 'playing' && turnNo === game.turnNo && canSkipImposter(game, away)) moveOn(game);
 }
@@ -246,6 +248,7 @@ export function viewImposter(game, id, online) {
   const waiting = over ? [] : waitingFor(game);
   const shown = over || imp.stage === 'guess'; // the vote is in, and it found the imposter
   return {
+    ...(imp.spoken && { turnSeconds: 0 }),
     turn: imp.stage === 'clue' && !over ? game.turn : null,
     canSkip: !over && canSkipImposter(game, waiting.every((p) => p.left || !online(p.id))),
     clock: !over && imp.endsAt ? { turn: imp.endsAt - game.clockAt, game: null } : null,
@@ -257,6 +260,7 @@ export function viewImposter(game, id, online) {
       isImposter: me >= 0 && isImposter,
       due: waiting.some((p) => p.id === id),
       clues: imp.clues.map((c) => ({ by: at(c.id), word: c.word, round: c.round })),
+      spoken: Boolean(imp.spoken), first: imp.first, last: imp.last || null,
       candidates: imp.candidates?.map(at) || null,
       voted: Object.keys(imp.votes).map(at),
       myVote: id in imp.votes ? at(imp.votes[id]) : null,

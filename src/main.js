@@ -38,6 +38,7 @@ let newer = false;
 let mode = 'cards'; // or 'imposter'
 let clueRounds = 3;
 let secretKind = 'mix';
+let spoken = false; // the words are said out loud, not typed
 
 // Text only ever goes in through textContent, so names from other players are safe.
 function h(tag, props = {}, ...children) {
@@ -258,7 +259,7 @@ function home() {
       invited && h('button', { class: 'link', onclick: () => { setUrl(''); render(); } }, 'Start my own room instead')),
     h('details', { class: 'rules' },
       h('summary', {}, 'How to play'),
-      h('p', {}, h('b', {}, 'Imposter game: '), 'choose it in the room. Everyone but one player sees the same movie or actor. In turn, everyone says one word about it. After a few rounds you all vote. Vote out the imposter and the others win, unless the imposter can then name the secret. A tie is voted on once more, and after a second tie the imposter gets away. 3 to 8 players.'),
+      h('p', {}, h('b', {}, 'Imposter game: '), 'choose it in the room. Everyone but one player sees the same movie or actor. In turn, everyone says one word about it. After a few rounds you all vote. Vote out the imposter and the others win, unless the imposter can then name the secret. A tie is voted on once more, and after a second tie the imposter gets away. 3 to 8 players. In the same room? Set "Words are" to "Said out loud": the phones then only show the secret, you talk and vote in person, and New round deals the next one.'),
       h('p', {}, h('b', {}, 'Card game:')),
       h('ul', {},
         h('li', {}, 'Everyone gets a hand of TFI cast cards. One card sits in the middle.'),
@@ -312,20 +313,20 @@ function qr() {
 // The choices are kept with the room, so that the deal can start without anyone at the host.
 function saveOptions(key) {
   const timer = { turnSeconds: turnTimer, gameMinutes: gameTimer }[key];
-  const value = timer ? timerValue(timer) : { handSize, reuse, tamil, newer, mode, clueRounds, secretKind }[key];
+  const value = timer ? timerValue(timer) : { handSize, reuse, tamil, newer, mode, clueRounds, secretKind, spoken }[key];
   if (timer?.preset === 'custom' && !value) return; // still being typed
   session.options({ [key]: value });
 }
 
 // What the form on this device says now.
-const shownOptions = () => ({ handSize, reuse, tamil, newer, mode, clueRounds, secretKind, turnSeconds: timerValue(turnTimer), gameMinutes: timerValue(gameTimer) });
+const shownOptions = () => ({ handSize, reuse, tamil, newer, mode, clueRounds, secretKind, spoken, turnSeconds: timerValue(turnTimer), gameMinutes: timerValue(gameTimer) });
 let seenOptions = null;
 
 // Shows the room's choices, after a reload or when someone else changes them. Only what changed is
 // touched, so that a custom time still being typed here is left alone. Says whether anything moved.
 function loadOptions(options) {
   if (!options) return false;
-  options = { mode: 'cards', clueRounds: 3, secretKind: 'mix', ...options }; // a room from before these existed
+  options = { mode: 'cards', clueRounds: 3, secretKind: 'mix', spoken: false, ...options }; // a room from before these existed
   const here = shownOptions();
   const moved = Object.keys(here).filter((key) => (!seenOptions || options[key] !== seenOptions[key]) && options[key] !== here[key]);
   seenOptions = options;
@@ -337,6 +338,7 @@ function loadOptions(options) {
     else if (key === 'newer') newer = options.newer === true;
     else if (key === 'mode') mode = options.mode;
     else if (key === 'clueRounds') clueRounds = options.clueRounds;
+    else if (key === 'spoken') spoken = options.spoken;
     else if (key === 'secretKind') secretKind = options.secretKind;
     else if (key === 'turnSeconds') set(turnTimer, options.turnSeconds, TURN_SECONDS);
     else set(gameTimer, options.gameMinutes, GAME_MINUTES);
@@ -364,7 +366,7 @@ function readyLine() {
 function settingsLine() {
   if (canSet()) return null;
   const o = shownOptions(); // loadOptions keeps these as the host set them
-  if (o.mode === 'imposter') return h('p', { class: 'hint settings-line' }, ['Imposter game', `${o.clueRounds} ${o.clueRounds === 1 ? 'round' : 'rounds'}`, SECRETS[o.secretKind].toLowerCase(), o.turnSeconds ? `${o.turnSeconds} seconds a turn` : 'no turn limit'].join(', '));
+  if (o.mode === 'imposter') return h('p', { class: 'hint settings-line' }, ['Imposter game', ...(o.spoken ? ['said out loud', SECRETS[o.secretKind].toLowerCase()] : [`${o.clueRounds} ${o.clueRounds === 1 ? 'round' : 'rounds'}`, SECRETS[o.secretKind].toLowerCase(), o.turnSeconds ? `${o.turnSeconds} seconds a turn` : 'no turn limit'])].join(', '));
   return h('p', { class: 'hint settings-line' }, [`${o.handSize} cards each`, o.turnSeconds ? `${o.turnSeconds} seconds a turn` : 'no turn limit',
     o.gameMinutes ? `${o.gameMinutes} minute game` : 'no game limit', o.reuse && 'movies can repeat', o.tamil && 'with Tamil stars', o.newer && 'with newer actors'].filter(Boolean).join(', '));
 }
@@ -405,11 +407,14 @@ function modeChoice() {
 function imposterFields() {
   return [
     h('p', { class: 'hint' }, 'Everyone but one player sees the same movie or actor. Say one word each, then vote out the imposter. 3 or more players.'),
-    h('label', {}, 'Rounds of words', h('select', { id: 'clue-rounds', onchange: (e) => { clueRounds = Number(e.target.value); saveOptions('clueRounds'); } },
+    h('label', {}, 'Words are', h('select', { id: 'spoken', onchange: (e) => { spoken = e.target.value === 'yes'; saveOptions('spoken'); render(); } },
+      h('option', { value: 'no', selected: !spoken }, 'Typed'), h('option', { value: 'yes', selected: spoken }, 'Said out loud'))),
+    spoken && h('p', { class: 'hint' }, 'For playing in the same room. Phones only show the secret. You talk and vote in person, then tap New round.'),
+    !spoken && h('label', {}, 'Rounds of words', h('select', { id: 'clue-rounds', onchange: (e) => { clueRounds = Number(e.target.value); saveOptions('clueRounds'); } },
       CLUE_ROUNDS.map((n) => h('option', { value: n, selected: n === clueRounds }, String(n))))),
     h('label', {}, 'Secret', h('select', { id: 'secret-kind', onchange: (e) => { secretKind = e.target.value; saveOptions('secretKind'); } },
       Object.entries(SECRETS).map(([value, label]) => h('option', { value, selected: value === secretKind }, label)))),
-    timerChoice('turn-seconds', 'Time per turn', 'seconds', TURN_SECONDS, MAX_TURN_SECONDS, turnTimer, 'turnSeconds'),
+    !spoken && timerChoice('turn-seconds', 'Time per turn', 'seconds', TURN_SECONDS, MAX_TURN_SECONDS, turnTimer, 'turnSeconds'),
   ];
 }
 
@@ -461,9 +466,9 @@ function lobby() {
     canSet()
       ? h('form', { class: 'panel', onsubmit: (e) => {
         e.preventDefault();
-        session.start({ handSize, reuse, tamil, newer, mode, clueRounds, secretKind, turnSeconds: timerValue(turnTimer), gameMinutes: timerValue(gameTimer) });
+        session.start({ handSize, reuse, tamil, newer, mode, clueRounds, secretKind, spoken, turnSeconds: timerValue(turnTimer), gameMinutes: timerValue(gameTimer) });
       } },
-        ...settingsFields(),
+        ...settingsFields().filter(Boolean),
         amHost && h('button', { class: 'link', id: 'start', disabled: view.players.length < minPlayers(mode), type: 'submit' }, mode === 'imposter' ? 'Start now without waiting' : 'Deal now without waiting'),
         amHost && h('p', { class: 'hint' }, board ? 'Keep this window open: this screen runs the game.' : 'Keep this tab open: your phone runs the game.'))
       : null,
@@ -660,7 +665,7 @@ function podium(ranked) {
 
 const imposter = imposterScreens({ h, place: (parent, ...nodes) => place(parent, ...nodes.flat()), act, emoteBar, turnClock,
   state: { render: () => render(), get busy() { return busy; }, get session() { return session; } } });
-const imposterTable = () => imposter.playing(view, { amHost: isHost(), leave, footer: () => h('div', { class: 'host-row' },
+const imposterTable = () => imposter.playing(view, { amHost: isHost(), canSet: canSet(), leave, footer: () => h('div', { class: 'host-row' },
   h('button', { class: 'link', id: 'sound', onclick: () => { setSound(!soundOn()); render(); } }, soundOn() ? 'Turn sound: on' : 'Turn sound: off'),
   h('button', { class: 'link', id: 'emotes', onclick: () => { setEmotes(!emotesOn()); render(); } }, emotesOn() ? 'Reactions: on' : 'Reactions: off')) });
 

@@ -102,6 +102,21 @@ try {
   await shot(crew[0], 'result');
   await shot(board, 'board-result');
   assert.equal(await crew[0].locator('img:not(.card-photo)').count(), 0, 'a name was treated as HTML');
+  // The same, said out loud.
+  await pages[0].selectOption('#spoken', 'yes');
+  await pages[3].waitForFunction(() => document.querySelector('#spoken')?.value === 'yes');
+  for (const page of pages) await page.click('#ready');
+  for (const page of pages) await page.waitForSelector('#new-round');
+  assert.equal(await pages[0].locator('.turn-clock, #word, #vote').count(), 0);
+  await pages[1].click('#new-round');
+  for (const page of [board, ...pages]) await page.waitForSelector('.last-round');
+  let imposters = 0;
+  for (const page of pages) if ((await page.textContent('.secret')).includes('You are the imposter')) { imposters++; await shot(page, 'aloud-imposter'); } else await shot(page, 'aloud');
+  assert.equal(imposters, 1);
+  await shot(board, 'aloud-board');
+  await pages[2].click('#to-lobby');
+  for (const page of pages) await page.waitForSelector('.lobby');
+  await shot(pages[2], 'aloud-lobby');
   // Back to cards in the same room.
   await pages[0].click('#mode-cards');
   await pages[3].waitForSelector('#mode-cards[aria-pressed=true]');

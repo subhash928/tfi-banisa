@@ -28,6 +28,7 @@ Choose "Imposter" in the room (3 to 8 players). Everyone but one player sees the
 
 - In turn, everyone says one word about it, for 1 to 4 rounds (3 unless changed). The secret's own name is not allowed.
 - Then everyone votes. A tie is voted on once more; a second tie lets the imposter get away.
+- With "Said out loud", the phones only show the secret. Words and votes happen in the room, and anyone's "New round" deals the next secret.
 - If the imposter is voted out, they get one guess at the secret, and win if it is right.
 - Rules are in `src/imposter.js`, screens in `src/imposter-screen.js`. `FAMOUS` lists the movies used.
 

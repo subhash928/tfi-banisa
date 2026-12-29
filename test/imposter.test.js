@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createGame, addPlayer, start, clue, vote, guess, tick, viewFor, removePlayer, returnPlayer, setOptions, setReady, readyTick, backToLobby, skip } from '../src/engine.js';
+import { createGame, addPlayer, start, clue, vote, guess, tick, viewFor, removePlayer, returnPlayer, setOptions, setReady, readyTick, backToLobby, skip, again } from '../src/engine.js';
 import { FAMOUS } from '../src/imposter.js';
 import { MOVIES } from '../src/movies.js';
 import { CAST } from '../src/cast.js';
@@ -163,4 +163,29 @@ test('the card game still starts after an imposter game, and secrets do not repe
   assert.equal(start(game, 5), null);
   assert.equal(viewFor(game, 'p0').imp, null);
   assert.equal(viewFor(game, 'p0').hand.length, 5);
+});
+
+test('said out loud: the phones only show the secret, and anyone deals the next round', () => {
+  const game = createGame('AAAAA');
+  ['a', 'b', 'c', 'd'].forEach((id) => addPlayer(game, id, id));
+  setOptions(game, { mode: 'imposter', spoken: true }, 'a');
+  game.players.forEach((p) => setReady(game, p.id, true));
+  readyTick(game, T);
+  readyTick(game, T + 4000);
+  assert.equal(game.imp.stage, 'talk');
+  for (let i = 1; i < 100; i++) assert.equal(tick(game, T + 4000 + i * 10000), false);
+  skip(game, game.turnNo, Math.random, true);
+  assert.equal(game.imp.stage, 'talk');
+  const view = viewFor(game, game.imp.imposter);
+  assert.deepEqual([view.clock, view.canSkip, view.imp.secret, view.imp.imposter, view.imp.last], [null, false, null, null, null]);
+  const { turnNo, imp } = game;
+  assert.equal(again(game, turnNo), null);
+  assert.notEqual(game.imp.secret, imp.secret);
+  assert.equal(viewFor(game, 'a').imp.last.imposter, imp.imposter);
+  const next = game.imp;
+  again(game, turnNo); // a second tap from someone else changes nothing
+  assert.equal(game.imp, next);
+  removePlayer(game, next.imposter);
+  assert.equal(game.imp.result, 'left');
+  assert.ok(game.players.every((p) => !p.wins));
 });

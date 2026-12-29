@@ -16,7 +16,7 @@ const validLimit = (n, max) => Number.isInteger(n) && n >= 0 && n <= max;
 
 export function createGame(code) {
   return { code, phase: 'lobby', players: [], handSize: 5, turnSeconds: 60, gameMinutes: 30, reuse: false, autoDraw: true, tamil: false, newer: false, deck: [], pile: [], turn: 0, turnNo: 0, misses: 0, usedMovies: [], log: [], winner: null, dealAt: null,
-    options: { handSize: 5, reuse: false, tamil: false, newer: false, turnSeconds: 60, gameMinutes: 30, mode: 'cards', clueRounds: 3, secretKind: 'mix' } };
+    options: { handSize: 5, reuse: false, tamil: false, newer: false, turnSeconds: 60, gameMinutes: 30, mode: 'cards', clueRounds: 3, secretKind: 'mix', spoken: false } };
 }
 
 const note = (game, text, kind = 'info') => {
@@ -127,14 +127,14 @@ export function shuffle(list, random = Math.random) {
 // A card with only a few films makes a hard opening.
 const goodOpener = (id) => CAST[id].group !== 'support' && MOVIES.filter((m) => m.cast.includes(id)).length >= 12;
 
-export function start(game, handSize = game.handSize, random = Math.random, reuse = false, tamil = false, { turnSeconds = 0, gameMinutes = 0, newer = false, mode = 'cards', clueRounds, secretKind, now = Date.now() } = {}) {
+export function start(game, handSize = game.handSize, random = Math.random, reuse = false, tamil = false, { turnSeconds = 0, gameMinutes = 0, newer = false, mode = 'cards', clueRounds, secretKind, spoken, now = Date.now() } = {}) {
   if (game.players.length < 2) return 'You need at least 2 players.';
   if (!validLimit(turnSeconds, MAX_TURN_SECONDS)) return `Choose 1–${MAX_TURN_SECONDS} seconds per turn or no limit.`;
   if (!validLimit(gameMinutes, MAX_GAME_MINUTES)) return `Choose 1–${MAX_GAME_MINUTES} minutes per game or no limit.`;
   game.tamil = tamil === true;
   game.newer = newer === true;
   game.turnSeconds = turnSeconds;
-  if (mode === 'imposter') return startImposter(game, { clueRounds, secretKind, now }, random);
+  if (mode === 'imposter') return startImposter(game, { clueRounds, secretKind, spoken, now }, random);
   game.imp = null;
   game.reuse = reuse === true;
   game.gameMinutes = gameMinutes;
@@ -493,6 +493,7 @@ const OPTION_CHECKS = {
   gameMinutes: (v) => validLimit(v, MAX_GAME_MINUTES),
   mode: (v) => v === 'cards' || v === 'imposter',
   clueRounds: (v) => CLUE_ROUNDS.includes(v),
+  spoken: (v) => typeof v === 'boolean',
   secretKind: (v) => SECRET_KINDS.includes(v),
 };
 export function setOptions(game, patch, id) {
@@ -503,6 +504,18 @@ export function setOptions(game, patch, id) {
   game.optionsBy = game.players.find((p) => p.id === id)?.name || null;
   game.players.forEach((p) => { p.ready = false; });
   game.dealAt = null;
+}
+
+// An imposter game played out loud goes on round after round: anyone deals the next secret. Everyone is told
+// what the last one was, since the talking and the vote happened in the room.
+export function again(game, turnNo, now = Date.now(), random = Math.random) {
+  if (game.phase !== 'playing' || !game.imp?.spoken || turnNo !== game.turnNo) return null; // someone else was first
+  const { imp } = game;
+  const last = { imposter: game.players.find((p) => p.id === imp.imposter).name, secret: imp.kind === 'actor' ? CAST[imp.secret].name : shownTitle({ title: imp.secret }) };
+  backToLobby(game);
+  const error = start(game, game.options.handSize, random, false, game.options.tamil, { ...game.options, now });
+  if (!error) game.imp.last = last;
+  return error;
 }
 
 export function setReady(game, id, ready) {
@@ -526,8 +539,8 @@ export function readyTick(game, now = Date.now(), random = Math.random) {
   }
   if (now < game.dealAt) return false;
   if (game.phase === 'over') backToLobby(game);
-  const { handSize, reuse, tamil, newer, turnSeconds, gameMinutes, mode, clueRounds, secretKind } = game.options || {};
-  const error = start(game, handSize, random, reuse, tamil, { turnSeconds, gameMinutes, newer, mode, clueRounds, secretKind, now });
+  const { handSize, reuse, tamil, newer, turnSeconds, gameMinutes, mode, clueRounds, secretKind, spoken } = game.options || {};
+  const error = start(game, handSize, random, reuse, tamil, { turnSeconds, gameMinutes, newer, mode, clueRounds, secretKind, spoken, now });
   if (error) {
     game.dealAt = null;
     game.players.forEach((p) => { p.ready = false; });

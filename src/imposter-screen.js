@@ -70,6 +70,14 @@ export function imposterScreens({ h, place, act, emoteBar, turnClock, state }) {
         ? [title('Your turn: say one word', true), entryForm(view, 'clue', imp.isImposter ? 'A word that blends in' : `One word about the ${imp.kind}`, 'Say it', 20)]
         : [title(`${view.players[view.turn].name}'s turn`)];
     }
+    if (imp.stage === 'talk') {
+      const starter = name(view, imp.first);
+      return [title(`${starter} ${starter === 'You' ? 'start' : 'starts'}`, starter === 'You'),
+        h('p', {}, `Go around and say one word each about the ${imp.kind}, out loud. Vote in person when you are ready, then start a new round.`),
+        h('button', { type: 'button', class: 'primary', id: 'new-round', disabled: state.busy,
+          onclick: () => { if (confirm('Start a new round for everyone?')) act(() => state.session.say('again', view.turnNo)); } }, state.busy ? 'Starting…' : 'New round'),
+        imp.last && h('p', { class: 'last-round' }, `Last round: ${imp.last.imposter} was the imposter, and the secret was ${imp.last.secret}.`)];
+    }
     if (imp.stage === 'guess') {
       return imp.due
         ? [title(`You were caught! Guess the ${imp.kind} to win`, true), entryForm(view, 'guess', `Which ${imp.kind} is it?`, 'Guess', 60)]
@@ -85,14 +93,14 @@ export function imposterScreens({ h, place, act, emoteBar, turnClock, state }) {
       sent ? `You voted for ${view.players[target].name}` : target === null ? 'Tap a name first' : `Vote for ${view.players[target].name}`)];
   }
 
-  function playing(view, { amHost, leave, footer }) {
+  function playing(view, { amHost, canSet, leave, footer }) {
     const { imp } = view;
     if (pickedIn !== view.turnNo) { picked = null; pickedIn = view.turnNo; }
     const board = amHost && view.screen;
     const away = view.players.filter((p) => !p.online && !p.left && !p.host);
     screen.className = `screen imp${board ? ' board' : ''}${imp.due ? ' due' : ''}`;
     return place(screen,
-      h('div', { class: 'imp-top' }, h('p', {}, imp.stage === 'clue' ? `Round ${imp.round} of ${imp.rounds}` : imp.stage === 'vote' ? 'Vote' : 'Last guess'), view.turnSeconds > 0 && turnClock),
+      h('div', { class: 'imp-top' }, h('p', {}, imp.stage === 'clue' ? `Round ${imp.round} of ${imp.rounds}` : imp.stage === 'talk' ? 'Say it out loud' : imp.stage === 'vote' ? 'Vote' : 'Last guess'), view.turnSeconds > 0 && turnClock),
       view.me >= 0 && secretBox(view),
       h('div', { class: 'prompt' }, prompt(view)),
       rows(view),
@@ -100,6 +108,7 @@ export function imposterScreens({ h, place, act, emoteBar, turnClock, state }) {
       amHost && (view.canSkip || away.length > 0) && h('div', { class: 'host-row' },
         view.canSkip && h('button', { class: 'link', id: 'skip', onclick: () => state.session.skip(view.turnNo) }, imp.stage === 'vote' ? 'Count the votes now' : 'Skip this turn'),
         away.map((p) => h('button', { class: 'link', onclick: () => { if (confirm(`Remove ${p.name} from this game?`)) state.session.remove(p.name); } }, `Remove ${p.name}`))),
+      imp.spoken && canSet && h('button', { class: 'link', id: 'to-lobby', onclick: () => { if (confirm('Stop this round and take everyone back to the lobby?')) act(() => state.session.say('lobby', view.turnNo)); } }, 'Change settings or game'),
       footer(),
       h('button', { class: 'link', id: 'leave', onclick: () => { if (confirm(amHost ? 'Leaving ends the game for everyone. Leave?' : 'Leave the game?')) leave(); } }, 'Leave game'));
   }
@@ -120,7 +129,7 @@ export function imposterScreens({ h, place, act, emoteBar, turnClock, state }) {
     }[imp.result];
     const votes = new Map(imp.votes);
     return [
-      h('h2', { class: 'winner' }, imp.result === 'short' ? 'Game over' : imp.crewWon ? 'Imposter caught!' : 'The imposter wins!'),
+      h('h2', { class: 'winner' }, imp.result === 'short' || imp.spoken ? 'Round over' : imp.crewWon ? 'Imposter caught!' : 'The imposter wins!'),
       h('p', { class: 'imp-who' }, mine ? 'You were the imposter' : `${who} was the imposter`),
       h('p', {}, why),
       secretBox(view),

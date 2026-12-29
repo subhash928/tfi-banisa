@@ -304,6 +304,7 @@ button,summary{-webkit-tap-highlight-color:transparent}
 .over .clues li.imposter .is-ready{color:var(--turmeric)}
 .over .clues .tally{float:right;padding-top:5px}
 .over .clues .said b{background:var(--ink);color:var(--stock)}
+.last-round{opacity:.85}
 .imp-who{font:800 24px/1.1 var(--display)}
 @media(prefers-reduced-motion:no-preference){
   .imp.due .prompt h2{animation:due .4s cubic-bezier(.3,1.5,.5,1)}
