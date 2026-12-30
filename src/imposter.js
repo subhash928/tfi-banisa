@@ -74,9 +74,7 @@ export function startImposter(game, { clueRounds = 3, secretKind = 'mix', spoken
   if (active(game).length < MIN_IMPOSTER) return `The imposter game needs at least ${MIN_IMPOSTER} players.`;
   const count = game.players.length;
   const imposter = Math.floor(random() * count);
-  let first = Math.floor(random() * count);
-  // Going first with nothing to go on gives an imposter away, so it is made rarer, not impossible.
-  if (first === imposter) first = Math.floor(random() * count);
+  const first = Math.floor(random() * count); // the imposter as often as anyone else: the hint gives them something to say
   game.players.forEach((p) => { Object.assign(p, { hand: [], hint: null, hints: 0, turns: 0, place: null, notice: null, ready: false }); });
   Object.assign(game, { phase: 'playing', dealAt: null, deck: [], pile: [], usedMovies: [], log: [], winner: null, optionsBy: null, turn: first, clockAt: now, turnNo: (game.turnNo || 0) + 1 });
   game.imp = {

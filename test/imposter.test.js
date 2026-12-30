@@ -207,3 +207,11 @@ test('hints never name the secret and always fit several', () => {
     assert.ok(MOVIES.some((m) => m.cast.includes(id) && m.cast.includes(star.id)), hint);
   }
 });
+
+test('the imposter starts as often as anyone else, typed or said out loud', () => {
+  for (const spoken of [false, true]) {
+    let firsts = 0;
+    for (let i = 0; i < 4000; i++) { const game = setup(4, { spoken }); firsts += Number(game.players[game.imp.first].id === game.imp.imposter); }
+    assert.ok(firsts > 850 && firsts < 1150, `${firsts} of 4000`);
+  }
+});
