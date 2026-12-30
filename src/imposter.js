@@ -53,22 +53,28 @@ function pickSecret(game, wanted, random) {
   return { kind, secret };
 }
 
-// Without a hint the first word gives an imposter away. For an actor it is a co-star, chosen so that many
-// others in the deck fit as well.
+// Without a hint the first word gives an imposter away. For an actor it is a leading co-star and the year of a
+// film they made together, chosen where possible so that someone else in the deck fits as well.
 const GROUPS = { hero: 'A hero', heroine: 'A heroine', support: 'A supporting actor' };
-const MANY = 8;
 export function hintFor({ kind, secret }, deck, random = Math.random) {
   // The one place a player sees a film's year: Subhash asked for it, for the imposter only.
   if (kind === 'movie') return `${MOVIE_HINTS[secret]} It came out in ${MOVIES.find((m) => m.title === secret).year}.`;
   const { group } = CAST[secret];
-  const fits = new Map(); // co-star → everyone of this group in the deck who acted with them
-  for (const { cast } of MOVIES) {
+  const fits = new Map(); // co-star and year → everyone of this group in the deck who fits
+  for (const { cast, year } of MOVIES) {
     const same = cast.filter((id) => CAST[id].group === group && deck.includes(id));
-    if (same.length) for (const star of cast) for (const id of same) if (id !== star) fits.set(star, (fits.get(star) || new Set()).add(id));
+    for (const star of cast) {
+      if (CAST[star].group === 'support' || !deck.includes(star)) continue;
+      const key = `${star} ${year}`;
+      for (const id of same) if (id !== star) fits.set(key, (fits.get(key) || new Set()).add(id));
+    }
   }
-  const stars = deck.filter((star) => fits.get(star)?.has(secret) && fits.get(star).size >= MANY);
-  const star = stars[Math.floor(random() * stars.length)];
-  return `${GROUPS[group]}${star ? ` who has acted with ${CAST[star].name}` : ''}.`;
+  const own = [...fits].filter(([, ids]) => ids.has(secret));
+  const shared = own.filter(([, ids]) => ids.size > 1);
+  const pool = shared.length ? shared : own;
+  if (!pool.length) return `${GROUPS[group]}.`;
+  const [star, year] = pool[Math.floor(random() * pool.length)][0].split(' ');
+  return `${GROUPS[group]} who was in a ${year} movie with ${CAST[star].name}.`;
 }
 
 export function startImposter(game, { clueRounds = 3, secretKind = 'mix', spoken = false, now = Date.now() }, random = Math.random) {

@@ -203,9 +203,10 @@ test('hints never name the secret and always fit several', () => {
   for (const deck of [deckIds(false, false), deckIds(true, true)]) for (const id of deck) {
     const hint = hintFor({ kind: 'actor', secret: id }, deck);
     assert.ok(!hint.includes(CAST[id].name), hint);
-    const star = Object.values(CAST).find((p) => hint.endsWith(`acted with ${p.name}.`));
+    const [, year, name] = hint.match(/ in a (\d{4}) movie with (.+)\.$/) || [];
+    const star = Object.values(CAST).find((p) => p.name === name);
     assert.ok(star, `${id}: ${hint}`);
-    assert.ok(MOVIES.some((m) => m.cast.includes(id) && m.cast.includes(star.id)), hint);
+    assert.ok(MOVIES.some((m) => m.year === Number(year) && m.cast.includes(id) && m.cast.includes(star.id)), hint);
   }
 });
 
