@@ -66,7 +66,8 @@ export function hintFor({ kind, secret }, deck, random = Math.random) {
       for (const id of same) if (id !== star) fits.set(star, (fits.get(star) || new Set()).add(id));
     }
   }
-  const own = [...fits].filter(([, ids]) => ids.has(secret));
+  // Never a co-star whose name holds the secret's, as "Allari Naresh" holds "Naresh".
+  const own = [...fits].filter(([star, ids]) => ids.has(secret) && !CAST[star].name.includes(CAST[secret].name));
   const shared = own.filter(([, ids]) => ids.size > 1);
   const pool = shared.length ? shared : own;
   if (!pool.length) return `${GROUPS[group]}.`;
