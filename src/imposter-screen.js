@@ -25,7 +25,7 @@ export function imposterScreens({ h, place, act, emoteBar, turnClock, state }) {
     if (hidden && !over) inside = [h('p', { class: 'secret-name' }, 'Hidden')];
     else if (imp.secret?.actor) inside = [createCard(CAST[imp.secret.actor]), h('div', {}, h('p', {}, over ? 'The secret actor was' : 'The secret actor is'), h('p', { class: 'secret-name' }, secretName(imp.secret)))];
     else if (imp.secret) inside = [h('div', {}, h('p', {}, over ? 'The secret movie was' : 'The secret movie is'), h('p', { class: 'secret-name' }, imp.secret.title), h('p', {}, `with ${imp.secret.cast.join(', ')}`))];
-    else inside = [h('div', {}, h('p', { class: 'secret-name' }, 'You are the imposter'), h('p', {}, `The others all see the same ${imp.kind}. Listen, blend in, and do not get caught.`))];
+    else inside = [h('div', {}, h('p', { class: 'secret-name' }, 'You are the imposter'), h('p', {}, `The others all see the same ${imp.kind}. Listen, blend in, and do not get caught.`), imp.hint && h('p', { class: 'secret-hint' }, `Hint: ${imp.hint}`))];
     secretNode = h('div', { class: 'secret' }, ...inside,
       !over && h('button', { type: 'button', class: 'link', id: 'hide', onclick: () => { hidden = !hidden; state.render(); } }, hidden ? 'Show' : 'Hide'));
     return secretNode;

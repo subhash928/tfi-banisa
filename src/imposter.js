@@ -12,18 +12,22 @@ const GRACE_MS = 1500; // for a move that is still on its way
 const FROZEN_MS = 12000; // the host was asleep: the clock stands still for as long as that took
 const SKIP_AFTER_MS = 30000;
 
-// Films nearly every fan has seen or can say something about.
-export const FAMOUS = `RRR|Baahubali: The Beginning|Baahubali 2: The Conclusion|Pushpa: The Rise|Pushpa 2: The Rule|Sita Ramam
-Salaar: Part 1 – Ceasefire|Kalki 2898 AD|1: Nenokkadine|Rangasthalam|Eega|Jersey|Hanu-Man|Magadheera|Hi Nanna|Saaho
-Ala Vaikunthapurramuloo|Guntur Kaaram|Devara: Part 1|Bharat Ane Nenu|Akhanda|Geetha Govindam|Shyam Singha Roy|Pokiri|Mahanati
-Athadu|Dookudu|Race Gurram|Srimanthudu|Manam|Vakeel Saab|Dasara|Businessman|They Call Him OG|Nannaku Prematho
-Sarkaru Vaari Paata|Okkadu|Maharshi|Khaleja|Aravinda Sametha Veera Raghava|Bheemla Nayak|Attarintiki Daredi|Sarileru Neekevvaru
-Yevadu|Vedam|Arya|Sarrainodu|Dhruva|Jathi Ratnalu|Temper|Arya 2|Seethamma Vakitlo Sirimalle Chettu|S/O Satyamurthy
-Waltair Veerayya|DJ: Duvvada Jagannadham|Gabbar Singh|Krack|Julayi|Mirchi|Jai Lava Kusa|Oopiri|Jalsa|Chatrapathi|Fidaa
-Nuvvu Naaku Nachav|Kick|Kushi (2001)|Majili|Leader|Bheeshma|Vikramarkudu|Yamadonga|Baadshah|Brindavanam|Mr. Perfect
-Bhale Bhale Magadivoy|Manmadhudu|Murari|Love Story|Ninnu Kori|Orange|Khaidi No. 150|Malliswari|Sankranthiki Vasthunam|Tholi Prema
-Simhadri|Rudhramadevi|Gamyam|Maryada Ramanna|F2: Fun and Frustration|Ye Maaya Chesave|Oh! Baby|Adhurs|100% Love|Indra|Tagore
-ISmart Shankar|Ala Modalaindi`.split(/[|\n]/);
+// Films nearly every fan has seen or can say something about, by what the imposter is told about them.
+// Every hint has to fit many films, and may not share a word with their titles.
+const FAMOUS_BY_HINT = {
+  'It is an epic or a fantasy.': 'RRR|Baahubali: The Beginning|Baahubali 2: The Conclusion|Kalki 2898 AD|Eega|Hanu-Man|Magadheera|Yamadonga|Rudhramadevi',
+  'It is a romance.': 'Sita Ramam|Hi Nanna|Geetha Govindam|Arya|Arya 2|Fidaa|Kushi (2001)|Majili|Ninnu Kori|Orange|Malliswari|Tholi Prema|Ye Maaya Chesave|100% Love|Ala Modalaindi|Manmadhudu|Mr. Perfect',
+  'It is an emotional drama.': 'Jersey|Mahanati|Vedam|Gamyam|Oopiri|Love Story|Shyam Singha Roy',
+  'It is known for its comedy.': 'Jathi Ratnalu|Bheeshma|F2: Fun and Frustration|Bhale Bhale Magadivoy|Maryada Ramanna|Adhurs|Dookudu|Oh! Baby|Race Gurram|Sankranthiki Vasthunam|Baadshah',
+  'It is a family entertainer.': 'Ala Vaikunthapurramuloo|Attarintiki Daredi|Seethamma Vakitlo Sirimalle Chettu|S/O Satyamurthy|Manam|Brindavanam|Nuvvu Naaku Nachav|Murari',
+  'The hero stands up for ordinary people.': 'Srimanthudu|Bharat Ane Nenu|Maharshi|Leader|Tagore|Khaleja|Rangasthalam|Khaidi No. 150|Vakeel Saab',
+  'It is about gangsters or crime.': 'Pushpa: The Rise|Pushpa 2: The Rule|Salaar: Part 1 – Ceasefire|Pokiri|Businessman|They Call Him OG|Athadu|Saaho',
+  'The hero is a police officer.': 'Temper|Gabbar Singh|Krack|Vikramarkudu|Dhruva|Bheemla Nayak',
+  'It is about revenge or a feud.': 'Mirchi|Aravinda Sametha Veera Raghava|Simhadri|Indra|Okkadu|Chatrapathi|Devara: Part 1|1: Nenokkadine|Nannaku Prematho|Dasara|Yevadu|Jai Lava Kusa',
+  'It is a mass action film.': 'Akhanda|Sarrainodu|Sarileru Neekevvaru|Waltair Veerayya|DJ: Duvvada Jagannadham|ISmart Shankar|Guntur Kaaram|Sarkaru Vaari Paata|Julayi|Kick|Jalsa',
+};
+export const MOVIE_HINTS = Object.fromEntries(Object.entries(FAMOUS_BY_HINT).flatMap(([hint, titles]) => titles.split('|').map((title) => [title, hint])));
+export const FAMOUS = Object.keys(MOVIE_HINTS);
 
 const active = (game) => game.players.filter((p) => !p.left);
 const byId = (game, id) => game.players.find((p) => p.id === id);
@@ -49,6 +53,23 @@ function pickSecret(game, wanted, random) {
   return { kind, secret };
 }
 
+// Without a hint the first word gives an imposter away. For an actor it is a co-star, chosen so that many
+// others in the deck fit as well.
+const GROUPS = { hero: 'A hero', heroine: 'A heroine', support: 'A supporting actor' };
+const MANY = 8;
+export function hintFor({ kind, secret }, deck, random = Math.random) {
+  if (kind === 'movie') return MOVIE_HINTS[secret];
+  const { group } = CAST[secret];
+  const fits = new Map(); // co-star → everyone of this group in the deck who acted with them
+  for (const { cast } of MOVIES) {
+    const same = cast.filter((id) => CAST[id].group === group && deck.includes(id));
+    if (same.length) for (const star of cast) for (const id of same) if (id !== star) fits.set(star, (fits.get(star) || new Set()).add(id));
+  }
+  const stars = deck.filter((star) => fits.get(star)?.has(secret) && fits.get(star).size >= MANY);
+  const star = stars[Math.floor(random() * stars.length)];
+  return `${GROUPS[group]}${star ? ` who has acted with ${CAST[star].name}` : ''}.`;
+}
+
 export function startImposter(game, { clueRounds = 3, secretKind = 'mix', spoken = false, now = Date.now() }, random = Math.random) {
   if (active(game).length < MIN_IMPOSTER) return `The imposter game needs at least ${MIN_IMPOSTER} players.`;
   const count = game.players.length;
@@ -63,6 +84,7 @@ export function startImposter(game, { clueRounds = 3, secretKind = 'mix', spoken
     imposter: game.players[imposter].id, first, round: 1, rounds: CLUE_ROUNDS.includes(clueRounds) ? clueRounds : 3,
     spoken: spoken === true, clues: [], votes: {}, candidates: null, guess: null, result: null,
   };
+  game.imp.hint = hintFor(game.imp, deckIds(game.tamil, game.newer), random);
   stage(game, game.imp.spoken ? 'talk' : 'clue', game.turnSeconds);
   return null;
 }
@@ -258,6 +280,7 @@ export function viewImposter(game, id, online) {
         ? (movie ? { title: shownTitle(movie), cast: movie.cast.slice(0, 3).map((c) => CAST[c].name) } : { actor: imp.secret })
         : null,
       isImposter: me >= 0 && isImposter,
+      hint: isImposter && !over ? imp.hint || null : null,
       due: waiting.some((p) => p.id === id),
       clues: imp.clues.map((c) => ({ by: at(c.id), word: c.word, round: c.round })),
       spoken: Boolean(imp.spoken), first: imp.first, last: imp.last || null,

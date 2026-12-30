@@ -26,6 +26,7 @@ Play: https://subhash928.github.io/tfi-banisa/
 
 Choose "Imposter" in the room (3 to 8 players). Everyone but one player sees the same movie or actor.
 
+- The imposter gets a vague hint: the kind of movie, or someone the actor has worked with. Nobody else sees it.
 - In turn, everyone says one word about it, for 1 to 4 rounds (3 unless changed). The secret's own name is not allowed.
 - Then everyone votes. A tie is voted on once more; a second tie lets the imposter get away.
 - With "Said out loud", the phones only show the secret. Words and votes happen in the room, and anyone's "New round" deals the next secret.

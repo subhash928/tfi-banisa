@@ -69,6 +69,8 @@ try {
   assert.match(await spy.textContent('.turn-clock'), /^(1:00|0:5)/);
   const crew = pages.filter((p) => p !== spy);
   assert.equal(await board.locator('.secret').count(), 0);
+  assert.match(await spy.textContent('.secret'), /Hint: (It is|The hero|A )/);
+  assert.ok(!(await crew[0].textContent('.imp')).includes('Hint:'));
   await shot(spy, 'imposter');
   await shot(crew[0], 'secret');
   for (let i = 0; i < 8; i++) {

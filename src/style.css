@@ -282,6 +282,7 @@ button,summary{-webkit-tap-highlight-color:transparent}
 .secret>div{flex:1}
 .secret>.secret-name{flex:1}
 .secret-name{font:800 28px/1.05 var(--display);padding-top:.2em;color:var(--kumkum);overflow-wrap:anywhere}
+.secret-hint{margin-top:6px;font-weight:700}
 .secret .link{flex:none;align-self:flex-start}
 .prompt{display:grid;justify-items:center;gap:8px;width:100%}
 .prompt h2{font-size:26px;padding-top:.2em;overflow-wrap:anywhere}

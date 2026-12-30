@@ -1,8 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createGame, addPlayer, start, clue, vote, guess, tick, viewFor, removePlayer, returnPlayer, setOptions, setReady, readyTick, backToLobby, skip, again } from '../src/engine.js';
-import { FAMOUS } from '../src/imposter.js';
+import { FAMOUS, MOVIE_HINTS, hintFor } from '../src/imposter.js';
 import { MOVIES } from '../src/movies.js';
+import { deckIds } from '../src/limits.js';
 import { CAST } from '../src/cast.js';
 
 const T = 1e6;
@@ -47,6 +48,7 @@ test('no screen learns who the imposter is, and the imposter never gets the secr
         const spy = id === game.imp.imposter;
         assert.equal(Boolean(view.imp.secret), !spy && id !== 'screen');
         assert.equal(view.imp.isImposter, spy);
+        assert.equal(Boolean(view.imp.hint), spy);
         assert.equal(view.imp.imposter, null);
         assert.equal(view.imp.votes, null);
         if (!view.imp.secret) assert.ok(!JSON.stringify(view).includes(`"${name}"`));
@@ -188,4 +190,20 @@ test('said out loud: the phones only show the secret, and anyone deals the next 
   removePlayer(game, next.imposter);
   assert.equal(game.imp.result, 'left');
   assert.ok(game.players.every((p) => !p.wins));
+});
+
+test('hints never name the secret and always fit several', () => {
+  const words = (text) => text.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 3);
+  for (const title of FAMOUS) {
+    const hint = MOVIE_HINTS[title];
+    assert.ok(!words(title).some((w) => words(hint).includes(w)), title);
+    assert.ok(FAMOUS.filter((t) => MOVIE_HINTS[t] === hint).length >= 6, hint);
+  }
+  for (const deck of [deckIds(false, false), deckIds(true, true)]) for (const id of deck) {
+    const hint = hintFor({ kind: 'actor', secret: id }, deck);
+    assert.ok(!hint.includes(CAST[id].name), hint);
+    const star = Object.values(CAST).find((p) => hint.endsWith(`acted with ${p.name}.`));
+    assert.ok(star, `${id}: ${hint}`);
+    assert.ok(MOVIES.some((m) => m.cast.includes(id) && m.cast.includes(star.id)), hint);
+  }
 });

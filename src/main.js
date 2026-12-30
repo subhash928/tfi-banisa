@@ -259,7 +259,7 @@ function home() {
       invited && h('button', { class: 'link', onclick: () => { setUrl(''); render(); } }, 'Start my own room instead')),
     h('details', { class: 'rules' },
       h('summary', {}, 'How to play'),
-      h('p', {}, h('b', {}, 'Imposter game: '), 'choose it in the room. Everyone but one player sees the same movie or actor. In turn, everyone says one word about it. After a few rounds you all vote. Vote out the imposter and the others win, unless the imposter can then name the secret. A tie is voted on once more, and after a second tie the imposter gets away. 3 to 8 players. In the same room? Set "Words are" to "Said out loud": the phones then only show the secret, you talk and vote in person, and New round deals the next one.'),
+      h('p', {}, h('b', {}, 'Imposter game: '), 'choose it in the room. Everyone but one player sees the same movie or actor. The imposter only gets a small hint. In turn, everyone says one word about it. After a few rounds you all vote. Vote out the imposter and the others win, unless the imposter can then name the secret. A tie is voted on once more, and after a second tie the imposter gets away. 3 to 8 players. In the same room? Set "Words are" to "Said out loud": the phones then only show the secret, you talk and vote in person, and New round deals the next one.'),
       h('p', {}, h('b', {}, 'Card game:')),
       h('ul', {},
         h('li', {}, 'Everyone gets a hand of TFI cast cards. One card sits in the middle.'),
