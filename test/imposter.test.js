@@ -197,6 +197,7 @@ test('hints never name the secret and always fit several', () => {
   for (const title of FAMOUS) {
     const hint = MOVIE_HINTS[title];
     assert.ok(!words(title).some((w) => words(hint).includes(w)), title);
+    assert.equal(hintFor({ kind: 'movie', secret: title }), `${hint} It came out in ${MOVIES.find((m) => m.title === title).year}.`);
     assert.ok(FAMOUS.filter((t) => MOVIE_HINTS[t] === hint).length >= 6, hint);
   }
   for (const deck of [deckIds(false, false), deckIds(true, true)]) for (const id of deck) {

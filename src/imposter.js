@@ -58,7 +58,8 @@ function pickSecret(game, wanted, random) {
 const GROUPS = { hero: 'A hero', heroine: 'A heroine', support: 'A supporting actor' };
 const MANY = 8;
 export function hintFor({ kind, secret }, deck, random = Math.random) {
-  if (kind === 'movie') return MOVIE_HINTS[secret];
+  // The one place a player sees a film's year: Subhash asked for it, for the imposter only.
+  if (kind === 'movie') return `${MOVIE_HINTS[secret]} It came out in ${MOVIES.find((m) => m.title === secret).year}.`;
   const { group } = CAST[secret];
   const fits = new Map(); // co-star → everyone of this group in the deck who acted with them
   for (const { cast } of MOVIES) {
