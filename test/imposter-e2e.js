@@ -124,6 +124,11 @@ try {
   await pages[3].waitForSelector('#mode-cards[aria-pressed=true]');
   for (const page of pages) await page.click('#ready');
   for (const page of pages) await page.waitForSelector('.hand .card');
+  // A card game can be stopped too, to change the settings or the game.
+  await pages[1].click('#to-settings');
+  for (const page of pages) await page.waitForSelector('.lobby');
+  for (const page of pages) await page.click('#ready');
+  for (const page of pages) await page.waitForSelector('.hand .card');
   for (const page of pages) assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   assert.deepEqual(errors, []);
   console.log('ok');

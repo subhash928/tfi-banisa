@@ -203,8 +203,8 @@ export async function hostRoom({ name, saved, screen = false, onView, onEmote, o
     else if (message.type === 'pass') error = engine.pass(game, from, message.turnNo);
     else if (message.type === 'hint') error = engine.hint(game, from, message.turnNo);
     else if (message.type === 'again') error = engine.again(game, message.turnNo);
-    // The rounds go on by themselves, so whoever may change the settings can also stop to do it.
-    else if (message.type === 'lobby') { if (game.imp?.spoken && (from === id || game.screen)) engine.backToLobby(game); }
+    // Whoever may change the settings can also end the game to do it.
+    else if (message.type === 'lobby') { if (game.phase === 'playing' && (from === id || game.screen)) engine.backToLobby(game); }
     else if (['clue', 'vote', 'guess'].includes(message.type)) { if (game.imp) error = engine[message.type](game, from, message.turnNo, message.value); }
     else if (message.type === 'ready') { engine.setReady(game, from, message.on); engine.readyTick(game); }
     // With a screen as host nobody sits at it, so any player sets up the game.

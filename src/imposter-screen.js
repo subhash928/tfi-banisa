@@ -108,7 +108,7 @@ export function imposterScreens({ h, place, act, emoteBar, turnClock, state }) {
       amHost && (view.canSkip || away.length > 0) && h('div', { class: 'host-row' },
         view.canSkip && h('button', { class: 'link', id: 'skip', onclick: () => state.session.skip(view.turnNo) }, imp.stage === 'vote' ? 'Count the votes now' : 'Skip this turn'),
         away.map((p) => h('button', { class: 'link', onclick: () => { if (confirm(`Remove ${p.name} from this game?`)) state.session.remove(p.name); } }, `Remove ${p.name}`))),
-      imp.spoken && canSet && h('button', { class: 'link', id: 'to-lobby', onclick: () => { if (confirm('Stop this round and take everyone back to the lobby?')) act(() => state.session.say('lobby', view.turnNo)); } }, 'Change settings or game'),
+      canSet && h('button', { class: 'link', id: 'to-lobby', onclick: () => { if (confirm(imp.spoken ? 'Stop this round and take everyone back to the lobby?' : 'End this game for everyone and go back to the lobby?')) act(() => state.session.say('lobby', view.turnNo)); } }, 'Change settings or game'),
       footer(),
       h('button', { class: 'link', id: 'leave', onclick: () => { if (confirm(amHost ? 'Leaving ends the game for everyone. Leave?' : 'Leave the game?')) leave(); } }, 'Leave game'));
   }

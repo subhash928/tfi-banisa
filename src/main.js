@@ -633,6 +633,7 @@ function table() {
     view.used.length > 0 && usedBox,
     h('button', { class: 'link', id: 'sound', onclick: () => { setSound(!soundOn()); render(); } }, soundOn() ? 'Turn sound: on' : 'Turn sound: off'),
     h('button', { class: 'link', id: 'emotes', onclick: () => { setEmotes(!emotesOn()); render(); } }, emotesOn() ? 'Reactions: on' : 'Reactions: off'),
+    canSet() && h('button', { class: 'link', id: 'to-settings', onclick: () => { if (confirm('End this game for everyone and go back to the lobby?')) { const { turnNo } = view; act(() => session.say('lobby', turnNo)); } } }, 'Change settings or game'),
     h('button', { class: 'link', id: 'leave', onclick: () => { if (confirm(amHost ? 'Leaving ends the game for everyone. Leave?' : 'Leave the game? You can come back with the same link, but each turn you miss adds a card.')) leave(); } }, 'Leave game'));
 }
 
