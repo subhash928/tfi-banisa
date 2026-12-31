@@ -47,6 +47,24 @@ export const EMOTE_TABS = { Filmy: Object.keys(FILMY), Dank: Object.keys(DANK), 
 export const EMOTES = { ...FILMY, ...DANK, ...DANKER };
 export const isEmote = (id) => typeof id === 'string' && Object.hasOwn(EMOTES, id);
 
+// A GIF from GIPHY travels as its address. Only GIPHY's own servers are allowed, so that nobody can make
+// the other players' phones load something else. Returns a clean copy, or null.
+const fromGiphy = (url) => {
+  if (typeof url !== 'string' || url.length > 700) return false;
+  try {
+    const { protocol, hostname, username, port } = new URL(url);
+    return protocol === 'https:' && hostname.endsWith('.giphy.com') && !username && !port;
+  } catch { return false; }
+};
+export const GIF_WORDS_MAX = 50;
+export function cleanGif(gif) {
+  if (!gif || !fromGiphy(gif.src)) return null;
+  const size = (n) => (Number.isFinite(n) && n > 0 && n < 2000 ? n : 200);
+  return { src: gif.src, still: fromGiphy(gif.still) ? gif.still : '', w: size(gif.w), h: size(gif.h), text: String(gif.text ?? '').trim().slice(0, GIF_WORDS_MAX) };
+}
+// What may be passed on: one of our drawings, or 'gif' with a proper GIF.
+export const canShow = (id, gif) => isEmote(id) || (id === 'gif' && cleanGif(gif) !== null);
+
 export const EMOTE_GAP_MS = 2000; // how long a player waits between two emotes
 
 // The host's check. Messages can bunch up on the way, so it is a little less strict than the buttons.

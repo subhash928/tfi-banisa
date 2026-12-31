@@ -137,13 +137,13 @@ const onView = afterTap(({ clock, options, ...next }) => {
   render();
   if (turned) window.scrollTo(0, 0);
 });
-function onEmote(from, emote) {
+function onEmote(from, emote, gif) {
   const player = view?.players[from];
-  if (player && view.phase !== 'lobby') showEmote(from, emote, from === view.me ? 'You' : player.name);
+  if (player && view.phase !== 'lobby') showEmote(from, emote, from === view.me ? 'You' : player.name, gif);
 }
-onSend((emote) => {
-  if (!view || !session?.emote(emote)) return false;
-  if (!isHost()) onEmote(view.me, emote); // the host's own comes back by itself
+onSend((emote, gif) => {
+  if (!view || !session?.emote(emote, gif)) return false;
+  if (!isHost()) onEmote(view.me, emote, gif); // the host's own comes back by itself
   return true;
 });
 const onError = afterTap((message) => { busy = false; toast(message); render(); });

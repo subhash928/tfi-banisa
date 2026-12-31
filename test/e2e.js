@@ -9,7 +9,7 @@ import { chromium, webkit } from 'playwright-core';
 import { MOVIES } from '../src/movies.js';
 import { CAST_IDS } from '../src/cast.js';
 
-execSync('npx vite build --outDir dist-e2e', { stdio: 'ignore', env: { ...process.env, VITE_BROKERS: 'ws://127.0.0.1:8883' } });
+execSync('npx vite build --outDir dist-e2e', { stdio: 'ignore', env: { ...process.env, VITE_BROKERS: 'ws://127.0.0.1:8883', VITE_GIPHY_KEY: 'test' } });
 
 const broker = await Aedes.createBroker();
 // Lose a guest's first move, as happens when the host's phone is asleep. The guest must send it again.
@@ -37,9 +37,24 @@ const web = createServer(async (req, res) => {
 const browser = process.env.BROWSER === 'webkit'
   ? await webkit.launch()
   : await chromium.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome' });
+// Stands in for GIPHY, which tests never call.
+const asked = [];
+const gif = Buffer.from('R0lGODlhAQABAPAAAP+uHwAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==', 'base64');
+async function fakeGiphy(context) {
+  await context.route('https://api.giphy.com/**', (route) => {
+    const query = new URL(route.request().url()).searchParams;
+    asked.push(Object.fromEntries(query));
+    const headers = { 'access-control-allow-origin': '*' };
+    if (query.get('s') === 'too many') return route.fulfill({ status: 429, headers, json: {} });
+    const image = { url: 'https://media1.giphy.com/media/x/200w.gif?cid=1', width: '200', height: '120' };
+    return route.fulfill({ headers, json: { data: query.get('s') === 'nothing' ? [] : { images: { fixed_width: image } } } });
+  });
+  await context.route('https://media1.giphy.com/**', (route) => route.fulfill({ contentType: 'image/gif', body: gif }));
+}
 const errors = [];
 const open = async (url) => {
   const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  await fakeGiphy(context);
   const page = await context.newPage();
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('dialog', (d) => d.accept());
@@ -269,7 +284,9 @@ try {
   await host.waitForSelector('.home');
 
   // A big screen can run the room without playing: it has no cards, and two phones are enough.
-  const tv = await (await browser.newContext({ viewport: { width: 1440, height: 800 } })).newPage();
+  const tvContext = await browser.newContext({ viewport: { width: 1440, height: 800 } });
+  await fakeGiphy(tvContext);
+  const tv = await tvContext.newPage();
   tv.on('pageerror', (e) => errors.push(e.message));
   // As in a background tab, the screen's own timers hardly run.
   await tv.addInitScript(() => { const real = window.setInterval.bind(window); window.setInterval = (run, ms) => real(run, !window.shown && (ms === 1000 || ms === 5000) ? 60000 : ms); });
@@ -377,6 +394,31 @@ try {
   await tv.waitForSelector('.emote[data-emote="vammo"]');
   assert.equal(await asha.locator('.emote').count(), 0);
   await asha.click('#emotes');
+
+  // Words turn into a GIF, which the sender sees first and then everyone, over the sender's seat.
+  await tv.waitForFunction(() => !document.querySelector('.emote'));
+  await asha.evaluate(() => scrollTo(0, 0)); // a seat out of sight would put the GIF at the top instead
+  await bala.click('.emote-toggle');
+  await bala.click('.emote-tab:has-text("GIF")');
+  const look = async (words) => { await bala.fill('#gif-words', words); await bala.keyboard.press('Enter'); };
+  await look('nothing');
+  await bala.waitForSelector('text=No GIF for that');
+  await look('too many');
+  await bala.waitForSelector('text=limit for this hour');
+  await look('mass entry');
+  await bala.waitForSelector('.gif-result .gif');
+  await shot(bala, 'gif-tray');
+  assert.deepEqual(asked.at(-1), { api_key: 'test', s: 'mass entry', rating: 'pg' });
+  assert.equal(await tv.locator('.emote .gif').count(), 0, 'the GIF was sent before the sender agreed');
+  await bala.click('.gif-result button');
+  for (const [n, p] of [tv, asha, bala].entries()) {
+    await p.waitForSelector('.emote[data-emote="gif"] .gif');
+    assert.equal(await near(p), '1');
+    assert.match(await p.textContent('.emote'), /mass entry.*GIPHY/);
+    await shot(p, `gif-${n}`);
+  }
+  assert.equal(asked.length, 3, 'each GIF should be looked up once, by its sender');
+  await tv.waitForFunction(() => !document.querySelector('.emote'));
 
   let mover;
   for (const p of phones) if (await p.locator('#pass').count()) mover = p;

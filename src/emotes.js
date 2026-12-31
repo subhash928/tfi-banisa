@@ -1,10 +1,13 @@
 // Emote bubbles over the seats, and the buttons that send them. All of it lives outside the redraws
 // of the game, so a bubble is never cut short by a move and a tap never disturbs typing.
-import { EMOTES, EMOTE_GAP_MS, EMOTE_TABS, fitting } from './emote-list.js';
+import { EMOTES, EMOTE_GAP_MS, EMOTE_TABS, GIF_WORDS_MAX, fitting } from './emote-list.js';
 import { drawEmote } from './emote-art.js';
+import { hasGiphy, translate } from './giphy.js';
 
 const KEY = 'tfi-banisa-emotes';
 const SHOW_MS = 3600; // as in emotes.css
+const GIF_SHOW_MS = 5500; // also in emotes.css
+const GIF_LOAD_MS = 8000; // later than this, the moment has passed
 const QUICK_MS = 8000;
 
 export const emotesOn = () => { try { return localStorage.getItem(KEY) !== 'off'; } catch { return true; } };
@@ -26,16 +29,37 @@ const layer = el('div', 'emotes');
 document.body.append(layer);
 const live = new Map(); // player index → bubble
 
-export function showEmote(from, id, name) {
+export function showEmote(from, id, name, gif) {
   if (!emotesOn()) return;
+  if (id !== 'gif') return showBubble(from, id, name, drawEmote(id), EMOTES[id], SHOW_MS);
+  // It appears once it has loaded, so that nobody looks at an empty bubble.
+  const picture = gifPicture(gif);
+  const asked = Date.now();
+  picture.addEventListener('load', () => {
+    if (emotesOn() && Date.now() - asked < GIF_LOAD_MS) showBubble(from, id, name, picture, gif.text, GIF_SHOW_MS);
+  }, { once: true });
+}
+
+function gifPicture({ src, still, w, h, text }) {
+  const picture = new Image();
+  picture.className = 'gif';
+  picture.alt = text;
+  picture.style.setProperty('--w', `${Math.round(w * Math.min(150 / w, 120 / h))}px`);
+  picture.style.aspectRatio = `${w} / ${h}`;
+  picture.src = (still && matchMedia('(prefers-reduced-motion: reduce)').matches) ? still : src;
+  return picture;
+}
+
+function showBubble(from, id, name, picture, text, time) {
   live.get(from)?.remove();
   const bubble = el('div', 'emote');
   bubble.dataset.emote = id;
-  bubble.append(drawEmote(id), el('b', '', EMOTES[id]), el('small', '', name));
+  bubble.append(picture, el('b', '', text), el('small', '', name));
+  if (id === 'gif') bubble.append(el('em', '', 'GIPHY'));
   layer.append(bubble);
   live.set(from, bubble);
   seatEmotes();
-  setTimeout(() => { bubble.remove(); if (live.get(from) === bubble) live.delete(from); }, SHOW_MS);
+  setTimeout(() => { bubble.remove(); if (live.get(from) === bubble) live.delete(from); }, time);
 }
 
 // Puts each bubble over its player, or at the top of the screen with a name when the seat is out of sight.
@@ -74,14 +98,52 @@ function emoteButton(id) {
   button.dataset.send = id;
   button.setAttribute('aria-label', EMOTES[id]);
   button.append(drawEmote(id), el('b', '', EMOTES[id]));
-  button.addEventListener('click', () => {
-    if (bar.classList.contains('cooling') || !send(id)) return;
-    openTray(false);
-    bar.classList.add('cooling');
-    clearTimeout(coolTimer);
-    coolTimer = setTimeout(() => bar.classList.remove('cooling'), EMOTE_GAP_MS);
-  });
+  button.addEventListener('click', () => sendOff(id));
   return button;
+}
+function sendOff(id, gif) {
+  if (bar.classList.contains('cooling') || !send(id, gif)) return false;
+  openTray(false);
+  bar.classList.add('cooling');
+  clearTimeout(coolTimer);
+  coolTimer = setTimeout(() => bar.classList.remove('cooling'), EMOTE_GAP_MS);
+  return true;
+}
+
+// Type something, see the GIF it turns into, then send it. Each search counts towards GIPHY's hourly limit,
+// so nothing is searched while typing.
+function gifPage() {
+  const page = el('form', 'gif-page');
+  const input = el('input', '');
+  Object.assign(input, { id: 'gif-words', placeholder: 'Say it with a GIF', maxLength: GIF_WORDS_MAX, autocomplete: 'off', enterKeyHint: 'search' });
+  input.setAttribute('aria-label', 'Words to turn into a GIF');
+  const find = el('button', '', 'Find');
+  const result = el('div', 'gif-result');
+  result.setAttribute('role', 'status');
+  const row = el('div', 'row');
+  row.append(input, find);
+  page.append(row, result, el('p', 'gif-by', 'Powered By GIPHY'));
+  let latest = 0;
+  const clear = () => { latest++; find.disabled = false; result.replaceChildren(); };
+  page.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!input.value.trim() || find.disabled) return;
+    clear();
+    const mine = latest;
+    find.disabled = true;
+    result.textContent = 'Looking…';
+    try {
+      const gif = await translate(input.value);
+      if (mine !== latest) return;
+      const go = el('button', 'primary', 'Send');
+      go.type = 'button';
+      go.addEventListener('click', () => { if (sendOff('gif', gif)) { input.value = ''; input.blur(); clear(); } });
+      result.replaceChildren(gifPicture(gif), go);
+    } catch (error) { if (mine === latest) result.textContent = error.message; }
+    if (mine === latest) find.disabled = false;
+  });
+  input.addEventListener('input', clear);
+  return page;
 }
 
 const bar = el('div', 'emote-bar');
@@ -90,9 +152,12 @@ const tray = el('div', 'emote-tray');
 tray.id = 'emote-tray';
 tray.hidden = true;
 const tabs = el('div', 'emote-tabs');
-const pages = Object.entries(EMOTE_TABS).map(([name, ids]) => {
+const drawn = Object.entries(EMOTE_TABS).map(([name, ids]) => {
   const page = el('div', 'emote-page');
   page.append(...ids.map(emoteButton));
+  return [name, page];
+});
+const pages = [...drawn, ...(hasGiphy ? [['GIF', gifPage()]] : [])].map(([name, page]) => {
   const tab = el('button', 'emote-tab', name);
   tab.type = 'button';
   tab.addEventListener('click', () => openPage(page));
@@ -115,7 +180,7 @@ toggle.setAttribute('aria-controls', tray.id);
 toggle.addEventListener('click', () => openTray(tray.hidden));
 bar.append(quick, tray, toggle);
 // Keeps the movie box focused, so the phone keyboard stays up.
-bar.addEventListener('mousedown', (e) => e.preventDefault());
+bar.addEventListener('mousedown', (e) => { if (!e.target.matches('input')) e.preventDefault(); });
 
 function openTray(open) {
   tray.hidden = !open;

@@ -1,6 +1,6 @@
 // Players talk through a public MQTT broker, so the site needs no server of its own.
 // The host's browser runs the game; guests send moves and receive their own view.
-import { emoteGate, isEmote } from './emote-list.js';
+import { canShow, cleanGif, emoteGate } from './emote-list.js';
 
 // These are large, so they load while the first screen is already showing. Guests never need the engine.
 const load = (get) => () => get().catch(() => { throw new Error('The game did not finish loading.'); });
@@ -186,11 +186,12 @@ export async function hostRoom({ name, saved, screen = false, onView, onEmote, o
 
   // Passed straight on to everyone else. The game is neither changed nor saved.
   const mayEmote = emoteGate();
-  function emote(from, face) {
+  function emote(from, face, sent) {
     const index = game.players.findIndex((p) => p.id === from);
-    if (index < 0 || game.phase === 'lobby' || !isEmote(face) || !mayEmote(from)) return false;
-    game.players.forEach((p) => { if (p.id !== from && p.id !== id && !p.left) sendEmote(client, `${base}/p/${p.id}`, { from: index, emote: face }); });
-    onEmote(index, face);
+    if (index < 0 || game.phase === 'lobby' || !canShow(face, sent) || !mayEmote(from)) return false;
+    const gif = face === 'gif' ? cleanGif(sent) : undefined;
+    game.players.forEach((p) => { if (p.id !== from && p.id !== id && !p.left) sendEmote(client, `${base}/p/${p.id}`, { from: index, emote: face, gif }); });
+    onEmote(index, face, gif);
     return true;
   }
 
@@ -254,7 +255,7 @@ export async function hostRoom({ name, saved, screen = false, onView, onEmote, o
       else broadcast();
     } else if (!known) send(client, `${base}/p/${from}`, { type: 'refused', error: 'You are not in this game.' });
     else if (message.type === 'join' || message.type === 'ping') sendTo(from);
-    else if (message.type === 'emote') emote(from, message.emote);
+    else if (message.type === 'emote') emote(from, message.emote, message.gif);
     else apply(from, message);
   });
   client.on('connect', () => { hearingSince = Date.now(); hearAll(); broadcast(); });
@@ -291,7 +292,7 @@ export async function hostRoom({ name, saved, screen = false, onView, onEmote, o
     pass: (turnNo) => apply(id, { type: 'pass', turnNo }),
     hint: (turnNo) => apply(id, { type: 'hint', turnNo }),
     say: (type, turnNo, value) => apply(id, { type, turnNo, value }),
-    emote: (face) => emote(id, face),
+    emote: (face, gif) => emote(id, face, gif),
     skip(turnNo) {
       if (!client.connected) return onError('You are offline, so you cannot skip anyone.');
       if (game.phase === 'playing') engine.skip(game, turnNo, Math.random, engine.waitingFor(game).every((p) => p.left || !online(p.id)));
@@ -337,7 +338,7 @@ export async function joinRoom({ code, name, id = newPlayerId(), onView, onEmote
         || (pending.type === 'vote' && message.view.imp?.myVote === pending.value))) pending = null;
       save({ host: false, id, code, name }); if (!offline) onStatus(''); onView(message.view);
     }
-    else if (message.type === 'emote') { if (isEmote(message.emote)) onEmote(message.from, message.emote); }
+    else if (message.type === 'emote') { if (canShow(message.emote, message.gif)) onEmote(message.from, message.emote, cleanGif(message.gif)); }
     else if (message.type === 'error') { pending = null; onError(message.error); }
     else if (message.type === 'refused') onRefused(message.error);
   });
@@ -364,7 +365,7 @@ export async function joinRoom({ code, name, id = newPlayerId(), onView, onEmote
     hint: (turnNo) => { pending = { type: 'hint', turnNo }; tell(pending); },
     // Imposter game: a word, a vote or the last guess.
     say: (type, turnNo, value) => { pending = { type, turnNo, value }; tell(pending); },
-    emote: (face) => sendEmote(client, `${base}/host`, { id, emote: face }),
+    emote: (face, gif) => sendEmote(client, `${base}/host`, { id, emote: face, gif }),
     close() {
       closed = true;
       unwatch();

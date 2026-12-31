@@ -14,6 +14,14 @@
 .emotes.big .emote b{font-size:30px}
 .emotes.big .emote small{font-size:20px}
 
+.gif{display:block;width:calc(var(--w) * var(--zoom,1));height:auto;border-radius:10px;object-fit:cover}
+.emote[data-emote=gif]{padding-top:8px}
+.emote[data-emote=gif] b{max-width:10em;overflow-wrap:anywhere}
+.emote em{font:700 9px/1.4 var(--body);letter-spacing:.06em;opacity:.7}
+.emote.floating .gif{--zoom:.6;grid-row:span 3;order:-2}
+.emotes.big .emote .gif{--zoom:2.2}
+.emotes.big .emote em{font-size:13px}
+
 /* Buttons. On the table they use its two free bottom corners. */
 .emote-toggle,.emote-pick{display:grid;place-items:center;min-height:44px;padding:0;background:var(--stock);color:var(--ink);touch-action:manipulation}
 .emote-toggle{width:44px;border-radius:50%;box-shadow:0 3px 0 #cfb98e}
@@ -30,6 +38,11 @@
 .emote-tray .emote-pick{grid-template-rows:auto 26px;padding:4px 2px 2px;border-radius:10px;box-shadow:none}
 .emote-tray .emote-art{--art:54px}
 .emote-tray b{font:800 12.5px/1 var(--display);padding-top:.45em;text-wrap:balance}
+.gif-page{display:grid;gap:8px;color:var(--stock)}
+.gif-page .row button{flex:0 0 84px}
+.gif-result{display:grid;place-items:center;align-content:center;gap:10px;min-height:150px;padding:0 8px;text-align:center}
+.gif-result button{min-width:140px}
+.gif-by{font:700 13px/1.3 var(--body);text-align:center}
 .cooling .emote-pick,.cooling .emote-toggle{opacity:.5}
 .tabletop .emote-bar{position:absolute;inset:0;z-index:4;pointer-events:none}
 .tabletop .emote-bar>*{pointer-events:auto}
@@ -50,6 +63,7 @@
    Without them (Reduce Motion) every drawing still reads as a still picture. */
 @media(prefers-reduced-motion:no-preference){
   .emote{animation:emote-in .32s cubic-bezier(.3,1.6,.5,1) backwards,emote-out .25s 3.35s ease-in forwards}
+  .emote[data-emote=gif]{animation-delay:0s,5.25s}
   .emote-quick .emote-pick{animation:emote-in .28s backwards ease-out}
   @keyframes emote-in{from{transform:scale(.3);opacity:0}}
   @keyframes emote-out{to{transform:scale(.6);opacity:0}}
